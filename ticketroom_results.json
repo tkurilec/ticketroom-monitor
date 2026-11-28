@@ -753,6 +753,62 @@
           "bkey": "|anytime goalscorer|Elye Wahi",
           "result": null,
           "pl": null
+        },
+        "Near Post": {
+          "legs": [
+            "Lautaro Martinez"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Lautaro Martinez": -117
+          },
+          "bkey": "|anytime goalscorer|Lautaro Martinez",
+          "result": null,
+          "pl": null
+        },
+        "Rebound": {
+          "legs": [
+            "Marcus Thuram"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Marcus Thuram": -110
+          },
+          "bkey": "|anytime goalscorer|Marcus Thuram",
+          "result": null,
+          "pl": null
+        },
+        "Target Man": {
+          "legs": [
+            "Kylian Mbappe"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kylian Mbappe": -296
+          },
+          "bkey": "|anytime goalscorer|Kylian Mbappe",
+          "result": null,
+          "pl": null
+        },
+        "The Nine": {
+          "legs": [
+            "Ousmane Dembele"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ousmane Dembele": -145
+          },
+          "bkey": "|anytime goalscorer|Ousmane Dembele",
+          "result": null,
+          "pl": null
         }
       }
     },

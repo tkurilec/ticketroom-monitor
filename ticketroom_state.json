@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T18:56:12.618101+00:00"
+    "checked_at": "2026-11-28T19:07:11.928861+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "78d6e6606e06433605b990ea149682d576072f4668d1d3a29ee5dc19b6d3510e",
+    "hash": "dd557281a7bf0c51754e0f7a2269d27ccd888e2891348fffdb753abd7c465f03",
     "confirmed": [
       {
         "name": "Far Post",
@@ -53,6 +53,19 @@
         }
       },
       {
+        "name": "Near Post",
+        "legs": [
+          "Lautaro Martinez"
+        ],
+        "rr": false,
+        "info": {
+          "Lautaro Martinez": "Internazionale vs Genoa \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
+        },
+        "odds": {
+          "Lautaro Martinez": -117
+        }
+      },
+      {
         "name": "Ninety Minutes",
         "legs": [
           "FC Cincinnati v Nashville SC: Both teams to score",
@@ -74,6 +87,19 @@
           "FC Cincinnati v Nashville SC: Both teams to score": -204,
           "Real Betis v Rayo Vallecano: Rayo Vallecano to score": -250,
           "Leeds United v Coventry City: Leeds United under 2.5 goals": -218
+        }
+      },
+      {
+        "name": "Rebound",
+        "legs": [
+          "Marcus Thuram"
+        ],
+        "rr": false,
+        "info": {
+          "Marcus Thuram": "Internazionale vs Genoa \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
+        },
+        "odds": {
+          "Marcus Thuram": -110
         }
       },
       {
@@ -100,6 +126,32 @@
         },
         "odds": {
           "Deniz Undav": 110
+        }
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Kylian Mbappe"
+        ],
+        "rr": false,
+        "info": {
+          "Kylian Mbappe": "Real Madrid vs Alav\u00e9s \u00b7 Sat Nov 28 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Kylian Mbappe": -296
+        }
+      },
+      {
+        "name": "The Nine",
+        "legs": [
+          "Ousmane Dembele"
+        ],
+        "rr": false,
+        "info": {
+          "Ousmane Dembele": "Paris Saint-Germain vs Lorient \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
+        },
+        "odds": {
+          "Ousmane Dembele": -145
         }
       },
       {
@@ -141,6 +193,18 @@
       ],
       "Far Post": [
         "Elye Wahi"
+      ],
+      "Near Post": [
+        "Lautaro Martinez"
+      ],
+      "Rebound": [
+        "Marcus Thuram"
+      ],
+      "Target Man": [
+        "Kylian Mbappe"
+      ],
+      "The Nine": [
+        "Ousmane Dembele"
       ]
     },
     "abets": [
@@ -149,6 +213,10 @@
       "|anytime goalscorer|Dominic Calvert-Lewin",
       "|anytime goalscorer|Elye Wahi",
       "|anytime goalscorer|Ermedin Demirovic",
+      "|anytime goalscorer|Kylian Mbappe",
+      "|anytime goalscorer|Lautaro Martinez",
+      "|anytime goalscorer|Marcus Thuram",
+      "|anytime goalscorer|Ousmane Dembele",
       "|anytime goalscorer|Robert Lewandowski"
     ],
     "slate": "2026-11-28",
@@ -158,7 +226,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T18:56:17.352352+00:00"
+    "checked_at": "2026-11-28T19:07:16.479377+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -169,7 +237,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T18:56:17.551559+00:00"
+    "checked_at": "2026-11-28T19:07:16.692855+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -180,6 +248,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T18:56:17.902665+00:00"
+    "checked_at": "2026-11-28T19:07:17.021344+00:00"
   }
 }
