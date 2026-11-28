@@ -739,6 +739,20 @@
           "bkey": "|anytime goalscorer|Deniz Undav",
           "result": null,
           "pl": null
+        },
+        "Far Post": {
+          "legs": [
+            "Elye Wahi"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Elye Wahi": 130
+          },
+          "bkey": "|anytime goalscorer|Elye Wahi",
+          "result": null,
+          "pl": null
         }
       }
     },

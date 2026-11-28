@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:55:14.133234+00:00"
+    "checked_at": "2026-11-28T18:56:12.618101+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "f4f509d3d799a26bd76a9c8141a7c08a53f930b2aca4018ccadd6d1a601ba729",
+    "hash": "78d6e6606e06433605b990ea149682d576072f4668d1d3a29ee5dc19b6d3510e",
     "confirmed": [
+      {
+        "name": "Far Post",
+        "legs": [
+          "Elye Wahi"
+        ],
+        "rr": false,
+        "info": {
+          "Elye Wahi": "Nice vs Troyes \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
+        },
+        "odds": {
+          "Elye Wahi": 130
+        }
+      },
       {
         "name": "First Time",
         "legs": [
@@ -125,12 +138,16 @@
       ],
       "Tap-In": [
         "Deniz Undav"
+      ],
+      "Far Post": [
+        "Elye Wahi"
       ]
     },
     "abets": [
       "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
       "|anytime goalscorer|Deniz Undav",
       "|anytime goalscorer|Dominic Calvert-Lewin",
+      "|anytime goalscorer|Elye Wahi",
       "|anytime goalscorer|Ermedin Demirovic",
       "|anytime goalscorer|Robert Lewandowski"
     ],
@@ -141,7 +158,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:55:18.035501+00:00"
+    "checked_at": "2026-11-28T18:56:17.352352+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -152,7 +169,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:55:18.238820+00:00"
+    "checked_at": "2026-11-28T18:56:17.551559+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -163,6 +180,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:55:18.405014+00:00"
+    "checked_at": "2026-11-28T18:56:17.902665+00:00"
   }
 }
