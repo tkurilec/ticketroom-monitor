@@ -711,6 +711,34 @@
           "bkey": "|anytime goalscorer|Robert Lewandowski",
           "result": null,
           "pl": null
+        },
+        "First Time": {
+          "legs": [
+            "Ermedin Demirovic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ermedin Demirovic": -100
+          },
+          "bkey": "|anytime goalscorer|Ermedin Demirovic",
+          "result": null,
+          "pl": null
+        },
+        "Tap-In": {
+          "legs": [
+            "Deniz Undav"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Deniz Undav": 110
+          },
+          "bkey": "|anytime goalscorer|Deniz Undav",
+          "result": null,
+          "pl": null
         }
       }
     },

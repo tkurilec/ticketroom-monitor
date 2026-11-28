@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:45:17.014198+00:00"
+    "checked_at": "2026-11-28T16:55:14.133234+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "7202ad6f12b84e0112bf7da987c0100813249cca7aeb8de9e2bf37fea9dcaeb1",
+    "hash": "f4f509d3d799a26bd76a9c8141a7c08a53f930b2aca4018ccadd6d1a601ba729",
     "confirmed": [
+      {
+        "name": "First Time",
+        "legs": [
+          "Ermedin Demirovic"
+        ],
+        "rr": false,
+        "info": {
+          "Ermedin Demirovic": "VfB Stuttgart vs Eintracht Frankfurt \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Ermedin Demirovic": -100
+        }
+      },
       {
         "name": "Low and Hard",
         "legs": [
@@ -64,6 +77,19 @@
         }
       },
       {
+        "name": "Tap-In",
+        "legs": [
+          "Deniz Undav"
+        ],
+        "rr": false,
+        "info": {
+          "Deniz Undav": "VfB Stuttgart vs Eintracht Frankfurt \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Deniz Undav": 110
+        }
+      },
+      {
         "name": "The Talisman",
         "legs": [
           "Robert Lewandowski"
@@ -93,11 +119,19 @@
       ],
       "The Talisman": [
         "Robert Lewandowski"
+      ],
+      "First Time": [
+        "Ermedin Demirovic"
+      ],
+      "Tap-In": [
+        "Deniz Undav"
       ]
     },
     "abets": [
       "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
+      "|anytime goalscorer|Deniz Undav",
       "|anytime goalscorer|Dominic Calvert-Lewin",
+      "|anytime goalscorer|Ermedin Demirovic",
       "|anytime goalscorer|Robert Lewandowski"
     ],
     "slate": "2026-11-28",
@@ -107,7 +141,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:45:21.445459+00:00"
+    "checked_at": "2026-11-28T16:55:18.035501+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -118,7 +152,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:45:21.609346+00:00"
+    "checked_at": "2026-11-28T16:55:18.238820+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -129,6 +163,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T16:45:22.069488+00:00"
+    "checked_at": "2026-11-28T16:55:18.405014+00:00"
   }
 }
