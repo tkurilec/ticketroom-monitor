@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:46:11.821770+00:00"
+    "checked_at": "2026-11-28T22:45:16.284082+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e274ea32f3b8a1b490d33d6e34a16bf0116a4552320a21623fe030ca60545c0d",
+    "hash": "4ccab6884602ef34b6206fbdb331b61db46287a2c952a9c10621c46c7a4836f8",
     "confirmed": [
       {
         "name": "Far Post",
@@ -37,6 +37,19 @@
         },
         "odds": {
           "Ermedin Demirovic": -100
+        }
+      },
+      {
+        "name": "Gets Across",
+        "legs": [
+          "Sam Surridge"
+        ],
+        "rr": false,
+        "info": {
+          "Sam Surridge": "Nashville SC vs FC Cincinnati \u00b7 Sat Nov 28 \u00b7 6:30 PM ET"
+        },
+        "odds": {
+          "Sam Surridge": 105
         }
       },
       {
@@ -221,6 +234,9 @@
       ],
       "Six-Yard Box": [
         "Milan Iloski"
+      ],
+      "Gets Across": [
+        "Sam Surridge"
       ]
     },
     "abets": [
@@ -234,7 +250,8 @@
       "|anytime goalscorer|Marcus Thuram",
       "|anytime goalscorer|Milan Iloski",
       "|anytime goalscorer|Ousmane Dembele",
-      "|anytime goalscorer|Robert Lewandowski"
+      "|anytime goalscorer|Robert Lewandowski",
+      "|anytime goalscorer|Sam Surridge"
     ],
     "slate": "2026-11-28",
     "hits": [
@@ -248,7 +265,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:46:15.451073+00:00"
+    "checked_at": "2026-11-28T22:45:22.096310+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -259,7 +276,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:46:15.880023+00:00"
+    "checked_at": "2026-11-28T22:45:22.296451+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7e12f02b1730c3b8e2232abeb5ae7e32b52bab311271caed0dd3e97d77ed6f9e",
@@ -311,6 +328,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:46:17.615424+00:00"
+    "checked_at": "2026-11-28T22:45:23.105558+00:00"
   }
 }
