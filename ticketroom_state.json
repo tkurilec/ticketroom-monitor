@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T11:18:15.211293+00:00"
+    "checked_at": "2026-11-28T14:08:18.782783+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "4a000639830aee1dc47c7a8b5fbea883f44e1ecf8651c4aa96458649b9064f67",
+    "hash": "de0df77476fb5803e6c69078482419dba6011f5aed6516a3930470b24fbd8dbd",
     "confirmed": [
       {
         "name": "Ninety Minutes",
@@ -36,6 +36,19 @@
           "Real Betis v Rayo Vallecano: Rayo Vallecano to score": -250,
           "Leeds United v Coventry City: Leeds United under 2.5 goals": -218
         }
+      },
+      {
+        "name": "Shoulder of the Last Man",
+        "legs": [
+          "Dominic Calvert-Lewin"
+        ],
+        "rr": false,
+        "info": {
+          "Dominic Calvert-Lewin": "Leeds United vs Coventry City \u00b7 Sat Nov 28 \u00b7 10:00 AM ET"
+        },
+        "odds": {
+          "Dominic Calvert-Lewin": -100
+        }
       }
     ],
     "announced": {
@@ -44,16 +57,20 @@
         "Leeds United v Coventry City: Leeds United under 2.5 goals",
         "Portland Timbers v FC Dallas: Both teams to score",
         "Real Betis v Rayo Vallecano: Rayo Vallecano to score"
+      ],
+      "Shoulder of the Last Man": [
+        "Dominic Calvert-Lewin"
       ]
     },
     "abets": [
-      "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score"
+      "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
+      "|anytime goalscorer|Dominic Calvert-Lewin"
     ],
     "slate": "2026-11-28",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T11:18:16.193715+00:00"
+    "checked_at": "2026-11-28T14:08:23.284607+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +81,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T11:18:16.571175+00:00"
+    "checked_at": "2026-11-28T14:08:23.477021+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +92,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T11:18:16.737954+00:00"
+    "checked_at": "2026-11-28T14:08:23.738252+00:00"
   }
 }

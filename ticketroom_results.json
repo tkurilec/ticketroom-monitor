@@ -683,6 +683,20 @@
           "bkey": "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
           "result": null,
           "pl": null
+        },
+        "Shoulder of the Last Man": {
+          "legs": [
+            "Dominic Calvert-Lewin"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Dominic Calvert-Lewin": -100
+          },
+          "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
+          "result": null,
+          "pl": null
         }
       }
     },
