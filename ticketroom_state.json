@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:28:12.229645+00:00"
+    "checked_at": "2026-11-28T20:46:12.191691+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "dd557281a7bf0c51754e0f7a2269d27ccd888e2891348fffdb753abd7c465f03",
+    "hash": "e274ea32f3b8a1b490d33d6e34a16bf0116a4552320a21623fe030ca60545c0d",
     "confirmed": [
       {
         "name": "Far Post",
@@ -116,6 +116,19 @@
         }
       },
       {
+        "name": "Six-Yard Box",
+        "legs": [
+          "Milan Iloski"
+        ],
+        "rr": false,
+        "info": {
+          "Milan Iloski": "Philadelphia Union vs New England Revolution \u00b7 Sat Nov 28 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Milan Iloski": -105
+        }
+      },
+      {
         "name": "Tap-In",
         "legs": [
           "Deniz Undav"
@@ -205,6 +218,9 @@
       ],
       "The Nine": [
         "Ousmane Dembele"
+      ],
+      "Six-Yard Box": [
+        "Milan Iloski"
       ]
     },
     "abets": [
@@ -216,6 +232,7 @@
       "|anytime goalscorer|Kylian Mbappe",
       "|anytime goalscorer|Lautaro Martinez",
       "|anytime goalscorer|Marcus Thuram",
+      "|anytime goalscorer|Milan Iloski",
       "|anytime goalscorer|Ousmane Dembele",
       "|anytime goalscorer|Robert Lewandowski"
     ],
@@ -229,7 +246,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:28:16.586108+00:00"
+    "checked_at": "2026-11-28T20:46:16.142639+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -240,7 +257,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:28:16.766314+00:00"
+    "checked_at": "2026-11-28T20:46:16.368794+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -251,6 +268,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:28:16.939620+00:00"
+    "checked_at": "2026-11-28T20:46:16.765696+00:00"
   }
 }

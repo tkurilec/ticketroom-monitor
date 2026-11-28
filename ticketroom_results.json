@@ -809,6 +809,20 @@
           "bkey": "|anytime goalscorer|Ousmane Dembele",
           "result": null,
           "pl": null
+        },
+        "Six-Yard Box": {
+          "legs": [
+            "Milan Iloski"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Milan Iloski": -105
+          },
+          "bkey": "|anytime goalscorer|Milan Iloski",
+          "result": null,
+          "pl": null
         }
       }
     },
