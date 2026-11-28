@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T14:36:12.650993+00:00"
+    "checked_at": "2026-11-28T15:42:21.039805+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "de0df77476fb5803e6c69078482419dba6011f5aed6516a3930470b24fbd8dbd",
@@ -68,11 +68,12 @@
     ],
     "slate": "2026-11-28",
     "hits": [
+      "a:Dominic Calvert-Lewin",
       "t:Real Betis v Rayo Vallecano: Rayo Vallecano to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T14:36:14.778078+00:00"
+    "checked_at": "2026-11-28T15:42:24.571626+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -83,7 +84,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T14:36:14.977123+00:00"
+    "checked_at": "2026-11-28T15:42:24.741056+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -94,6 +95,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T14:36:15.236836+00:00"
+    "checked_at": "2026-11-28T15:42:24.888836+00:00"
   }
 }
