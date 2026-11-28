@@ -697,6 +697,20 @@
           "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
           "result": null,
           "pl": null
+        },
+        "Low and Hard": {
+          "legs": [
+            "Robert Lewandowski"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Robert Lewandowski": 122
+          },
+          "bkey": "|anytime goalscorer|Robert Lewandowski",
+          "result": null,
+          "pl": null
         }
       }
     },
