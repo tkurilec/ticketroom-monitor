@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:22:12.350579+00:00"
+    "checked_at": "2026-11-28T20:28:12.229645+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "dd557281a7bf0c51754e0f7a2269d27ccd888e2891348fffdb753abd7c465f03",
@@ -224,11 +224,12 @@
       "a:Dominic Calvert-Lewin",
       "a:Elye Wahi",
       "a:Lautaro Martinez",
+      "a:Marcus Thuram",
       "t:Real Betis v Rayo Vallecano: Rayo Vallecano to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:22:15.992177+00:00"
+    "checked_at": "2026-11-28T20:28:16.586108+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -239,7 +240,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:22:16.215148+00:00"
+    "checked_at": "2026-11-28T20:28:16.766314+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -250,6 +251,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T20:22:16.452382+00:00"
+    "checked_at": "2026-11-28T20:28:16.939620+00:00"
   }
 }
