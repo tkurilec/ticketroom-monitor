@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:29:11.542249+00:00"
+    "checked_at": "2026-11-28T21:46:11.821770+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e274ea32f3b8a1b490d33d6e34a16bf0116a4552320a21623fe030ca60545c0d",
@@ -248,7 +248,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:29:14.309804+00:00"
+    "checked_at": "2026-11-28T21:46:15.451073+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -259,17 +259,58 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:29:14.495168+00:00"
+    "checked_at": "2026-11-28T21:46:15.880023+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "7e12f02b1730c3b8e2232abeb5ae7e32b52bab311271caed0dd3e97d77ed6f9e",
+    "confirmed": [
+      {
+        "name": "Brick by Brick",
+        "legs": [
+          "Desmond Bane"
+        ],
+        "rr": false,
+        "market": "under 3.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Desmond Bane": "Magic vs Wizards \u00b7 Sat Nov 28 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Desmond Bane": -122
+        }
+      },
+      {
+        "name": "Front Rim",
+        "legs": [
+          "Tristan da Silva"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Tristan da Silva": "Magic vs Wizards \u00b7 Sat Nov 28 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Tristan da Silva": -106
+        }
+      }
+    ],
+    "announced": {
+      "Brick by Brick": [
+        "Desmond Bane"
+      ],
+      "Front Rim": [
+        "Tristan da Silva"
+      ]
+    },
+    "abets": [
+      "downtown|under 2.5 threes|Tristan da Silva",
+      "downtown|under 3.5 threes|Desmond Bane"
+    ],
     "slate": "2026-11-28",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T21:29:14.751235+00:00"
+    "checked_at": "2026-11-28T21:46:17.615424+00:00"
   }
 }
