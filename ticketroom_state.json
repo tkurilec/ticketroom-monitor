@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:01:15.202540+00:00"
+    "checked_at": "2026-11-29T20:08:14.956311+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -161,10 +161,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:01:17.560608+00:00"
+    "checked_at": "2026-11-29T20:08:16.611233+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "8ab916afbdd220c11ef6d9fe31840c6f56bd8cffdb12ff436d21e7f91106b1a1",
+    "hash": "d1738c1e34b5c25eedc2f534a12f3c708c73db52dce6576a617b7c87e36ee0d7",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -234,6 +234,32 @@
         }
       },
       {
+        "name": "Short Yardage",
+        "legs": [
+          "Trey McBride"
+        ],
+        "rr": false,
+        "info": {
+          "Trey McBride": "Cardinals vs Commanders \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Trey McBride": 210
+        }
+      },
+      {
+        "name": "The Checkdown",
+        "legs": [
+          "Rachaad White"
+        ],
+        "rr": false,
+        "info": {
+          "Rachaad White": "Commanders vs Cardinals \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Rachaad White": 370
+        }
+      },
+      {
         "name": "The Sneak",
         "legs": [
           "Jack Endries"
@@ -281,6 +307,12 @@
       ],
       "The Sneak": [
         "Jack Endries"
+      ],
+      "Short Yardage": [
+        "Trey McBride"
+      ],
+      "The Checkdown": [
+        "Rachaad White"
       ]
     },
     "abets": [
@@ -289,7 +321,9 @@
       "|anytime touchdown|Jack Endries",
       "|anytime touchdown|Jordan Mason",
       "|anytime touchdown|Mark Andrews",
+      "|anytime touchdown|Rachaad White",
       "|anytime touchdown|Tony Pollard",
+      "|anytime touchdown|Trey McBride",
       "|anytime touchdown|Woody Marks"
     ],
     "slate": "2026-11-29",
@@ -298,7 +332,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:01:18.255161+00:00"
+    "checked_at": "2026-11-29T20:08:18.757109+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -309,6 +343,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:01:18.546392+00:00"
+    "checked_at": "2026-11-29T20:08:18.970434+00:00"
   }
 }
