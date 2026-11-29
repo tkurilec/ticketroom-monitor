@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:05:15.324213+00:00"
+    "checked_at": "2026-11-29T16:26:11.874689+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "6b202ede254dd76c5f713f8c63b409ba132e9f16780ff1cdbc767b19e623c346",
+    "hash": "e0fee84c6f022c6c1ff77f57639c6de330d3a0b0800380236dde99aac12f03f2",
     "confirmed": [
+      {
+        "name": "Double Up",
+        "legs": [
+          "Donyell Malen"
+        ],
+        "rr": false,
+        "info": {
+          "Donyell Malen": "AS Roma vs Monza \u00b7 Sun Nov 29 \u00b7 12:00 PM ET"
+        },
+        "odds": {
+          "Donyell Malen": -240
+        },
+        "units": 2
+      },
       {
         "name": "First Time",
         "legs": [
@@ -37,6 +51,19 @@
         },
         "odds": {
           "Jorgen Strand Larsen": 120
+        }
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Donyell Malen"
+        ],
+        "rr": false,
+        "info": {
+          "Donyell Malen": "AS Roma vs Monza \u00b7 Sun Nov 29 \u00b7 12:00 PM ET"
+        },
+        "odds": {
+          "Donyell Malen": -240
         }
       },
       {
@@ -92,11 +119,18 @@
       ],
       "The Poacher": [
         "Raphinha"
+      ],
+      "Double Up": [
+        "Donyell Malen"
+      ],
+      "Target Man": [
+        "Donyell Malen"
       ]
     },
     "abets": [
       "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
       "|anytime goalscorer|Alexander Isak",
+      "|anytime goalscorer|Donyell Malen",
       "|anytime goalscorer|Jorgen Strand Larsen",
       "|anytime goalscorer|Raphinha"
     ],
@@ -107,7 +141,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:05:19.734257+00:00"
+    "checked_at": "2026-11-29T16:26:16.096595+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -118,7 +152,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:05:19.973019+00:00"
+    "checked_at": "2026-11-29T16:26:16.266664+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -129,6 +163,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:05:20.419862+00:00"
+    "checked_at": "2026-11-29T16:26:16.930421+00:00"
   }
 }
