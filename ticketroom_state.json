@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T23:27:11.703361+00:00"
+    "checked_at": "2026-11-29T00:22:13.350038+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "4ccab6884602ef34b6206fbdb331b61db46287a2c952a9c10621c46c7a4836f8",
@@ -266,7 +266,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T23:27:14.785018+00:00"
+    "checked_at": "2026-11-29T00:22:16.068623+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -277,7 +277,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T23:27:15.064955+00:00"
+    "checked_at": "2026-11-29T00:22:16.244572+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "5c88bba75254044c15043f148707e08caa52490ca880bc1ac3d884e324dd48a0",
@@ -345,9 +345,11 @@
       "downtown|under 3.5 threes|Desmond Bane"
     ],
     "slate": "2026-11-28",
-    "hits": [],
+    "hits": [
+      "dt:Desmond Bane"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-28T23:27:15.513049+00:00"
+    "checked_at": "2026-11-29T00:22:16.929760+00:00"
   }
 }
