@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:38:13.351196+00:00"
+    "checked_at": "2026-11-29T17:46:14.274904+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -160,10 +160,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:38:17.752814+00:00"
+    "checked_at": "2026-11-29T17:46:16.393244+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "704ed17e5db062ea45a1886da6d9f847cf8a0c8619b0590781b7beec82c3edfc",
+    "hash": "8ab916afbdd220c11ef6d9fe31840c6f56bd8cffdb12ff436d21e7f91106b1a1",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -233,6 +233,19 @@
         }
       },
       {
+        "name": "The Sneak",
+        "legs": [
+          "Jack Endries"
+        ],
+        "rr": false,
+        "info": {
+          "Jack Endries": "Bengals vs Saints \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jack Endries": 660
+        }
+      },
+      {
         "name": "The Workhorse",
         "legs": [
           "Chase Brown"
@@ -264,11 +277,15 @@
       ],
       "The Workhorse": [
         "Chase Brown"
+      ],
+      "The Sneak": [
+        "Jack Endries"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Jonathan Taylor",
       "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Jack Endries",
       "|anytime touchdown|Jordan Mason",
       "|anytime touchdown|Mark Andrews",
       "|anytime touchdown|Tony Pollard",
@@ -278,7 +295,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:38:18.150800+00:00"
+    "checked_at": "2026-11-29T17:46:18.205013+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -289,6 +306,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:38:18.579648+00:00"
+    "checked_at": "2026-11-29T17:46:18.437989+00:00"
   }
 }

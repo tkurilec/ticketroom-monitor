@@ -2488,6 +2488,20 @@
           "bkey": "|anytime touchdown|Chase Brown",
           "result": null,
           "pl": null
+        },
+        "The Sneak": {
+          "legs": [
+            "Jack Endries"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jack Endries": 660
+          },
+          "bkey": "|anytime touchdown|Jack Endries",
+          "result": null,
+          "pl": null
         }
       }
     },
