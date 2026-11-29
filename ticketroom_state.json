@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:53:13.627993+00:00"
+    "checked_at": "2026-11-29T22:40:16.923808+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -161,7 +161,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:53:16.078540+00:00"
+    "checked_at": "2026-11-29T22:40:18.600978+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
@@ -350,11 +350,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:53:16.752462+00:00"
+    "checked_at": "2026-11-29T22:40:19.272773+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "abf75d42e7db8fed2af6216f31e4020cc0129f548891679fadef9e20acf922b1",
+    "hash": "8b8221f541672343f5537c6f88e1820c38686caad22d9dd9aeed65c274a72d9d",
     "confirmed": [
+      {
+        "name": "Break the Seal",
+        "legs": [
+          "Jakob Poeltl"
+        ],
+        "rr": false,
+        "info": {
+          "Jakob Poeltl": "Raptors vs Nuggets \u00b7 Sun Nov 29 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Jakob Poeltl": 800
+        },
+        "units": 0.4,
+        "group": "6"
+      },
       {
         "name": "First Points",
         "legs": [
@@ -369,20 +384,43 @@
         },
         "units": 0.6,
         "group": "2"
+      },
+      {
+        "name": "Open Floor",
+        "legs": [
+          "Christian Braun"
+        ],
+        "rr": false,
+        "info": {
+          "Christian Braun": "Nuggets vs Raptors \u00b7 Sun Nov 29 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Christian Braun": 1700
+        },
+        "units": 0.2,
+        "group": "6"
       }
     ],
     "announced": {
       "First Points": [
         "Kris Murray"
+      ],
+      "Break the Seal": [
+        "Jakob Poeltl"
+      ],
+      "Open Floor": [
+        "Christian Braun"
       ]
     },
     "abets": [
+      "|first basket|Christian Braun",
+      "|first basket|Jakob Poeltl",
       "|first basket|Kris Murray"
     ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:53:18.469379+00:00"
+    "checked_at": "2026-11-29T22:40:20.822808+00:00"
   }
 }
