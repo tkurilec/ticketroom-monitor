@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T13:16:13.225710+00:00"
+    "checked_at": "2026-11-29T14:25:15.468027+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "904282aaec1c5eb44c551bd15386d2f9cd3a6511cfabd3fb7e70b63c81d58e06",
+    "hash": "6b202ede254dd76c5f713f8c63b409ba132e9f16780ff1cdbc767b19e623c346",
     "confirmed": [
       {
         "name": "First Time",
@@ -37,6 +37,19 @@
         },
         "odds": {
           "Jorgen Strand Larsen": 120
+        }
+      },
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Raphinha"
+        ],
+        "rr": false,
+        "info": {
+          "Raphinha": "Barcelona vs Deportivo \u00b7 Sun Nov 29 \u00b7 10:15 AM ET"
+        },
+        "odds": {
+          "Raphinha": -190
         }
       },
       {
@@ -76,18 +89,22 @@
       ],
       "Gets Across": [
         "Jorgen Strand Larsen"
+      ],
+      "The Poacher": [
+        "Raphinha"
       ]
     },
     "abets": [
       "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
       "|anytime goalscorer|Alexander Isak",
-      "|anytime goalscorer|Jorgen Strand Larsen"
+      "|anytime goalscorer|Jorgen Strand Larsen",
+      "|anytime goalscorer|Raphinha"
     ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T13:16:16.638597+00:00"
+    "checked_at": "2026-11-29T14:25:18.457580+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -98,7 +115,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T13:16:16.831417+00:00"
+    "checked_at": "2026-11-29T14:25:18.635021+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -109,6 +126,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T13:16:17.053703+00:00"
+    "checked_at": "2026-11-29T14:25:18.790930+00:00"
   }
 }

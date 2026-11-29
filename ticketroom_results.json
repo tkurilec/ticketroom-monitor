@@ -882,6 +882,20 @@
           "bkey": "|anytime goalscorer|Jorgen Strand Larsen",
           "result": null,
           "pl": null
+        },
+        "The Poacher": {
+          "legs": [
+            "Raphinha"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Raphinha": -190
+          },
+          "bkey": "|anytime goalscorer|Raphinha",
+          "result": null,
+          "pl": null
         }
       }
     },
