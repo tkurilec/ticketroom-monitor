@@ -4269,7 +4269,22 @@
           "legs_hit": 0
         }
       },
-      "2026-11-29": {}
+      "2026-11-29": {
+        "First Points": {
+          "legs": [
+            "Kris Murray"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Kris Murray": 1600
+          },
+          "bkey": "|first basket|Kris Murray",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-11-29",

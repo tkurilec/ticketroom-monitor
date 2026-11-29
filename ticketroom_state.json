@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:36:13.458301+00:00"
+    "checked_at": "2026-11-29T20:53:13.627993+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -161,7 +161,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:36:16.147327+00:00"
+    "checked_at": "2026-11-29T20:53:16.078540+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
@@ -350,17 +350,39 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:36:16.992856+00:00"
+    "checked_at": "2026-11-29T20:53:16.752462+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "abf75d42e7db8fed2af6216f31e4020cc0129f548891679fadef9e20acf922b1",
+    "confirmed": [
+      {
+        "name": "First Points",
+        "legs": [
+          "Kris Murray"
+        ],
+        "rr": false,
+        "info": {
+          "Kris Murray": "Grizzlies vs Lakers \u00b7 Sun Nov 29 \u00b7 4:00 PM ET"
+        },
+        "odds": {
+          "Kris Murray": 1600
+        },
+        "units": 0.6,
+        "group": "2"
+      }
+    ],
+    "announced": {
+      "First Points": [
+        "Kris Murray"
+      ]
+    },
+    "abets": [
+      "|first basket|Kris Murray"
+    ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:36:17.155637+00:00"
+    "checked_at": "2026-11-29T20:53:18.469379+00:00"
   }
 }
