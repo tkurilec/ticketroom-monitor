@@ -2404,6 +2404,76 @@
           "bkey": "|anytime touchdown|Tony Pollard",
           "result": null,
           "pl": null
+        },
+        "Bell Cow": {
+          "legs": [
+            "Woody Marks"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Woody Marks": 205
+          },
+          "bkey": "|anytime touchdown|Woody Marks",
+          "result": null,
+          "pl": null
+        },
+        "Move the Chains": {
+          "legs": [
+            "Mark Andrews"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Mark Andrews": 428
+          },
+          "bkey": "|anytime touchdown|Mark Andrews",
+          "result": null,
+          "pl": null
+        },
+        "Opening Statement": {
+          "legs": [
+            "Jonathan Taylor"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jonathan Taylor": 512
+          },
+          "bkey": "ftd|first touchdown scorer|Jonathan Taylor",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "Jordan Mason"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jordan Mason": 220
+          },
+          "bkey": "|anytime touchdown|Jordan Mason",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Chase Brown"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chase Brown": -112
+          },
+          "bkey": "|anytime touchdown|Chase Brown",
+          "result": null,
+          "pl": null
         }
       }
     },

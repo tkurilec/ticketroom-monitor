@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:37:11.291017+00:00"
+    "checked_at": "2026-11-29T16:45:17.463406+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e0fee84c6f022c6c1ff77f57639c6de330d3a0b0800380236dde99aac12f03f2",
@@ -142,11 +142,24 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:37:13.066613+00:00"
+    "checked_at": "2026-11-29T16:45:19.119408+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e6a9c23226bc38394a6099e498953017c131e445be08939f3c0bff4c49255b18",
+    "hash": "704ed17e5db062ea45a1886da6d9f847cf8a0c8619b0590781b7beec82c3edfc",
     "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Woody Marks"
+        ],
+        "rr": false,
+        "info": {
+          "Woody Marks": "Texans vs Ravens \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Woody Marks": 205
+        }
+      },
       {
         "name": "Goal Line Back",
         "legs": [
@@ -159,21 +172,95 @@
         "odds": {
           "Tony Pollard": 124
         }
+      },
+      {
+        "name": "Move the Chains",
+        "legs": [
+          "Mark Andrews"
+        ],
+        "rr": false,
+        "info": {
+          "Mark Andrews": "Ravens vs Texans \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Mark Andrews": 428
+        }
+      },
+      {
+        "name": "Opening Statement",
+        "legs": [
+          "Jonathan Taylor"
+        ],
+        "rr": false,
+        "info": {
+          "Jonathan Taylor": "Colts vs Giants \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jonathan Taylor": 512
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "Jordan Mason"
+        ],
+        "rr": false,
+        "info": {
+          "Jordan Mason": "Vikings vs Falcons \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jordan Mason": 220
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Chase Brown"
+        ],
+        "rr": false,
+        "info": {
+          "Chase Brown": "Bengals vs Saints \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Chase Brown": -112
+        }
       }
     ],
     "announced": {
       "Goal Line Back": [
         "Tony Pollard"
+      ],
+      "Bell Cow": [
+        "Woody Marks"
+      ],
+      "Move the Chains": [
+        "Mark Andrews"
+      ],
+      "Opening Statement": [
+        "Jonathan Taylor"
+      ],
+      "Red Zone Target": [
+        "Jordan Mason"
+      ],
+      "The Workhorse": [
+        "Chase Brown"
       ]
     },
     "abets": [
-      "|anytime touchdown|Tony Pollard"
+      "ftd|first touchdown scorer|Jonathan Taylor",
+      "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Jordan Mason",
+      "|anytime touchdown|Mark Andrews",
+      "|anytime touchdown|Tony Pollard",
+      "|anytime touchdown|Woody Marks"
     ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:37:14.651479+00:00"
+    "checked_at": "2026-11-29T16:45:20.787501+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -184,6 +271,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:37:15.243587+00:00"
+    "checked_at": "2026-11-29T16:45:20.957833+00:00"
   }
 }
