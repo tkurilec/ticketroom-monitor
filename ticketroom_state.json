@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:46:14.274904+00:00"
+    "checked_at": "2026-11-29T18:10:26.451574+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -160,7 +160,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:46:16.393244+00:00"
+    "checked_at": "2026-11-29T18:10:28.243740+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "8ab916afbdd220c11ef6d9fe31840c6f56bd8cffdb12ff436d21e7f91106b1a1",
@@ -292,10 +292,12 @@
       "|anytime touchdown|Woody Marks"
     ],
     "slate": "2026-11-29",
-    "hits": [],
+    "hits": [
+      "ftd:Jonathan Taylor"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:46:18.205013+00:00"
+    "checked_at": "2026-11-29T18:10:29.223961+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -306,6 +308,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T17:46:18.437989+00:00"
+    "checked_at": "2026-11-29T18:10:29.564455+00:00"
   }
 }
