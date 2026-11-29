@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T01:00:32.475520+00:00"
+    "checked_at": "2026-11-29T01:20:27.560463+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "4ccab6884602ef34b6206fbdb331b61db46287a2c952a9c10621c46c7a4836f8",
@@ -266,7 +266,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T01:00:36.447516+00:00"
+    "checked_at": "2026-11-29T01:20:29.804710+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -277,10 +277,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T01:00:36.643680+00:00"
+    "checked_at": "2026-11-29T01:20:29.971350+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "d9805bf887bd8e425cc27bd1571ca7e08e189e598ebafb860030311292c85eeb",
+    "hash": "b656cd7e1763583ca9f7ec8151629287e589c36072b3b6c2f458570bc09fd1d8",
     "confirmed": [
       {
         "name": "Brick by Brick",
@@ -328,6 +328,21 @@
         }
       },
       {
+        "name": "Rebar",
+        "legs": [
+          "Anfernee Simons"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Anfernee Simons": "76ers vs Rockets \u00b7 Sat Nov 28 \u00b7 8:30 PM ET"
+        },
+        "odds": {
+          "Anfernee Simons": 100
+        }
+      },
+      {
         "name": "Skyline",
         "legs": [
           "Mikel Brown Jr."
@@ -355,10 +370,14 @@
       ],
       "Cornerstone": [
         "Jared McCain"
+      ],
+      "Rebar": [
+        "Anfernee Simons"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Mikel Brown Jr.",
+      "downtown|under 2.5 threes|Anfernee Simons",
       "downtown|under 2.5 threes|Jared McCain",
       "downtown|under 2.5 threes|Tristan da Silva",
       "downtown|under 3.5 threes|Desmond Bane"
@@ -369,6 +388,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T01:00:38.676415+00:00"
+    "checked_at": "2026-11-29T01:20:31.916267+00:00"
   }
 }

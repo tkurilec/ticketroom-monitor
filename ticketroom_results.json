@@ -4323,6 +4323,20 @@
           "bkey": "downtown|under 2.5 threes|Jared McCain",
           "result": null,
           "pl": null
+        },
+        "Rebar": {
+          "legs": [
+            "Anfernee Simons"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Anfernee Simons": 100
+          },
+          "bkey": "downtown|under 2.5 threes|Anfernee Simons",
+          "result": null,
+          "pl": null
         }
       }
     }
