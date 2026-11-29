@@ -1,23 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-13": {
-        "Both Barrels": {
-          "legs": [
-            "Kai Havertz"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Kai Havertz": -120
-          },
-          "bkey": "|anytime goalscorer|Kai Havertz",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        }
-      },
       "2026-11-14": {
         "Full Stake": {
           "legs": [
@@ -681,8 +664,9 @@
             "Leeds United v Coventry City: Leeds United under 2.5 goals": -218
           },
           "bkey": "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 1
         },
         "Shoulder of the Last Man": {
           "legs": [
@@ -695,8 +679,9 @@
             "Dominic Calvert-Lewin": -100
           },
           "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.0,
+          "legs_hit": 1
         },
         "Low and Hard": {
           "legs": [
@@ -709,8 +694,9 @@
             "Robert Lewandowski": 122
           },
           "bkey": "|anytime goalscorer|Robert Lewandowski",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -2,
+          "legs_hit": 0
         },
         "First Time": {
           "legs": [
@@ -723,8 +709,9 @@
             "Ermedin Demirovic": -100
           },
           "bkey": "|anytime goalscorer|Ermedin Demirovic",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Tap-In": {
           "legs": [
@@ -737,8 +724,9 @@
             "Deniz Undav": 110
           },
           "bkey": "|anytime goalscorer|Deniz Undav",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Far Post": {
           "legs": [
@@ -751,8 +739,9 @@
             "Elye Wahi": 130
           },
           "bkey": "|anytime goalscorer|Elye Wahi",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.2999999999999998,
+          "legs_hit": 1
         },
         "Near Post": {
           "legs": [
@@ -765,8 +754,9 @@
             "Lautaro Martinez": -117
           },
           "bkey": "|anytime goalscorer|Lautaro Martinez",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.8547008547008548,
+          "legs_hit": 1
         },
         "Rebound": {
           "legs": [
@@ -779,8 +769,9 @@
             "Marcus Thuram": -110
           },
           "bkey": "|anytime goalscorer|Marcus Thuram",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.9090909090909092,
+          "legs_hit": 1
         },
         "Target Man": {
           "legs": [
@@ -793,8 +784,9 @@
             "Kylian Mbappe": -296
           },
           "bkey": "|anytime goalscorer|Kylian Mbappe",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.3378378378378377,
+          "legs_hit": 1
         },
         "The Nine": {
           "legs": [
@@ -807,8 +799,9 @@
             "Ousmane Dembele": -145
           },
           "bkey": "|anytime goalscorer|Ousmane Dembele",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.6896551724137931,
+          "legs_hit": 1
         },
         "Six-Yard Box": {
           "legs": [
@@ -821,8 +814,9 @@
             "Milan Iloski": -105
           },
           "bkey": "|anytime goalscorer|Milan Iloski",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.9523809523809523,
+          "legs_hit": 1
         },
         "Gets Across": {
           "legs": [
@@ -835,6 +829,29 @@
             "Sam Surridge": 105
           },
           "bkey": "|anytime goalscorer|Sam Surridge",
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
+        }
+      },
+      "2026-11-29": {
+        "The Totals Board": {
+          "legs": [
+            "Borussia Dortmund v Bayer Leverkusen: Both teams to score",
+            "Como v Juventus: Juventus to score",
+            "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
+            "SC Freiburg v RB Leipzig: Both teams to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Como v Juventus: Juventus to score": -252,
+            "Borussia Dortmund v Bayer Leverkusen: Both teams to score": -225,
+            "SC Freiburg v RB Leipzig: Both teams to score": -214,
+            "Real Sociedad v Sevilla: Sevilla under 1.5 goals": -230
+          },
+          "bkey": "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
           "result": null,
           "pl": null
         }

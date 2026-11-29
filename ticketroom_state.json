@@ -8,83 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T05:00:22.909720+00:00"
+    "checked_at": "2026-11-29T06:45:16.777767+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
+    "hash": "60ae7e1bedbfa49dd01321d54e2d0ed309bf2c0fcf7c3cd8a80336f82df7330d",
+    "confirmed": [
+      {
+        "name": "The Totals Board",
+        "legs": [
+          "Borussia Dortmund v Bayer Leverkusen: Both teams to score",
+          "Como v Juventus: Juventus to score",
+          "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
+          "SC Freiburg v RB Leipzig: Both teams to score"
+        ],
+        "rr": false,
+        "market": "",
+        "kind": "totals",
+        "info": {
+          "Como v Juventus: Juventus to score": "Sun Nov 29 \u00b7 2:45 PM ET",
+          "Borussia Dortmund v Bayer Leverkusen: Both teams to score": "Sun Nov 29 \u00b7 1:30 PM ET",
+          "SC Freiburg v RB Leipzig: Both teams to score": "Sun Nov 29 \u00b7 9:30 AM ET",
+          "Real Sociedad v Sevilla: Sevilla under 1.5 goals": "Sun Nov 29 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Como v Juventus: Juventus to score": -252,
+          "Borussia Dortmund v Bayer Leverkusen: Both teams to score": -225,
+          "SC Freiburg v RB Leipzig: Both teams to score": -214,
+          "Real Sociedad v Sevilla: Sevilla under 1.5 goals": -230
+        }
+      }
+    ],
     "announced": {
-      "Ninety Minutes": [
-        "FC Cincinnati v Nashville SC: Both teams to score",
-        "Leeds United v Coventry City: Leeds United under 2.5 goals",
-        "Portland Timbers v FC Dallas: Both teams to score",
-        "Real Betis v Rayo Vallecano: Rayo Vallecano to score"
-      ],
-      "Shoulder of the Last Man": [
-        "Dominic Calvert-Lewin"
-      ],
-      "Low and Hard": [
-        "Robert Lewandowski"
-      ],
-      "The Talisman": [
-        "Robert Lewandowski"
-      ],
-      "First Time": [
-        "Ermedin Demirovic"
-      ],
-      "Tap-In": [
-        "Deniz Undav"
-      ],
-      "Far Post": [
-        "Elye Wahi"
-      ],
-      "Near Post": [
-        "Lautaro Martinez"
-      ],
-      "Rebound": [
-        "Marcus Thuram"
-      ],
-      "Target Man": [
-        "Kylian Mbappe"
-      ],
-      "The Nine": [
-        "Ousmane Dembele"
-      ],
-      "Six-Yard Box": [
-        "Milan Iloski"
-      ],
-      "Gets Across": [
-        "Sam Surridge"
+      "The Totals Board": [
+        "Borussia Dortmund v Bayer Leverkusen: Both teams to score",
+        "Como v Juventus: Juventus to score",
+        "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
+        "SC Freiburg v RB Leipzig: Both teams to score"
       ]
     },
     "abets": [
-      "totals||FC Cincinnati v Nashville SC: Both teams to score,Leeds United v Coventry City: Leeds United under 2.5 goals,Portland Timbers v FC Dallas: Both teams to score,Real Betis v Rayo Vallecano: Rayo Vallecano to score",
-      "|anytime goalscorer|Deniz Undav",
-      "|anytime goalscorer|Dominic Calvert-Lewin",
-      "|anytime goalscorer|Elye Wahi",
-      "|anytime goalscorer|Ermedin Demirovic",
-      "|anytime goalscorer|Kylian Mbappe",
-      "|anytime goalscorer|Lautaro Martinez",
-      "|anytime goalscorer|Marcus Thuram",
-      "|anytime goalscorer|Milan Iloski",
-      "|anytime goalscorer|Ousmane Dembele",
-      "|anytime goalscorer|Robert Lewandowski",
-      "|anytime goalscorer|Sam Surridge"
+      "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score"
     ],
-    "slate": "2026-11-28",
-    "hits": [
-      "a:Dominic Calvert-Lewin",
-      "a:Elye Wahi",
-      "a:Kylian Mbappe",
-      "a:Lautaro Martinez",
-      "a:Marcus Thuram",
-      "a:Milan Iloski",
-      "a:Ousmane Dembele",
-      "t:Real Betis v Rayo Vallecano: Rayo Vallecano to score"
-    ],
+    "slate": "2026-11-29",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T05:00:23.168090+00:00"
+    "checked_at": "2026-11-29T06:45:18.763230+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T05:00:23.437226+00:00"
+    "checked_at": "2026-11-29T06:45:18.973617+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -131,6 +100,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T05:00:26.421907+00:00"
+    "checked_at": "2026-11-29T06:45:19.381926+00:00"
   }
 }
