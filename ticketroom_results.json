@@ -4309,6 +4309,20 @@
           "bkey": "downtown|over 2.5 threes|Mikel Brown Jr.",
           "result": null,
           "pl": null
+        },
+        "Cornerstone": {
+          "legs": [
+            "Jared McCain"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jared McCain": -115
+          },
+          "bkey": "downtown|under 2.5 threes|Jared McCain",
+          "result": null,
+          "pl": null
         }
       }
     }
