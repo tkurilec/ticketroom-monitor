@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T06:45:16.777767+00:00"
+    "checked_at": "2026-11-29T11:08:11.885340+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "60ae7e1bedbfa49dd01321d54e2d0ed309bf2c0fcf7c3cd8a80336f82df7330d",
+    "hash": "64c2c6df33915a64b7874a2e2aa2ee0cacb90fc62e73e2be101476b2fefa2fbe",
     "confirmed": [
+      {
+        "name": "First Time",
+        "legs": [
+          "Alexander Isak"
+        ],
+        "rr": false,
+        "info": {
+          "Alexander Isak": "Liverpool vs Everton \u00b7 Sun Nov 29 \u00b7 7:00 AM ET"
+        },
+        "odds": {
+          "Alexander Isak": -103
+        }
+      },
       {
         "name": "The Totals Board",
         "legs": [
@@ -44,16 +57,20 @@
         "Como v Juventus: Juventus to score",
         "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
         "SC Freiburg v RB Leipzig: Both teams to score"
+      ],
+      "First Time": [
+        "Alexander Isak"
       ]
     },
     "abets": [
-      "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score"
+      "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
+      "|anytime goalscorer|Alexander Isak"
     ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T06:45:18.763230+00:00"
+    "checked_at": "2026-11-29T11:08:14.406545+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,42 +81,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T06:45:18.973617+00:00"
+    "checked_at": "2026-11-29T11:08:14.562964+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Brick by Brick": [
-        "Desmond Bane"
-      ],
-      "Front Rim": [
-        "Tristan da Silva"
-      ],
-      "Skyline": [
-        "Mikel Brown Jr."
-      ],
-      "Cornerstone": [
-        "Jared McCain"
-      ],
-      "Rebar": [
-        "Anfernee Simons"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Mikel Brown Jr.",
-      "downtown|under 2.5 threes|Anfernee Simons",
-      "downtown|under 2.5 threes|Jared McCain",
-      "downtown|under 2.5 threes|Tristan da Silva",
-      "downtown|under 3.5 threes|Desmond Bane"
-    ],
-    "slate": "2026-11-28",
-    "hits": [
-      "dt:Desmond Bane",
-      "dt:Jared McCain"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-11-29",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T06:45:19.381926+00:00"
+    "checked_at": "2026-11-29T11:08:14.904437+00:00"
   }
 }
