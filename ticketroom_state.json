@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T11:08:11.885340+00:00"
+    "checked_at": "2026-11-29T13:16:13.225710+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "64c2c6df33915a64b7874a2e2aa2ee0cacb90fc62e73e2be101476b2fefa2fbe",
+    "hash": "904282aaec1c5eb44c551bd15386d2f9cd3a6511cfabd3fb7e70b63c81d58e06",
     "confirmed": [
       {
         "name": "First Time",
@@ -24,6 +24,19 @@
         },
         "odds": {
           "Alexander Isak": -103
+        }
+      },
+      {
+        "name": "Gets Across",
+        "legs": [
+          "Jorgen Strand Larsen"
+        ],
+        "rr": false,
+        "info": {
+          "Jorgen Strand Larsen": "Crystal Palace vs Hull City \u00b7 Sun Nov 29 \u00b7 9:05 AM ET"
+        },
+        "odds": {
+          "Jorgen Strand Larsen": 120
         }
       },
       {
@@ -60,17 +73,21 @@
       ],
       "First Time": [
         "Alexander Isak"
+      ],
+      "Gets Across": [
+        "Jorgen Strand Larsen"
       ]
     },
     "abets": [
       "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
-      "|anytime goalscorer|Alexander Isak"
+      "|anytime goalscorer|Alexander Isak",
+      "|anytime goalscorer|Jorgen Strand Larsen"
     ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T11:08:14.406545+00:00"
+    "checked_at": "2026-11-29T13:16:16.638597+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -81,7 +98,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T11:08:14.562964+00:00"
+    "checked_at": "2026-11-29T13:16:16.831417+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -92,6 +109,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T11:08:14.904437+00:00"
+    "checked_at": "2026-11-29T13:16:17.053703+00:00"
   }
 }
