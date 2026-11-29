@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T18:10:26.451574+00:00"
+    "checked_at": "2026-11-29T20:01:15.202540+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -156,11 +156,12 @@
       "a:Donyell Malen",
       "a:Jorgen Strand Larsen",
       "a:Raphinha",
+      "t:Borussia Dortmund v Bayer Leverkusen: Both teams to score",
       "t:SC Freiburg v RB Leipzig: Both teams to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T18:10:28.243740+00:00"
+    "checked_at": "2026-11-29T20:01:17.560608+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "8ab916afbdd220c11ef6d9fe31840c6f56bd8cffdb12ff436d21e7f91106b1a1",
@@ -297,7 +298,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T18:10:29.223961+00:00"
+    "checked_at": "2026-11-29T20:01:18.255161+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -308,6 +309,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T18:10:29.564455+00:00"
+    "checked_at": "2026-11-29T20:01:18.546392+00:00"
   }
 }
