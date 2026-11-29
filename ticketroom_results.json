@@ -2530,6 +2530,20 @@
           "bkey": "|anytime touchdown|Rachaad White",
           "result": null,
           "pl": null
+        },
+        "Inside the Ten": {
+          "legs": [
+            "Deebo Samuel Sr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Deebo Samuel Sr.": 425
+          },
+          "bkey": "|anytime touchdown|Deebo Samuel Sr.",
+          "result": null,
+          "pl": null
         }
       }
     },

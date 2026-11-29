@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:08:14.956311+00:00"
+    "checked_at": "2026-11-29T20:10:17.945070+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -161,10 +161,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:08:16.611233+00:00"
+    "checked_at": "2026-11-29T20:10:20.114893+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "d1738c1e34b5c25eedc2f534a12f3c708c73db52dce6576a617b7c87e36ee0d7",
+    "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -190,6 +190,19 @@
         },
         "odds": {
           "Tony Pollard": 124
+        }
+      },
+      {
+        "name": "Inside the Ten",
+        "legs": [
+          "Deebo Samuel Sr."
+        ],
+        "rr": false,
+        "info": {
+          "Deebo Samuel Sr.": "49ers vs Seahawks \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Deebo Samuel Sr.": 425
         }
       },
       {
@@ -313,11 +326,15 @@
       ],
       "The Checkdown": [
         "Rachaad White"
+      ],
+      "Inside the Ten": [
+        "Deebo Samuel Sr."
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Jonathan Taylor",
       "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Deebo Samuel Sr.",
       "|anytime touchdown|Jack Endries",
       "|anytime touchdown|Jordan Mason",
       "|anytime touchdown|Mark Andrews",
@@ -332,7 +349,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:08:18.757109+00:00"
+    "checked_at": "2026-11-29T20:10:21.955274+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -343,6 +360,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T20:08:18.970434+00:00"
+    "checked_at": "2026-11-29T20:10:22.164788+00:00"
   }
 }
