@@ -2390,7 +2390,22 @@
           "legs_hit": 0
         }
       },
-      "2026-11-29": {}
+      "2026-11-29": {
+        "Goal Line Back": {
+          "legs": [
+            "Tony Pollard"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tony Pollard": 124
+          },
+          "bkey": "|anytime touchdown|Tony Pollard",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-14": {

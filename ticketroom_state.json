@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:28:13.722549+00:00"
+    "checked_at": "2026-11-29T16:37:11.291017+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e0fee84c6f022c6c1ff77f57639c6de330d3a0b0800380236dde99aac12f03f2",
@@ -142,18 +142,38 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:28:15.279301+00:00"
+    "checked_at": "2026-11-29T16:37:13.066613+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "e6a9c23226bc38394a6099e498953017c131e445be08939f3c0bff4c49255b18",
+    "confirmed": [
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Tony Pollard"
+        ],
+        "rr": false,
+        "info": {
+          "Tony Pollard": "Titans vs Jaguars \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Tony Pollard": 124
+        }
+      }
+    ],
+    "announced": {
+      "Goal Line Back": [
+        "Tony Pollard"
+      ]
+    },
+    "abets": [
+      "|anytime touchdown|Tony Pollard"
+    ],
     "slate": "2026-11-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:28:15.471095+00:00"
+    "checked_at": "2026-11-29T16:37:14.651479+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -164,6 +184,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T16:28:15.724798+00:00"
+    "checked_at": "2026-11-29T16:37:15.243587+00:00"
   }
 }
