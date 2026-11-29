@@ -910,6 +910,20 @@
           "bkey": "|anytime goalscorer|Donyell Malen",
           "result": null,
           "pl": null
+        },
+        "Back Post": {
+          "legs": [
+            "Sehrou Guirassy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sehrou Guirassy": 102
+          },
+          "bkey": "|anytime goalscorer|Sehrou Guirassy",
+          "result": null,
+          "pl": null
         }
       }
     },
