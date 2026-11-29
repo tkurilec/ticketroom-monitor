@@ -8,193 +8,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T03:18:12.984364+00:00"
+    "checked_at": "2026-11-29T05:00:22.909720+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "4ccab6884602ef34b6206fbdb331b61db46287a2c952a9c10621c46c7a4836f8",
-    "confirmed": [
-      {
-        "name": "Far Post",
-        "legs": [
-          "Elye Wahi"
-        ],
-        "rr": false,
-        "info": {
-          "Elye Wahi": "Nice vs Troyes \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
-        },
-        "odds": {
-          "Elye Wahi": 130
-        }
-      },
-      {
-        "name": "First Time",
-        "legs": [
-          "Ermedin Demirovic"
-        ],
-        "rr": false,
-        "info": {
-          "Ermedin Demirovic": "VfB Stuttgart vs Eintracht Frankfurt \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Ermedin Demirovic": -100
-        }
-      },
-      {
-        "name": "Gets Across",
-        "legs": [
-          "Sam Surridge"
-        ],
-        "rr": false,
-        "info": {
-          "Sam Surridge": "Nashville SC vs FC Cincinnati \u00b7 Sat Nov 28 \u00b7 6:30 PM ET"
-        },
-        "odds": {
-          "Sam Surridge": 105
-        }
-      },
-      {
-        "name": "Low and Hard",
-        "legs": [
-          "Robert Lewandowski"
-        ],
-        "rr": false,
-        "info": {
-          "Robert Lewandowski": "Chicago Fire FC vs Charlotte FC \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Robert Lewandowski": 122
-        }
-      },
-      {
-        "name": "Near Post",
-        "legs": [
-          "Lautaro Martinez"
-        ],
-        "rr": false,
-        "info": {
-          "Lautaro Martinez": "Internazionale vs Genoa \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
-        },
-        "odds": {
-          "Lautaro Martinez": -117
-        }
-      },
-      {
-        "name": "Ninety Minutes",
-        "legs": [
-          "FC Cincinnati v Nashville SC: Both teams to score",
-          "Leeds United v Coventry City: Leeds United under 2.5 goals",
-          "Portland Timbers v FC Dallas: Both teams to score",
-          "Real Betis v Rayo Vallecano: Rayo Vallecano to score"
-        ],
-        "rr": false,
-        "market": "",
-        "kind": "totals",
-        "info": {
-          "Portland Timbers v FC Dallas: Both teams to score": "Sat Nov 28 \u00b7 10:30 PM ET",
-          "FC Cincinnati v Nashville SC: Both teams to score": "Sat Nov 28 \u00b7 6:30 PM ET",
-          "Real Betis v Rayo Vallecano: Rayo Vallecano to score": "Sat Nov 28 \u00b7 8:00 AM ET",
-          "Leeds United v Coventry City: Leeds United under 2.5 goals": "Sat Nov 28 \u00b7 10:00 AM ET"
-        },
-        "odds": {
-          "Portland Timbers v FC Dallas: Both teams to score": -214,
-          "FC Cincinnati v Nashville SC: Both teams to score": -204,
-          "Real Betis v Rayo Vallecano: Rayo Vallecano to score": -250,
-          "Leeds United v Coventry City: Leeds United under 2.5 goals": -218
-        }
-      },
-      {
-        "name": "Rebound",
-        "legs": [
-          "Marcus Thuram"
-        ],
-        "rr": false,
-        "info": {
-          "Marcus Thuram": "Internazionale vs Genoa \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
-        },
-        "odds": {
-          "Marcus Thuram": -110
-        }
-      },
-      {
-        "name": "Shoulder of the Last Man",
-        "legs": [
-          "Dominic Calvert-Lewin"
-        ],
-        "rr": false,
-        "info": {
-          "Dominic Calvert-Lewin": "Leeds United vs Coventry City \u00b7 Sat Nov 28 \u00b7 10:00 AM ET"
-        },
-        "odds": {
-          "Dominic Calvert-Lewin": -100
-        }
-      },
-      {
-        "name": "Six-Yard Box",
-        "legs": [
-          "Milan Iloski"
-        ],
-        "rr": false,
-        "info": {
-          "Milan Iloski": "Philadelphia Union vs New England Revolution \u00b7 Sat Nov 28 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Milan Iloski": -105
-        }
-      },
-      {
-        "name": "Tap-In",
-        "legs": [
-          "Deniz Undav"
-        ],
-        "rr": false,
-        "info": {
-          "Deniz Undav": "VfB Stuttgart vs Eintracht Frankfurt \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Deniz Undav": 110
-        }
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Kylian Mbappe"
-        ],
-        "rr": false,
-        "info": {
-          "Kylian Mbappe": "Real Madrid vs Alav\u00e9s \u00b7 Sat Nov 28 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Kylian Mbappe": -296
-        }
-      },
-      {
-        "name": "The Nine",
-        "legs": [
-          "Ousmane Dembele"
-        ],
-        "rr": false,
-        "info": {
-          "Ousmane Dembele": "Paris Saint-Germain vs Lorient \u00b7 Sat Nov 28 \u00b7 2:45 PM ET"
-        },
-        "odds": {
-          "Ousmane Dembele": -145
-        }
-      },
-      {
-        "name": "The Talisman",
-        "legs": [
-          "Robert Lewandowski"
-        ],
-        "rr": false,
-        "info": {
-          "Robert Lewandowski": "Chicago Fire FC vs Charlotte FC \u00b7 Sat Nov 28 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Robert Lewandowski": 122
-        },
-        "units": 2
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Ninety Minutes": [
         "FC Cincinnati v Nashville SC: Both teams to score",
@@ -266,7 +84,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T03:18:15.385504+00:00"
+    "checked_at": "2026-11-29T05:00:23.168090+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -277,87 +95,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T03:18:15.608748+00:00"
+    "checked_at": "2026-11-29T05:00:23.437226+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "b656cd7e1763583ca9f7ec8151629287e589c36072b3b6c2f458570bc09fd1d8",
-    "confirmed": [
-      {
-        "name": "Brick by Brick",
-        "legs": [
-          "Desmond Bane"
-        ],
-        "rr": false,
-        "market": "under 3.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Desmond Bane": "Magic vs Wizards \u00b7 Sat Nov 28 \u00b7 5:00 PM ET"
-        },
-        "odds": {
-          "Desmond Bane": -122
-        }
-      },
-      {
-        "name": "Cornerstone",
-        "legs": [
-          "Jared McCain"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Jared McCain": "Thunder vs Bucks \u00b7 Sat Nov 28 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Jared McCain": -115
-        }
-      },
-      {
-        "name": "Front Rim",
-        "legs": [
-          "Tristan da Silva"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Tristan da Silva": "Magic vs Wizards \u00b7 Sat Nov 28 \u00b7 5:00 PM ET"
-        },
-        "odds": {
-          "Tristan da Silva": -106
-        }
-      },
-      {
-        "name": "Rebar",
-        "legs": [
-          "Anfernee Simons"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Anfernee Simons": "76ers vs Rockets \u00b7 Sat Nov 28 \u00b7 8:30 PM ET"
-        },
-        "odds": {
-          "Anfernee Simons": 100
-        }
-      },
-      {
-        "name": "Skyline",
-        "legs": [
-          "Mikel Brown Jr."
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Mikel Brown Jr.": "Nets vs Hornets \u00b7 Sat Nov 28 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Mikel Brown Jr.": 172
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Brick by Brick": [
         "Desmond Bane"
@@ -389,6 +131,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-29T03:18:16.680604+00:00"
+    "checked_at": "2026-11-29T05:00:26.421907+00:00"
   }
 }
