@@ -2544,6 +2544,20 @@
           "bkey": "|anytime touchdown|Deebo Samuel Sr.",
           "result": null,
           "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Denzel Boston"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Denzel Boston": 404
+          },
+          "bkey": "|anytime touchdown|Denzel Boston",
+          "result": null,
+          "pl": null
         }
       }
     },
