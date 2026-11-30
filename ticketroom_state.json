@@ -8,160 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:25:14.715099+00:00"
+    "checked_at": "2026-11-30T01:30:21.235277+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
+    "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
     "confirmed": [
       {
-        "name": "Back Post",
+        "name": "Full-Time Whistle",
         "legs": [
-          "Sehrou Guirassy"
-        ],
-        "rr": false,
-        "info": {
-          "Sehrou Guirassy": "Borussia Dortmund vs Bayer Leverkusen \u00b7 Sun Nov 29 \u00b7 1:30 PM ET"
-        },
-        "odds": {
-          "Sehrou Guirassy": 102
-        }
-      },
-      {
-        "name": "Double Up",
-        "legs": [
-          "Donyell Malen"
-        ],
-        "rr": false,
-        "info": {
-          "Donyell Malen": "AS Roma vs Monza \u00b7 Sun Nov 29 \u00b7 12:00 PM ET"
-        },
-        "odds": {
-          "Donyell Malen": -240
-        },
-        "units": 2
-      },
-      {
-        "name": "First Time",
-        "legs": [
-          "Alexander Isak"
-        ],
-        "rr": false,
-        "info": {
-          "Alexander Isak": "Liverpool vs Everton \u00b7 Sun Nov 29 \u00b7 7:00 AM ET"
-        },
-        "odds": {
-          "Alexander Isak": -103
-        }
-      },
-      {
-        "name": "Gets Across",
-        "legs": [
-          "Jorgen Strand Larsen"
-        ],
-        "rr": false,
-        "info": {
-          "Jorgen Strand Larsen": "Crystal Palace vs Hull City \u00b7 Sun Nov 29 \u00b7 9:05 AM ET"
-        },
-        "odds": {
-          "Jorgen Strand Larsen": 120
-        }
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Donyell Malen"
-        ],
-        "rr": false,
-        "info": {
-          "Donyell Malen": "AS Roma vs Monza \u00b7 Sun Nov 29 \u00b7 12:00 PM ET"
-        },
-        "odds": {
-          "Donyell Malen": -240
-        }
-      },
-      {
-        "name": "The Poacher",
-        "legs": [
-          "Raphinha"
-        ],
-        "rr": false,
-        "info": {
-          "Raphinha": "Barcelona vs Deportivo \u00b7 Sun Nov 29 \u00b7 10:15 AM ET"
-        },
-        "odds": {
-          "Raphinha": -190
-        }
-      },
-      {
-        "name": "The Totals Board",
-        "legs": [
-          "Borussia Dortmund v Bayer Leverkusen: Both teams to score",
-          "Como v Juventus: Juventus to score",
-          "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
-          "SC Freiburg v RB Leipzig: Both teams to score"
+          "Cagliari v AC Milan: Cagliari to score",
+          "Lecce v Atalanta: Lecce under 1.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Como v Juventus: Juventus to score": "Sun Nov 29 \u00b7 2:45 PM ET",
-          "Borussia Dortmund v Bayer Leverkusen: Both teams to score": "Sun Nov 29 \u00b7 1:30 PM ET",
-          "SC Freiburg v RB Leipzig: Both teams to score": "Sun Nov 29 \u00b7 9:30 AM ET",
-          "Real Sociedad v Sevilla: Sevilla under 1.5 goals": "Sun Nov 29 \u00b7 3:00 PM ET"
+          "Lecce v Atalanta: Lecce under 1.5 goals": "Mon Nov 30 \u00b7 12:30 PM ET",
+          "Cagliari v AC Milan: Cagliari to score": "Mon Nov 30 \u00b7 2:45 PM ET"
         },
         "odds": {
-          "Como v Juventus: Juventus to score": -252,
-          "Borussia Dortmund v Bayer Leverkusen: Both teams to score": -225,
-          "SC Freiburg v RB Leipzig: Both teams to score": -214,
-          "Real Sociedad v Sevilla: Sevilla under 1.5 goals": -230
+          "Lecce v Atalanta: Lecce under 1.5 goals": -235,
+          "Cagliari v AC Milan: Cagliari to score": -190
         }
       }
     ],
     "announced": {
-      "The Totals Board": [
-        "Borussia Dortmund v Bayer Leverkusen: Both teams to score",
-        "Como v Juventus: Juventus to score",
-        "Real Sociedad v Sevilla: Sevilla under 1.5 goals",
-        "SC Freiburg v RB Leipzig: Both teams to score"
-      ],
-      "First Time": [
-        "Alexander Isak"
-      ],
-      "Gets Across": [
-        "Jorgen Strand Larsen"
-      ],
-      "The Poacher": [
-        "Raphinha"
-      ],
-      "Double Up": [
-        "Donyell Malen"
-      ],
-      "Target Man": [
-        "Donyell Malen"
-      ],
-      "Back Post": [
-        "Sehrou Guirassy"
+      "Full-Time Whistle": [
+        "Cagliari v AC Milan: Cagliari to score",
+        "Lecce v Atalanta: Lecce under 1.5 goals"
       ]
     },
     "abets": [
-      "totals||Borussia Dortmund v Bayer Leverkusen: Both teams to score,Como v Juventus: Juventus to score,Real Sociedad v Sevilla: Sevilla under 1.5 goals,SC Freiburg v RB Leipzig: Both teams to score",
-      "|anytime goalscorer|Alexander Isak",
-      "|anytime goalscorer|Donyell Malen",
-      "|anytime goalscorer|Jorgen Strand Larsen",
-      "|anytime goalscorer|Raphinha",
-      "|anytime goalscorer|Sehrou Guirassy"
+      "totals||Cagliari v AC Milan: Cagliari to score,Lecce v Atalanta: Lecce under 1.5 goals"
     ],
-    "slate": "2026-11-29",
-    "hits": [
-      "a:Donyell Malen",
-      "a:Jorgen Strand Larsen",
-      "a:Raphinha",
-      "t:Borussia Dortmund v Bayer Leverkusen: Both teams to score",
-      "t:SC Freiburg v RB Leipzig: Both teams to score"
-    ],
+    "slate": "2026-11-30",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:25:17.142398+00:00"
+    "checked_at": "2026-11-30T01:30:23.216119+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
@@ -355,7 +239,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:25:18.128615+00:00"
+    "checked_at": "2026-11-30T01:30:24.833989+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "8b8221f541672343f5537c6f88e1820c38686caad22d9dd9aeed65c274a72d9d",
@@ -426,6 +310,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:25:19.004391+00:00"
+    "checked_at": "2026-11-30T01:30:26.460442+00:00"
   }
 }
