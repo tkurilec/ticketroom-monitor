@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:58:12.240359+00:00"
+    "checked_at": "2026-11-30T04:26:12.378890+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:58:12.883298+00:00"
+    "checked_at": "2026-11-30T04:26:12.781343+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
@@ -239,7 +239,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:58:14.647432+00:00"
+    "checked_at": "2026-11-30T04:26:13.508257+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "c9fc4318df67fbc8d3818b88c7c68c82a6310212335d376a4cb4e46a69560edf",
@@ -364,9 +364,11 @@
       "|first basket|Kris Murray"
     ],
     "slate": "2026-11-29",
-    "hits": [],
+    "hits": [
+      "dt:Jaden McDaniels"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:58:18.999524+00:00"
+    "checked_at": "2026-11-30T04:26:15.306201+00:00"
   }
 }
