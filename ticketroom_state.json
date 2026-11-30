@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:05:15.996914+00:00"
+    "checked_at": "2026-11-30T00:15:17.477802+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "902b897259b44e1bb97d53d9366d012097b3bf4d94bb02d2918066aa6bc1454f",
@@ -161,7 +161,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:05:18.458554+00:00"
+    "checked_at": "2026-11-30T00:15:22.288154+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "fe4e281f9e72df67c05a8fb9d580cc95a5b4584fd20cb10ad17c2f857204737d",
@@ -363,11 +363,12 @@
     "slate": "2026-11-29",
     "hits": [
       "a:Jordan Mason",
+      "a:Trey McBride",
       "ftd:Jonathan Taylor"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:05:20.479816+00:00"
+    "checked_at": "2026-11-30T00:15:24.127113+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "8b8221f541672343f5537c6f88e1820c38686caad22d9dd9aeed65c274a72d9d",
@@ -438,6 +439,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T00:05:21.012850+00:00"
+    "checked_at": "2026-11-30T00:15:25.274219+00:00"
   }
 }
