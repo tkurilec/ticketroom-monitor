@@ -4361,6 +4361,20 @@
           "bkey": "|first basket|Domantas Sabonis",
           "result": null,
           "pl": null
+        },
+        "Rim Rattler": {
+          "legs": [
+            "Jaden McDaniels"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jaden McDaniels": 106
+          },
+          "bkey": "downtown|under 1.5 threes|Jaden McDaniels",
+          "result": null,
+          "pl": null
         }
       }
     }
