@@ -931,6 +931,20 @@
           "bkey": "totals||Cagliari v AC Milan: Cagliari to score,Lecce v Atalanta: Lecce under 1.5 goals",
           "result": null,
           "pl": null
+        },
+        "Heavy Boot": {
+          "legs": [
+            "Nikola Krstovic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Nikola Krstovic": 121
+          },
+          "bkey": "|anytime goalscorer|Nikola Krstovic",
+          "result": null,
+          "pl": null
         }
       }
     },
