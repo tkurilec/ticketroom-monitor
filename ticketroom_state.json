@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T04:26:12.378890+00:00"
+    "checked_at": "2026-11-30T05:00:23.665838+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
@@ -45,144 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T04:26:12.781343+00:00"
+    "checked_at": "2026-11-30T05:00:24.214999+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Woody Marks"
-        ],
-        "rr": false,
-        "info": {
-          "Woody Marks": "Texans vs Ravens \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Woody Marks": 205
-        }
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Tony Pollard"
-        ],
-        "rr": false,
-        "info": {
-          "Tony Pollard": "Titans vs Jaguars \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Tony Pollard": 124
-        }
-      },
-      {
-        "name": "Inside the Ten",
-        "legs": [
-          "Deebo Samuel Sr."
-        ],
-        "rr": false,
-        "info": {
-          "Deebo Samuel Sr.": "49ers vs Seahawks \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Deebo Samuel Sr.": 425
-        }
-      },
-      {
-        "name": "Move the Chains",
-        "legs": [
-          "Mark Andrews"
-        ],
-        "rr": false,
-        "info": {
-          "Mark Andrews": "Ravens vs Texans \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Mark Andrews": 428
-        }
-      },
-      {
-        "name": "Opening Statement",
-        "legs": [
-          "Jonathan Taylor"
-        ],
-        "rr": false,
-        "info": {
-          "Jonathan Taylor": "Colts vs Giants \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Jonathan Taylor": 512
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "Jordan Mason"
-        ],
-        "rr": false,
-        "info": {
-          "Jordan Mason": "Vikings vs Falcons \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Jordan Mason": 220
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Trey McBride"
-        ],
-        "rr": false,
-        "info": {
-          "Trey McBride": "Cardinals vs Commanders \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Trey McBride": 210
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Rachaad White"
-        ],
-        "rr": false,
-        "info": {
-          "Rachaad White": "Commanders vs Cardinals \u00b7 Sun Nov 29 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Rachaad White": 370
-        }
-      },
-      {
-        "name": "The Sneak",
-        "legs": [
-          "Jack Endries"
-        ],
-        "rr": false,
-        "info": {
-          "Jack Endries": "Bengals vs Saints \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Jack Endries": 660
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Chase Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Chase Brown": "Bengals vs Saints \u00b7 Sun Nov 29 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Chase Brown": -112
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Goal Line Back": [
         "Tony Pollard"
@@ -239,102 +106,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T04:26:13.508257+00:00"
+    "checked_at": "2026-11-30T05:00:24.659337+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "c9fc4318df67fbc8d3818b88c7c68c82a6310212335d376a4cb4e46a69560edf",
-    "confirmed": [
-      {
-        "name": "Break the Seal",
-        "legs": [
-          "Jakob Poeltl"
-        ],
-        "rr": false,
-        "info": {
-          "Jakob Poeltl": "Raptors vs Nuggets \u00b7 Sun Nov 29 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Jakob Poeltl": 800
-        },
-        "units": 0.4,
-        "group": "6"
-      },
-      {
-        "name": "First Points",
-        "legs": [
-          "Kris Murray"
-        ],
-        "rr": false,
-        "info": {
-          "Kris Murray": "Grizzlies vs Lakers \u00b7 Sun Nov 29 \u00b7 4:00 PM ET"
-        },
-        "odds": {
-          "Kris Murray": 1600
-        },
-        "units": 0.6,
-        "group": "2"
-      },
-      {
-        "name": "Get on the Board",
-        "legs": [
-          "De'Andre Hunter"
-        ],
-        "rr": false,
-        "info": {
-          "De'Andre Hunter": "Kings vs Timberwolves \u00b7 Sun Nov 29 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "De'Andre Hunter": 1100
-        },
-        "units": 0.2,
-        "group": "10"
-      },
-      {
-        "name": "Open Floor",
-        "legs": [
-          "Christian Braun"
-        ],
-        "rr": false,
-        "info": {
-          "Christian Braun": "Nuggets vs Raptors \u00b7 Sun Nov 29 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Christian Braun": 1700
-        },
-        "units": 0.2,
-        "group": "6"
-      },
-      {
-        "name": "Rim Rattler",
-        "legs": [
-          "Jaden McDaniels"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Jaden McDaniels": "Timberwolves vs Kings \u00b7 Sun Nov 29 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Jaden McDaniels": 106
-        }
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "Domantas Sabonis"
-        ],
-        "rr": false,
-        "info": {
-          "Domantas Sabonis": "Kings vs Timberwolves \u00b7 Sun Nov 29 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Domantas Sabonis": 750
-        },
-        "units": 0.4,
-        "group": "10"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "First Points": [
         "Kris Murray"
@@ -369,6 +145,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T04:26:15.306201+00:00"
+    "checked_at": "2026-11-30T05:00:25.523334+00:00"
   }
 }
