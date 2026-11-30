@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:30:21.235277+00:00"
+    "checked_at": "2026-11-30T01:40:16.209759+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:30:23.216119+00:00"
+    "checked_at": "2026-11-30T01:40:16.884999+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "0f843a703681bd155fcb517d1abcf07e2134c3a372fd8da96d8b275617dc88d9",
@@ -239,10 +239,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:30:24.833989+00:00"
+    "checked_at": "2026-11-30T01:40:18.645039+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "8b8221f541672343f5537c6f88e1820c38686caad22d9dd9aeed65c274a72d9d",
+    "hash": "2f91b0b0884e6d471291a01802399e7f40db27bcf22c702e650576b8c53fd025",
     "confirmed": [
       {
         "name": "Break the Seal",
@@ -275,6 +275,21 @@
         "group": "2"
       },
       {
+        "name": "Get on the Board",
+        "legs": [
+          "De'Andre Hunter"
+        ],
+        "rr": false,
+        "info": {
+          "De'Andre Hunter": "Kings vs Timberwolves \u00b7 Sun Nov 29 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "De'Andre Hunter": 1100
+        },
+        "units": 0.2,
+        "group": "10"
+      },
+      {
         "name": "Open Floor",
         "legs": [
           "Christian Braun"
@@ -288,6 +303,21 @@
         },
         "units": 0.2,
         "group": "6"
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Domantas Sabonis"
+        ],
+        "rr": false,
+        "info": {
+          "Domantas Sabonis": "Kings vs Timberwolves \u00b7 Sun Nov 29 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Domantas Sabonis": 750
+        },
+        "units": 0.4,
+        "group": "10"
       }
     ],
     "announced": {
@@ -299,10 +329,18 @@
       ],
       "Open Floor": [
         "Christian Braun"
+      ],
+      "Get on the Board": [
+        "De'Andre Hunter"
+      ],
+      "Tip-Off Call": [
+        "Domantas Sabonis"
       ]
     },
     "abets": [
       "|first basket|Christian Braun",
+      "|first basket|De'Andre Hunter",
+      "|first basket|Domantas Sabonis",
       "|first basket|Jakob Poeltl",
       "|first basket|Kris Murray"
     ],
@@ -310,6 +348,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T01:30:26.460442+00:00"
+    "checked_at": "2026-11-30T01:40:21.502591+00:00"
   }
 }
