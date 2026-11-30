@@ -2491,248 +2491,6 @@
       "2026-11-30": {}
     },
     "NBA Board": {
-      "2026-11-14": {
-        "Bricklayer": {
-          "legs": [
-            "Nikola Jokic"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Nikola Jokic": -140
-          },
-          "bkey": "downtown|under 1.5 threes|Nikola Jokic",
-          "result": "won",
-          "pl": 0.7142857142857144,
-          "legs_hit": 1
-        },
-        "Building Code": {
-          "legs": [
-            "Jaylon Tyson"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jaylon Tyson": -115
-          },
-          "bkey": "downtown|under 2.5 threes|Jaylon Tyson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Early Offense": {
-          "legs": [
-            "Thomas Bryant"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Thomas Bryant": 1000
-          },
-          "bkey": "|first basket|Thomas Bryant",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Ice Breaker": {
-          "legs": [
-            "Mario Hezonja"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Mario Hezonja": 1000
-          },
-          "bkey": "|first basket|Mario Hezonja",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Under Construction": {
-          "legs": [
-            "Tyrese Proctor"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tyrese Proctor": -112
-          },
-          "bkey": "downtown|under 1.5 threes|Tyrese Proctor",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Touch": {
-          "legs": [
-            "Davion Mitchell"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Davion Mitchell": 1300
-          },
-          "bkey": "|first basket|Davion Mitchell",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Lead the Break": {
-          "legs": [
-            "Klay Thompson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Klay Thompson": 1000
-          },
-          "bkey": "|first basket|Klay Thompson",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Back Iron": {
-          "legs": [
-            "Duncan Robinson"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Duncan Robinson": -128
-          },
-          "bkey": "downtown|under 3.5 threes|Duncan Robinson",
-          "result": "won",
-          "pl": 0.78125,
-          "legs_hit": 1
-        },
-        "Brick by Brick": {
-          "legs": [
-            "Cedric Coward"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Cedric Coward": 122
-          },
-          "bkey": "downtown|under 1.5 threes|Cedric Coward",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Cinder Block": {
-          "legs": [
-            "Cade Cunningham"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Cade Cunningham": -138
-          },
-          "bkey": "downtown|under 2.5 threes|Cade Cunningham",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Front Rim": {
-          "legs": [
-            "Julius Randle"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Julius Randle": -128
-          },
-          "bkey": "downtown|under 1.5 threes|Julius Randle",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Load-Bearing Wall": {
-          "legs": [
-            "LaMelo Ball"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "LaMelo Ball": -104
-          },
-          "bkey": "downtown|under 3.5 threes|LaMelo Ball",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Mortar Mix": {
-          "legs": [
-            "Jaden McDaniels"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jaden McDaniels": -132
-          },
-          "bkey": "downtown|under 1.5 threes|Jaden McDaniels",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Clay": {
-          "legs": [
-            "Terrence Shannon Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Terrence Shannon Jr.": -166
-          },
-          "bkey": "downtown|under 1.5 threes|Terrence Shannon Jr.",
-          "result": "won",
-          "pl": 0.6024096385542168,
-          "legs_hit": 1
-        },
-        "The Starter": {
-          "legs": [
-            "Day'Ron Sharpe"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Day'Ron Sharpe": 1300
-          },
-          "bkey": "|first basket|Day'Ron Sharpe",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Two Points": {
-          "legs": [
-            "Zach Collins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Zach Collins": 1000
-          },
-          "bkey": "|first basket|Zach Collins",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-11-15": {
         "Mortar Mix": {
           "legs": [
@@ -4224,8 +3982,9 @@
             "Kris Murray": 1600
           },
           "bkey": "|first basket|Kris Murray",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Break the Seal": {
           "legs": [
@@ -4238,8 +3997,9 @@
             "Jakob Poeltl": 800
           },
           "bkey": "|first basket|Jakob Poeltl",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         },
         "Open Floor": {
           "legs": [
@@ -4252,8 +4012,9 @@
             "Christian Braun": 1700
           },
           "bkey": "|first basket|Christian Braun",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Get on the Board": {
           "legs": [
@@ -4266,8 +4027,9 @@
             "De'Andre Hunter": 1100
           },
           "bkey": "|first basket|De'Andre Hunter",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Tip-Off Call": {
           "legs": [
@@ -4280,8 +4042,9 @@
             "Domantas Sabonis": 750
           },
           "bkey": "|first basket|Domantas Sabonis",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         },
         "Rim Rattler": {
           "legs": [
@@ -4294,10 +4057,12 @@
             "Jaden McDaniels": 106
           },
           "bkey": "downtown|under 1.5 threes|Jaden McDaniels",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.06,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-11-30": {}
     }
   },
   "recap_sent": "2026-11-29",

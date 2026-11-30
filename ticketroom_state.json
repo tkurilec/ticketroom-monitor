@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:27:13.700460+00:00"
+    "checked_at": "2026-11-30T11:06:19.174399+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:27:14.356794+00:00"
+    "checked_at": "2026-11-30T11:06:19.645020+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,45 +56,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:27:14.673070+00:00"
+    "checked_at": "2026-11-30T11:06:19.802872+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Points": [
-        "Kris Murray"
-      ],
-      "Break the Seal": [
-        "Jakob Poeltl"
-      ],
-      "Open Floor": [
-        "Christian Braun"
-      ],
-      "Get on the Board": [
-        "De'Andre Hunter"
-      ],
-      "Tip-Off Call": [
-        "Domantas Sabonis"
-      ],
-      "Rim Rattler": [
-        "Jaden McDaniels"
-      ]
-    },
-    "abets": [
-      "downtown|under 1.5 threes|Jaden McDaniels",
-      "|first basket|Christian Braun",
-      "|first basket|De'Andre Hunter",
-      "|first basket|Domantas Sabonis",
-      "|first basket|Jakob Poeltl",
-      "|first basket|Kris Murray"
-    ],
-    "slate": "2026-11-29",
-    "hits": [
-      "dt:Jaden McDaniels"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-11-30",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:27:16.185616+00:00"
+    "checked_at": "2026-11-30T11:06:20.142423+00:00"
   }
 }
