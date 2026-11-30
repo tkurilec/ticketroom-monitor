@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:00:23.665838+00:00"
+    "checked_at": "2026-11-30T05:27:13.700460+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "82f9d6dc459553cb70575eb315406cdb6fdf9b1739775ae7b7ab9a0bd96e1a6d",
@@ -45,68 +45,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:00:24.214999+00:00"
+    "checked_at": "2026-11-30T05:27:14.356794+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Goal Line Back": [
-        "Tony Pollard"
-      ],
-      "Bell Cow": [
-        "Woody Marks"
-      ],
-      "Move the Chains": [
-        "Mark Andrews"
-      ],
-      "Opening Statement": [
-        "Jonathan Taylor"
-      ],
-      "Red Zone Target": [
-        "Jordan Mason"
-      ],
-      "The Workhorse": [
-        "Chase Brown"
-      ],
-      "The Sneak": [
-        "Jack Endries"
-      ],
-      "Short Yardage": [
-        "Trey McBride"
-      ],
-      "The Checkdown": [
-        "Rachaad White"
-      ],
-      "Inside the Ten": [
-        "Deebo Samuel Sr."
-      ],
-      "First Read": [
-        "Denzel Boston"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Jonathan Taylor",
-      "|anytime touchdown|Chase Brown",
-      "|anytime touchdown|Deebo Samuel Sr.",
-      "|anytime touchdown|Denzel Boston",
-      "|anytime touchdown|Jack Endries",
-      "|anytime touchdown|Jordan Mason",
-      "|anytime touchdown|Mark Andrews",
-      "|anytime touchdown|Rachaad White",
-      "|anytime touchdown|Tony Pollard",
-      "|anytime touchdown|Trey McBride",
-      "|anytime touchdown|Woody Marks"
-    ],
-    "slate": "2026-11-29",
-    "hits": [
-      "a:Jordan Mason",
-      "a:Trey McBride",
-      "ftd:Jonathan Taylor"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-11-30",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:00:24.659337+00:00"
+    "checked_at": "2026-11-30T05:27:14.673070+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -145,6 +95,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T05:00:25.523334+00:00"
+    "checked_at": "2026-11-30T05:27:16.185616+00:00"
   }
 }

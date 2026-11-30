@@ -935,97 +935,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-02": {
-        "Bell Cow": {
-          "legs": [
-            "Jadarian Price"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jadarian Price": 330
-          },
-          "bkey": "|anytime touchdown|Jadarian Price",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Nick Kallerup"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Nick Kallerup": 2800
-          },
-          "bkey": "|anytime touchdown|Nick Kallerup",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Jahdae Walker"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jahdae Walker": 1941
-          },
-          "bkey": "|anytime touchdown|Jahdae Walker",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Strike First": {
-          "legs": [
-            "Jaxon Smith-Njigba"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jaxon Smith-Njigba": 562
-          },
-          "bkey": "ftd|first touchdown scorer|Jaxon Smith-Njigba",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Emanuel Wilson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Emanuel Wilson": 350
-          },
-          "bkey": "|anytime touchdown|Emanuel Wilson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "King of the End Zone: Jaxon Smith-Njigba": {
-          "legs": [
-            "Jaxon Smith-Njigba"
-          ],
-          "kind": "longtd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jaxon Smith-Njigba": -110
-          },
-          "bkey": "longtd|longest touchdown scorer|Jaxon Smith-Njigba",
-          "result": "won",
-          "pl": 0.9090909090909092
-        }
-      },
       "2026-11-05": {
         "Short Yardage": {
           "legs": [
@@ -2423,8 +2332,9 @@
             "Tony Pollard": 124
           },
           "bkey": "|anytime touchdown|Tony Pollard",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Bell Cow": {
           "legs": [
@@ -2437,8 +2347,9 @@
             "Woody Marks": 205
           },
           "bkey": "|anytime touchdown|Woody Marks",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Move the Chains": {
           "legs": [
@@ -2451,8 +2362,9 @@
             "Mark Andrews": 428
           },
           "bkey": "|anytime touchdown|Mark Andrews",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Opening Statement": {
           "legs": [
@@ -2465,8 +2377,9 @@
             "Jonathan Taylor": 512
           },
           "bkey": "ftd|first touchdown scorer|Jonathan Taylor",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 5.12,
+          "legs_hit": 1
         },
         "Red Zone Target": {
           "legs": [
@@ -2479,8 +2392,9 @@
             "Jordan Mason": 220
           },
           "bkey": "|anytime touchdown|Jordan Mason",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.2,
+          "legs_hit": 1
         },
         "The Workhorse": {
           "legs": [
@@ -2493,8 +2407,9 @@
             "Chase Brown": -112
           },
           "bkey": "|anytime touchdown|Chase Brown",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Sneak": {
           "legs": [
@@ -2507,8 +2422,9 @@
             "Jack Endries": 660
           },
           "bkey": "|anytime touchdown|Jack Endries",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Short Yardage": {
           "legs": [
@@ -2521,8 +2437,9 @@
             "Trey McBride": 210
           },
           "bkey": "|anytime touchdown|Trey McBride",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.1,
+          "legs_hit": 1
         },
         "The Checkdown": {
           "legs": [
@@ -2535,8 +2452,9 @@
             "Rachaad White": 370
           },
           "bkey": "|anytime touchdown|Rachaad White",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Inside the Ten": {
           "legs": [
@@ -2549,8 +2467,9 @@
             "Deebo Samuel Sr.": 425
           },
           "bkey": "|anytime touchdown|Deebo Samuel Sr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Read": {
           "legs": [
@@ -2563,11 +2482,13 @@
             "Denzel Boston": 404
           },
           "bkey": "|anytime touchdown|Denzel Boston",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-11-30": {}
     },
     "NBA Board": {
       "2026-11-14": {
