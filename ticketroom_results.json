@@ -4076,7 +4076,22 @@
           "legs_hit": 1
         }
       },
-      "2026-11-30": {}
+      "2026-11-30": {
+        "Final Inspection": {
+          "legs": [
+            "Grayson Allen"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Grayson Allen": 114
+          },
+          "bkey": "downtown|over 2.5 threes|Grayson Allen",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-11-30",
