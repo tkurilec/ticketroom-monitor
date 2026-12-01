@@ -3985,7 +3985,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-01": {}
+      "2026-12-01": {
+        "Bricklayer": {
+          "legs": [
+            "LeBron James"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "LeBron James": -132
+          },
+          "bkey": "downtown|under 1.5 threes|LeBron James",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-01",

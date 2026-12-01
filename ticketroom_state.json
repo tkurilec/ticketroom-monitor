@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T21:54:20.493255+00:00"
+    "checked_at": "2026-12-01T23:35:15.366432+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6aebe0430df3816d79a521f0b632e5330d941e21ab05a13d222ee50f5f0ddf64",
@@ -94,7 +94,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T21:54:21.236664+00:00"
+    "checked_at": "2026-12-01T23:35:15.996473+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -138,17 +138,39 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T21:54:21.426259+00:00"
+    "checked_at": "2026-12-01T23:35:16.175260+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "e9a806d67d5ef27a68b8a8938a20cedf1cec0bc719dcbc8512c453f96c14d83f",
+    "confirmed": [
+      {
+        "name": "Bricklayer",
+        "legs": [
+          "LeBron James"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "LeBron James": "76ers vs Grizzlies \u00b7 Tue Dec 1 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "LeBron James": -132
+        }
+      }
+    ],
+    "announced": {
+      "Bricklayer": [
+        "LeBron James"
+      ]
+    },
+    "abets": [
+      "downtown|under 1.5 threes|LeBron James"
+    ],
     "slate": "2026-12-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T21:54:21.913049+00:00"
+    "checked_at": "2026-12-01T23:35:18.186176+00:00"
   }
 }
