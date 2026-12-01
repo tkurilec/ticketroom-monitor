@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:24:14.589678+00:00"
+    "checked_at": "2026-12-01T00:44:13.133343+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "4d95b87be30e81701c8afbb1f13968e812be4cf3af2197ba5b254c1c4173963c",
@@ -82,7 +82,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:24:15.421529+00:00"
+    "checked_at": "2026-12-01T00:44:13.604926+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
@@ -217,10 +217,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:24:15.811041+00:00"
+    "checked_at": "2026-12-01T00:44:13.800701+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "8c089006bbaeb5c9c910276e41c8c5d2037be7f439901860ee3948f5c784aa71",
+    "hash": "58e326adb59fa2d93c04c86390390672ca2a1d562e4267a21b2d2b23754249be",
     "confirmed": [
       {
         "name": "Brick Wall",
@@ -238,6 +238,51 @@
         }
       },
       {
+        "name": "Bricklayer",
+        "legs": [
+          "Stephon Castle"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Stephon Castle": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Stephon Castle": -146
+        }
+      },
+      {
+        "name": "Clank",
+        "legs": [
+          "Devin Vassell"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Devin Vassell": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Devin Vassell": -130
+        }
+      },
+      {
+        "name": "Crane Operator",
+        "legs": [
+          "Zaccharie Risacher"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Zaccharie Risacher": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Zaccharie Risacher": 210
+        }
+      },
+      {
         "name": "Final Inspection",
         "legs": [
           "Grayson Allen"
@@ -251,6 +296,66 @@
         "odds": {
           "Grayson Allen": 114
         }
+      },
+      {
+        "name": "Grout Line",
+        "legs": [
+          "Paul George"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Paul George": "Celtics vs Mavericks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Paul George": -110
+        }
+      },
+      {
+        "name": "Iron Out",
+        "legs": [
+          "Cooper Flagg"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Cooper Flagg": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Cooper Flagg": 102
+        }
+      },
+      {
+        "name": "Pallet of Bricks",
+        "legs": [
+          "P.J. Washington Jr."
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "P.J. Washington Jr.": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "P.J. Washington Jr.": 110
+        }
+      },
+      {
+        "name": "Under Construction",
+        "legs": [
+          "Julian Champagnie"
+        ],
+        "rr": false,
+        "market": "under 3.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Julian Champagnie": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Julian Champagnie": -148
+        }
       }
     ],
     "announced": {
@@ -259,16 +364,44 @@
       ],
       "Brick Wall": [
         "Kenrich Williams"
+      ],
+      "Bricklayer": [
+        "Stephon Castle"
+      ],
+      "Clank": [
+        "Devin Vassell"
+      ],
+      "Crane Operator": [
+        "Zaccharie Risacher"
+      ],
+      "Grout Line": [
+        "Paul George"
+      ],
+      "Iron Out": [
+        "Cooper Flagg"
+      ],
+      "Pallet of Bricks": [
+        "P.J. Washington Jr."
+      ],
+      "Under Construction": [
+        "Julian Champagnie"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Zaccharie Risacher",
       "downtown|over 2.5 threes|Grayson Allen",
-      "downtown|under 1.5 threes|Kenrich Williams"
+      "downtown|under 1.5 threes|Cooper Flagg",
+      "downtown|under 1.5 threes|Kenrich Williams",
+      "downtown|under 1.5 threes|P.J. Washington Jr.",
+      "downtown|under 2.5 threes|Devin Vassell",
+      "downtown|under 2.5 threes|Paul George",
+      "downtown|under 2.5 threes|Stephon Castle",
+      "downtown|under 3.5 threes|Julian Champagnie"
     ],
     "slate": "2026-11-30",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:24:18.231863+00:00"
+    "checked_at": "2026-12-01T00:44:15.710764+00:00"
   }
 }

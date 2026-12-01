@@ -4203,6 +4203,104 @@
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
           "result": null,
           "pl": null
+        },
+        "Bricklayer": {
+          "legs": [
+            "Stephon Castle"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Stephon Castle": -146
+          },
+          "bkey": "downtown|under 2.5 threes|Stephon Castle",
+          "result": null,
+          "pl": null
+        },
+        "Clank": {
+          "legs": [
+            "Devin Vassell"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Devin Vassell": -130
+          },
+          "bkey": "downtown|under 2.5 threes|Devin Vassell",
+          "result": null,
+          "pl": null
+        },
+        "Crane Operator": {
+          "legs": [
+            "Zaccharie Risacher"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Zaccharie Risacher": 210
+          },
+          "bkey": "downtown|over 1.5 threes|Zaccharie Risacher",
+          "result": null,
+          "pl": null
+        },
+        "Grout Line": {
+          "legs": [
+            "Paul George"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Paul George": -110
+          },
+          "bkey": "downtown|under 2.5 threes|Paul George",
+          "result": null,
+          "pl": null
+        },
+        "Iron Out": {
+          "legs": [
+            "Cooper Flagg"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Cooper Flagg": 102
+          },
+          "bkey": "downtown|under 1.5 threes|Cooper Flagg",
+          "result": null,
+          "pl": null
+        },
+        "Pallet of Bricks": {
+          "legs": [
+            "P.J. Washington Jr."
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "P.J. Washington Jr.": 110
+          },
+          "bkey": "downtown|under 1.5 threes|P.J. Washington Jr.",
+          "result": null,
+          "pl": null
+        },
+        "Under Construction": {
+          "legs": [
+            "Julian Champagnie"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Julian Champagnie": -148
+          },
+          "bkey": "downtown|under 3.5 threes|Julian Champagnie",
+          "result": null,
+          "pl": null
         }
       }
     }
