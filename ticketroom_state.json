@@ -8,81 +8,40 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:44:13.133343+00:00"
+    "checked_at": "2026-12-01T01:29:12.883741+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "4d95b87be30e81701c8afbb1f13968e812be4cf3af2197ba5b254c1c4173963c",
+    "hash": "f36fe0e027bdf90153e753c9d7a23523d4e7653f6cff2bf454a5838db4b7d255",
     "confirmed": [
       {
-        "name": "Full-Time Whistle",
+        "name": "The Net Count",
         "legs": [
-          "Cagliari v AC Milan: Cagliari to score",
-          "Lecce v Atalanta: Lecce under 1.5 goals"
+          "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Lecce v Atalanta: Lecce under 1.5 goals": "Mon Nov 30 \u00b7 12:30 PM ET",
-          "Cagliari v AC Milan: Cagliari to score": "Mon Nov 30 \u00b7 2:45 PM ET"
+          "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals": "Tue Dec 1 \u00b7 3:00 PM ET"
         },
         "odds": {
-          "Lecce v Atalanta: Lecce under 1.5 goals": -235,
-          "Cagliari v AC Milan: Cagliari to score": -190
-        }
-      },
-      {
-        "name": "Heavy Boot",
-        "legs": [
-          "Nikola Krstovic"
-        ],
-        "rr": false,
-        "info": {
-          "Nikola Krstovic": "Atalanta vs Lecce \u00b7 Mon Nov 30 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Nikola Krstovic": 121
-        },
-        "units": 2
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Nikola Krstovic"
-        ],
-        "rr": false,
-        "info": {
-          "Nikola Krstovic": "Atalanta vs Lecce \u00b7 Mon Nov 30 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Nikola Krstovic": 121
+          "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals": -162
         }
       }
     ],
     "announced": {
-      "Full-Time Whistle": [
-        "Cagliari v AC Milan: Cagliari to score",
-        "Lecce v Atalanta: Lecce under 1.5 goals"
-      ],
-      "Heavy Boot": [
-        "Nikola Krstovic"
-      ],
-      "Target Man": [
-        "Nikola Krstovic"
+      "The Net Count": [
+        "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
       ]
     },
     "abets": [
-      "totals||Cagliari v AC Milan: Cagliari to score,Lecce v Atalanta: Lecce under 1.5 goals",
-      "|anytime goalscorer|Nikola Krstovic"
+      "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
     ],
-    "slate": "2026-11-30",
-    "hits": [
-      "a:Nikola Krstovic",
-      "t:Lecce v Atalanta: Lecce under 1.5 goals"
-    ],
+    "slate": "2026-12-01",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:44:13.604926+00:00"
+    "checked_at": "2026-12-01T01:29:14.788651+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
@@ -217,7 +176,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:44:13.800701+00:00"
+    "checked_at": "2026-12-01T01:29:15.161948+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "58e326adb59fa2d93c04c86390390672ca2a1d562e4267a21b2d2b23754249be",
@@ -402,6 +361,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:44:15.710764+00:00"
+    "checked_at": "2026-12-01T01:29:17.129063+00:00"
   }
 }
