@@ -2499,8 +2499,9 @@
             "Chuba Hubbard": 102
           },
           "bkey": "|anytime touchdown|Chuba Hubbard",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.02,
+          "legs_hit": 1
         },
         "Goal Line Back": {
           "legs": [
@@ -2513,8 +2514,9 @@
             "Xavier Legette": 1800
           },
           "bkey": "|anytime touchdown|Xavier Legette",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Plant the Flag": {
           "legs": [
@@ -2527,8 +2529,9 @@
             "Bucky Irving": 425
           },
           "bkey": "ftd|first touchdown scorer|Bucky Irving",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Red Zone Target": {
           "legs": [
@@ -2541,8 +2544,9 @@
             "Ja'Tavion Sanders": 4000
           },
           "bkey": "|anytime touchdown|Ja'Tavion Sanders",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Short Yardage": {
           "legs": [
@@ -2555,8 +2559,9 @@
             "Kameron Johnson": 2800
           },
           "bkey": "|anytime touchdown|Kameron Johnson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Checkdown": {
           "legs": [
@@ -2569,8 +2574,9 @@
             "Bauer Sharp": 2400
           },
           "bkey": "|anytime touchdown|Bauer Sharp",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -2583,8 +2589,9 @@
             "Bucky Irving": -132
           },
           "bkey": "|anytime touchdown|Bucky Irving",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.7575757575757576,
+          "legs_hit": 1
         }
       }
     },
@@ -3953,7 +3960,7 @@
       "2026-12-01": {}
     }
   },
-  "recap_sent": "2026-11-30",
+  "recap_sent": "2026-12-01",
   "daily": {
     "Soccer Board": {
       "2026-11-02": {
@@ -4109,6 +4116,13 @@
         "v": 0,
         "pl": -0.44,
         "unk": 0
+      },
+      "2026-11-30": {
+        "w": 1,
+        "l": 1,
+        "v": 0,
+        "pl": 1.42,
+        "unk": 0
       }
     },
     "NFL Board": {
@@ -4208,6 +4222,13 @@
         "l": 8,
         "v": 0,
         "pl": 1.42,
+        "unk": 0
+      },
+      "2026-11-30": {
+        "w": 2,
+        "l": 5,
+        "v": 0,
+        "pl": -3.22,
         "unk": 0
       }
     },
@@ -4476,6 +4497,13 @@
         "l": 5,
         "v": 0,
         "pl": -0.74,
+        "unk": 0
+      },
+      "2026-11-30": {
+        "w": 3,
+        "l": 8,
+        "v": 0,
+        "pl": -5.08,
         "unk": 0
       }
     }
