@@ -930,6 +930,34 @@
           "bkey": "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals",
           "result": null,
           "pl": null
+        },
+        "Both Barrels": {
+          "legs": [
+            "Lautaro Martinez"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Lautaro Martinez": -115
+          },
+          "bkey": "|anytime goalscorer|Lautaro Martinez",
+          "result": null,
+          "pl": null
+        },
+        "The Poacher": {
+          "legs": [
+            "Francesco Pio Esposito"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Francesco Pio Esposito": -115
+          },
+          "bkey": "|anytime goalscorer|Francesco Pio Esposito",
+          "result": null,
+          "pl": null
         }
       }
     },

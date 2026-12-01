@@ -8,11 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T11:05:27.198473+00:00"
+    "checked_at": "2026-12-01T19:14:15.606367+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "f36fe0e027bdf90153e753c9d7a23523d4e7653f6cff2bf454a5838db4b7d255",
+    "hash": "6aebe0430df3816d79a521f0b632e5330d941e21ab05a13d222ee50f5f0ddf64",
     "confirmed": [
+      {
+        "name": "Both Barrels",
+        "legs": [
+          "Lautaro Martinez"
+        ],
+        "rr": false,
+        "info": {
+          "Lautaro Martinez": "Internazionale vs Genoa \u00b7 Tue Dec 1 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Lautaro Martinez": -115
+        },
+        "units": 2
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Lautaro Martinez"
+        ],
+        "rr": false,
+        "info": {
+          "Lautaro Martinez": "Internazionale vs Genoa \u00b7 Tue Dec 1 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Lautaro Martinez": -115
+        }
+      },
       {
         "name": "The Net Count",
         "legs": [
@@ -27,21 +54,45 @@
         "odds": {
           "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals": -162
         }
+      },
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Francesco Pio Esposito"
+        ],
+        "rr": false,
+        "info": {
+          "Francesco Pio Esposito": "Internazionale vs Genoa \u00b7 Tue Dec 1 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Francesco Pio Esposito": -115
+        }
       }
     ],
     "announced": {
       "The Net Count": [
         "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
+      ],
+      "Both Barrels": [
+        "Lautaro Martinez"
+      ],
+      "Target Man": [
+        "Lautaro Martinez"
+      ],
+      "The Poacher": [
+        "Francesco Pio Esposito"
       ]
     },
     "abets": [
-      "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
+      "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals",
+      "|anytime goalscorer|Francesco Pio Esposito",
+      "|anytime goalscorer|Lautaro Martinez"
     ],
     "slate": "2026-12-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T11:05:27.612521+00:00"
+    "checked_at": "2026-12-01T19:14:17.498242+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -85,7 +136,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T11:05:27.750170+00:00"
+    "checked_at": "2026-12-01T19:14:17.714639+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -96,6 +147,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T11:05:28.115183+00:00"
+    "checked_at": "2026-12-01T19:14:17.991130+00:00"
   }
 }
