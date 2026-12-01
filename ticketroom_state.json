@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:00:27.581096+00:00"
+    "checked_at": "2026-12-01T00:24:14.589678+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "4d95b87be30e81701c8afbb1f13968e812be4cf3af2197ba5b254c1c4173963c",
@@ -82,7 +82,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:00:28.559253+00:00"
+    "checked_at": "2026-12-01T00:24:15.421529+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
@@ -217,11 +217,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:00:30.177095+00:00"
+    "checked_at": "2026-12-01T00:24:15.811041+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "2a20277608d169b88deeb56d8d74d184dd6ed3022bb12ae3bf04fa99c00b4e8b",
+    "hash": "8c089006bbaeb5c9c910276e41c8c5d2037be7f439901860ee3948f5c784aa71",
     "confirmed": [
+      {
+        "name": "Brick Wall",
+        "legs": [
+          "Kenrich Williams"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Kenrich Williams": "Thunder vs Nets \u00b7 Mon Nov 30 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Kenrich Williams": -146
+        }
+      },
       {
         "name": "Final Inspection",
         "legs": [
@@ -241,15 +256,19 @@
     "announced": {
       "Final Inspection": [
         "Grayson Allen"
+      ],
+      "Brick Wall": [
+        "Kenrich Williams"
       ]
     },
     "abets": [
-      "downtown|over 2.5 threes|Grayson Allen"
+      "downtown|over 2.5 threes|Grayson Allen",
+      "downtown|under 1.5 threes|Kenrich Williams"
     ],
     "slate": "2026-11-30",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T00:00:30.644894+00:00"
+    "checked_at": "2026-12-01T00:24:18.231863+00:00"
   }
 }

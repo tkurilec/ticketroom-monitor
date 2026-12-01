@@ -4189,6 +4189,20 @@
           "bkey": "downtown|over 2.5 threes|Grayson Allen",
           "result": null,
           "pl": null
+        },
+        "Brick Wall": {
+          "legs": [
+            "Kenrich Williams"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenrich Williams": -146
+          },
+          "bkey": "downtown|under 1.5 threes|Kenrich Williams",
+          "result": null,
+          "pl": null
         }
       }
     }
