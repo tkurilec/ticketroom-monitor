@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T23:54:12.094241+00:00"
+    "checked_at": "2026-12-01T00:00:27.581096+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "4d95b87be30e81701c8afbb1f13968e812be4cf3af2197ba5b254c1c4173963c",
@@ -82,18 +82,142 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T23:54:12.525886+00:00"
+    "checked_at": "2026-12-01T00:00:28.559253+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Chuba Hubbard"
+        ],
+        "rr": false,
+        "info": {
+          "Chuba Hubbard": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Chuba Hubbard": 102
+        }
+      },
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Xavier Legette"
+        ],
+        "rr": false,
+        "info": {
+          "Xavier Legette": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Xavier Legette": 1800
+        }
+      },
+      {
+        "name": "Plant the Flag",
+        "legs": [
+          "Bucky Irving"
+        ],
+        "rr": false,
+        "info": {
+          "Bucky Irving": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Bucky Irving": 425
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "Ja'Tavion Sanders"
+        ],
+        "rr": false,
+        "info": {
+          "Ja'Tavion Sanders": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Ja'Tavion Sanders": 4000
+        }
+      },
+      {
+        "name": "Short Yardage",
+        "legs": [
+          "Kameron Johnson"
+        ],
+        "rr": false,
+        "info": {
+          "Kameron Johnson": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kameron Johnson": 2800
+        }
+      },
+      {
+        "name": "The Checkdown",
+        "legs": [
+          "Bauer Sharp"
+        ],
+        "rr": false,
+        "info": {
+          "Bauer Sharp": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Bauer Sharp": 2400
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Bucky Irving"
+        ],
+        "rr": false,
+        "info": {
+          "Bucky Irving": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Bucky Irving": -132
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Chuba Hubbard"
+      ],
+      "Goal Line Back": [
+        "Xavier Legette"
+      ],
+      "Plant the Flag": [
+        "Bucky Irving"
+      ],
+      "Red Zone Target": [
+        "Ja'Tavion Sanders"
+      ],
+      "Short Yardage": [
+        "Kameron Johnson"
+      ],
+      "The Checkdown": [
+        "Bauer Sharp"
+      ],
+      "The Workhorse": [
+        "Bucky Irving"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Bucky Irving",
+      "|anytime touchdown|Bauer Sharp",
+      "|anytime touchdown|Bucky Irving",
+      "|anytime touchdown|Chuba Hubbard",
+      "|anytime touchdown|Ja'Tavion Sanders",
+      "|anytime touchdown|Kameron Johnson",
+      "|anytime touchdown|Xavier Legette"
+    ],
     "slate": "2026-11-30",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T23:54:12.710673+00:00"
+    "checked_at": "2026-12-01T00:00:30.177095+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "2a20277608d169b88deeb56d8d74d184dd6ed3022bb12ae3bf04fa99c00b4e8b",
@@ -126,6 +250,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-11-30T23:54:14.483301+00:00"
+    "checked_at": "2026-12-01T00:00:30.644894+00:00"
   }
 }

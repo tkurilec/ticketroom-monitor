@@ -2502,7 +2502,106 @@
           "legs_hit": 0
         }
       },
-      "2026-11-30": {}
+      "2026-11-30": {
+        "Bell Cow": {
+          "legs": [
+            "Chuba Hubbard"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chuba Hubbard": 102
+          },
+          "bkey": "|anytime touchdown|Chuba Hubbard",
+          "result": null,
+          "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Xavier Legette"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Xavier Legette": 1800
+          },
+          "bkey": "|anytime touchdown|Xavier Legette",
+          "result": null,
+          "pl": null
+        },
+        "Plant the Flag": {
+          "legs": [
+            "Bucky Irving"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bucky Irving": 425
+          },
+          "bkey": "ftd|first touchdown scorer|Bucky Irving",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "Ja'Tavion Sanders"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ja'Tavion Sanders": 4000
+          },
+          "bkey": "|anytime touchdown|Ja'Tavion Sanders",
+          "result": null,
+          "pl": null
+        },
+        "Short Yardage": {
+          "legs": [
+            "Kameron Johnson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kameron Johnson": 2800
+          },
+          "bkey": "|anytime touchdown|Kameron Johnson",
+          "result": null,
+          "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Bauer Sharp"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bauer Sharp": 2400
+          },
+          "bkey": "|anytime touchdown|Bauer Sharp",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Bucky Irving"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bucky Irving": -132
+          },
+          "bkey": "|anytime touchdown|Bucky Irving",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-15": {
