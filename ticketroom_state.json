@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T01:34:12.868090+00:00"
+    "checked_at": "2026-12-01T01:54:14.391899+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f36fe0e027bdf90153e753c9d7a23523d4e7653f6cff2bf454a5838db4b7d255",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T01:34:13.581946+00:00"
+    "checked_at": "2026-12-01T01:54:14.780992+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
@@ -173,10 +173,12 @@
       "|anytime touchdown|Xavier Legette"
     ],
     "slate": "2026-11-30",
-    "hits": [],
+    "hits": [
+      "a:Chuba Hubbard"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T01:34:14.072195+00:00"
+    "checked_at": "2026-12-01T01:54:15.318846+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "58e326adb59fa2d93c04c86390390672ca2a1d562e4267a21b2d2b23754249be",
@@ -363,6 +365,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T01:34:16.635074+00:00"
+    "checked_at": "2026-12-01T01:54:16.367850+00:00"
   }
 }
