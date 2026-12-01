@@ -2589,383 +2589,6 @@
       }
     },
     "NBA Board": {
-      "2026-11-15": {
-        "Mortar Mix": {
-          "legs": [
-            "Pascal Siakam"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Pascal Siakam": -113
-          },
-          "bkey": "downtown|under 1.5 threes|Pascal Siakam",
-          "result": "won",
-          "pl": 0.8849557522123894,
-          "legs_hit": 1
-        },
-        "Ice Breaker": {
-          "legs": [
-            "Oso Ighodaro"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Oso Ighodaro": 1400
-          },
-          "bkey": "|first basket|Oso Ighodaro",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "The Foundation": {
-          "legs": [
-            "Luka Doncic"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Luka Doncic": -111
-          },
-          "bkey": "downtown|under 4.5 threes|Luka Doncic",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Lead the Break": {
-          "legs": [
-            "Moussa Diabate"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Moussa Diabate": 1400
-          },
-          "bkey": "|first basket|Moussa Diabate",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Cornerstone": {
-          "legs": [
-            "Stephon Castle"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Stephon Castle": -108
-          },
-          "bkey": "downtown|under 1.5 threes|Stephon Castle",
-          "result": "won",
-          "pl": 0.925925925925926,
-          "legs_hit": 1
-        },
-        "First Touch": {
-          "legs": [
-            "Mo Bamba"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Mo Bamba": 1500
-          },
-          "bkey": "|first basket|Mo Bamba",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Rebar": {
-          "legs": [
-            "Jalen Brunson"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jalen Brunson": -138
-          },
-          "bkey": "downtown|under 2.5 threes|Jalen Brunson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Wet Cement": {
-          "legs": [
-            "Karl-Anthony Towns"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Karl-Anthony Towns": -128
-          },
-          "bkey": "downtown|under 1.5 threes|Karl-Anthony Towns",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Kiln": {
-          "legs": [
-            "P.J. Washington Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "P.J. Washington Jr.": 124
-          },
-          "bkey": "downtown|under 1.5 threes|P.J. Washington Jr.",
-          "result": "won",
-          "pl": 1.2400000000000002,
-          "legs_hit": 1
-        },
-        "Two Points": {
-          "legs": [
-            "Scottie Barnes"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Scottie Barnes": 800
-          },
-          "bkey": "|first basket|Scottie Barnes",
-          "result": "won",
-          "pl": 4.8,
-          "legs_hit": 1
-        },
-        "The Starter": {
-          "legs": [
-            "Anthony Davis"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Anthony Davis": 600
-          },
-          "bkey": "|first basket|Anthony Davis",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Brick Oven": {
-          "legs": [
-            "Kevin Durant"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kevin Durant": -102
-          },
-          "bkey": "downtown|under 1.5 threes|Kevin Durant",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Trowel Work": {
-          "legs": [
-            "Tari Eason"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tari Eason": -156
-          },
-          "bkey": "downtown|under 1.5 threes|Tari Eason",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Front Rim (Kelly Oubre Jr.)": {
-          "legs": [
-            "Kelly Oubre Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kelly Oubre Jr.": -138
-          },
-          "bkey": "downtown|under 1.5 threes|Kelly Oubre Jr.",
-          "result": "void",
-          "pl": 0.0,
-          "note": "announce bug - posted correction, excluded from grading"
-        },
-        "Front Rim": {
-          "legs": [
-            "Aaron Nesmith"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Aaron Nesmith": -210
-          },
-          "bkey": "downtown|under 2.5 threes|Aaron Nesmith",
-          "result": "won",
-          "pl": 0.4761904761904763,
-          "legs_hit": 1
-        },
-        "Wheelbarrow": {
-          "legs": [
-            "Cooper Flagg"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Cooper Flagg": -146
-          },
-          "bkey": "downtown|under 1.5 threes|Cooper Flagg",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Brick by Brick": {
-          "legs": [
-            "Miles Bridges"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Miles Bridges": 100
-          },
-          "bkey": "downtown|under 1.5 threes|Miles Bridges",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Hard Hat Zone": {
-          "legs": [
-            "Zaccharie Risacher"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Zaccharie Risacher": -174
-          },
-          "bkey": "downtown|under 1.5 threes|Zaccharie Risacher",
-          "result": "won",
-          "pl": 0.5747126436781609,
-          "legs_hit": 1
-        },
-        "Clay Pit": {
-          "legs": [
-            "Kyle Kuzma"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kyle Kuzma": -115
-          },
-          "bkey": "downtown|under 1.5 threes|Kyle Kuzma",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Opening Set": {
-          "legs": [
-            "Myles Turner"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Myles Turner": 1000
-          },
-          "bkey": "|first basket|Myles Turner",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Stonewall": {
-          "legs": [
-            "Tyler Herro"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tyler Herro": -104
-          },
-          "bkey": "downtown|under 2.5 threes|Tyler Herro",
-          "result": "won",
-          "pl": 0.9615384615384617,
-          "legs_hit": 1
-        },
-        "Breeze Block": {
-          "legs": [
-            "Nickeil Alexander-Walker"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Nickeil Alexander-Walker": -102
-          },
-          "bkey": "downtown|under 3.5 threes|Nickeil Alexander-Walker",
-          "result": "won",
-          "pl": 0.9803921568627452,
-          "legs_hit": 1
-        },
-        "First Bucket": {
-          "legs": [
-            "Brayden Burries"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Brayden Burries": 950
-          },
-          "bkey": "|first basket|Brayden Burries",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Jump Ball": {
-          "legs": [
-            "Collin Murray-Boyles"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Collin Murray-Boyles": 1100
-          },
-          "bkey": "|first basket|Collin Murray-Boyles",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Brick Wall": {
-          "legs": [
-            "Bennett Stirtz"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bennett Stirtz": 172
-          },
-          "bkey": "downtown|over 1.5 threes|Bennett Stirtz",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-16": {
         "Ribbon Cutting": {
           "legs": [
@@ -4172,8 +3795,9 @@
             "Grayson Allen": 114
           },
           "bkey": "downtown|over 2.5 threes|Grayson Allen",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.1399999999999997,
+          "legs_hit": 1
         },
         "Brick Wall": {
           "legs": [
@@ -4186,8 +3810,9 @@
             "Kenrich Williams": -146
           },
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.6849315068493151,
+          "legs_hit": 1
         },
         "Bricklayer": {
           "legs": [
@@ -4200,8 +3825,9 @@
             "Stephon Castle": -146
           },
           "bkey": "downtown|under 2.5 threes|Stephon Castle",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Clank": {
           "legs": [
@@ -4214,8 +3840,9 @@
             "Devin Vassell": -130
           },
           "bkey": "downtown|under 2.5 threes|Devin Vassell",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Crane Operator": {
           "legs": [
@@ -4228,8 +3855,9 @@
             "Zaccharie Risacher": 210
           },
           "bkey": "downtown|over 1.5 threes|Zaccharie Risacher",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Grout Line": {
           "legs": [
@@ -4242,8 +3870,9 @@
             "Paul George": -110
           },
           "bkey": "downtown|under 2.5 threes|Paul George",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Iron Out": {
           "legs": [
@@ -4256,8 +3885,9 @@
             "Cooper Flagg": 102
           },
           "bkey": "downtown|under 1.5 threes|Cooper Flagg",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Pallet of Bricks": {
           "legs": [
@@ -4270,8 +3900,9 @@
             "P.J. Washington Jr.": 110
           },
           "bkey": "downtown|under 1.5 threes|P.J. Washington Jr.",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.1,
+          "legs_hit": 1
         },
         "Under Construction": {
           "legs": [
@@ -4284,8 +3915,9 @@
             "Julian Champagnie": -148
           },
           "bkey": "downtown|under 3.5 threes|Julian Champagnie",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Building Code": {
           "legs": [
@@ -4298,8 +3930,9 @@
             "Trey Murphy III": -122
           },
           "bkey": "downtown|under 2.5 threes|Trey Murphy III",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Cinder Block": {
           "legs": [
@@ -4312,10 +3945,12 @@
             "Herbert Jones": -154
           },
           "bkey": "downtown|under 1.5 threes|Herbert Jones",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-01": {}
     }
   },
   "recap_sent": "2026-11-30",

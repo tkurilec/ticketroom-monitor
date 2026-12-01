@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T05:00:24.914840+00:00"
+    "checked_at": "2026-12-01T11:05:27.198473+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f36fe0e027bdf90153e753c9d7a23523d4e7653f6cff2bf454a5838db4b7d255",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T05:00:25.289653+00:00"
+    "checked_at": "2026-12-01T11:05:27.612521+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -85,67 +85,17 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T05:00:25.441174+00:00"
+    "checked_at": "2026-12-01T11:05:27.750170+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Final Inspection": [
-        "Grayson Allen"
-      ],
-      "Brick Wall": [
-        "Kenrich Williams"
-      ],
-      "Bricklayer": [
-        "Stephon Castle"
-      ],
-      "Clank": [
-        "Devin Vassell"
-      ],
-      "Crane Operator": [
-        "Zaccharie Risacher"
-      ],
-      "Grout Line": [
-        "Paul George"
-      ],
-      "Iron Out": [
-        "Cooper Flagg"
-      ],
-      "Pallet of Bricks": [
-        "P.J. Washington Jr."
-      ],
-      "Under Construction": [
-        "Julian Champagnie"
-      ],
-      "Building Code": [
-        "Trey Murphy III"
-      ],
-      "Cinder Block": [
-        "Herbert Jones"
-      ]
-    },
-    "abets": [
-      "downtown|over 1.5 threes|Zaccharie Risacher",
-      "downtown|over 2.5 threes|Grayson Allen",
-      "downtown|under 1.5 threes|Cooper Flagg",
-      "downtown|under 1.5 threes|Herbert Jones",
-      "downtown|under 1.5 threes|Kenrich Williams",
-      "downtown|under 1.5 threes|P.J. Washington Jr.",
-      "downtown|under 2.5 threes|Devin Vassell",
-      "downtown|under 2.5 threes|Paul George",
-      "downtown|under 2.5 threes|Stephon Castle",
-      "downtown|under 2.5 threes|Trey Murphy III",
-      "downtown|under 3.5 threes|Julian Champagnie"
-    ],
-    "slate": "2026-11-30",
-    "hits": [
-      "dt:Grayson Allen",
-      "dt:Kenrich Williams",
-      "dt:P.J. Washington Jr."
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-01",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T05:00:26.026698+00:00"
+    "checked_at": "2026-12-01T11:05:28.115183+00:00"
   }
 }
