@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T03:30:22.305368+00:00"
+    "checked_at": "2026-12-01T05:00:24.914840+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f36fe0e027bdf90153e753c9d7a23523d4e7653f6cff2bf454a5838db4b7d255",
@@ -41,105 +41,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T03:30:22.758508+00:00"
+    "checked_at": "2026-12-01T05:00:25.289653+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "08e696565fd6adbf3e53d74685419a327ca0f4e15a789db30d2f31b2de59da37",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Chuba Hubbard"
-        ],
-        "rr": false,
-        "info": {
-          "Chuba Hubbard": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Chuba Hubbard": 102
-        }
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Xavier Legette"
-        ],
-        "rr": false,
-        "info": {
-          "Xavier Legette": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Xavier Legette": 1800
-        }
-      },
-      {
-        "name": "Plant the Flag",
-        "legs": [
-          "Bucky Irving"
-        ],
-        "rr": false,
-        "info": {
-          "Bucky Irving": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Bucky Irving": 425
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "Ja'Tavion Sanders"
-        ],
-        "rr": false,
-        "info": {
-          "Ja'Tavion Sanders": "Panthers vs Buccaneers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Ja'Tavion Sanders": 4000
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Kameron Johnson"
-        ],
-        "rr": false,
-        "info": {
-          "Kameron Johnson": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Kameron Johnson": 2800
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Bauer Sharp"
-        ],
-        "rr": false,
-        "info": {
-          "Bauer Sharp": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Bauer Sharp": 2400
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Bucky Irving"
-        ],
-        "rr": false,
-        "info": {
-          "Bucky Irving": "Buccaneers vs Panthers \u00b7 Mon Nov 30 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Bucky Irving": -132
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bell Cow": [
         "Chuba Hubbard"
@@ -179,177 +85,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T03:30:23.091671+00:00"
+    "checked_at": "2026-12-01T05:00:25.441174+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "adb04897d902d680707b8817249ce63b96e4bd2a80c233e19f9cb966fa9b0ca4",
-    "confirmed": [
-      {
-        "name": "Brick Wall",
-        "legs": [
-          "Kenrich Williams"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Kenrich Williams": "Thunder vs Nets \u00b7 Mon Nov 30 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Kenrich Williams": -146
-        }
-      },
-      {
-        "name": "Bricklayer",
-        "legs": [
-          "Stephon Castle"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Stephon Castle": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Stephon Castle": -146
-        }
-      },
-      {
-        "name": "Building Code",
-        "legs": [
-          "Trey Murphy III"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Trey Murphy III": "Pelicans vs Kings \u00b7 Mon Nov 30 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Trey Murphy III": -122
-        }
-      },
-      {
-        "name": "Cinder Block",
-        "legs": [
-          "Herbert Jones"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Herbert Jones": "Pelicans vs Kings \u00b7 Mon Nov 30 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Herbert Jones": -154
-        }
-      },
-      {
-        "name": "Clank",
-        "legs": [
-          "Devin Vassell"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Devin Vassell": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Devin Vassell": -130
-        }
-      },
-      {
-        "name": "Crane Operator",
-        "legs": [
-          "Zaccharie Risacher"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Zaccharie Risacher": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Zaccharie Risacher": 210
-        }
-      },
-      {
-        "name": "Final Inspection",
-        "legs": [
-          "Grayson Allen"
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Grayson Allen": "Hornets vs Wizards \u00b7 Mon Nov 30 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Grayson Allen": 114
-        }
-      },
-      {
-        "name": "Grout Line",
-        "legs": [
-          "Paul George"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Paul George": "Celtics vs Mavericks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Paul George": -110
-        }
-      },
-      {
-        "name": "Iron Out",
-        "legs": [
-          "Cooper Flagg"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Cooper Flagg": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Cooper Flagg": 102
-        }
-      },
-      {
-        "name": "Pallet of Bricks",
-        "legs": [
-          "P.J. Washington Jr."
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "P.J. Washington Jr.": "Mavericks vs Celtics \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "P.J. Washington Jr.": 110
-        }
-      },
-      {
-        "name": "Under Construction",
-        "legs": [
-          "Julian Champagnie"
-        ],
-        "rr": false,
-        "market": "under 3.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Julian Champagnie": "Spurs vs Bucks \u00b7 Mon Nov 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Julian Champagnie": -148
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Final Inspection": [
         "Grayson Allen"
@@ -406,6 +146,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T03:30:24.505170+00:00"
+    "checked_at": "2026-12-01T05:00:26.026698+00:00"
   }
 }
