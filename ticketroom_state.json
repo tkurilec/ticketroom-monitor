@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:15:18.702341+00:00"
+    "checked_at": "2026-12-02T21:00:26.106193+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
@@ -269,11 +269,12 @@
     "slate": "2026-12-02",
     "hits": [
       "a:Erling Haaland",
-      "a:Patrik Schick"
+      "a:Patrik Schick",
+      "a:Raphinha"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:15:22.593593+00:00"
+    "checked_at": "2026-12-02T21:00:29.384200+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -284,7 +285,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:15:22.895290+00:00"
+    "checked_at": "2026-12-02T21:00:29.710842+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -295,6 +296,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:15:23.383256+00:00"
+    "checked_at": "2026-12-02T21:00:29.946363+00:00"
   }
 }
