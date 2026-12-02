@@ -994,6 +994,20 @@
           "bkey": "|anytime goalscorer|Patrik Schick",
           "result": null,
           "pl": null
+        },
+        "Target Man": {
+          "legs": [
+            "Kylian Mbappe"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kylian Mbappe": -220
+          },
+          "bkey": "|anytime goalscorer|Kylian Mbappe",
+          "result": null,
+          "pl": null
         }
       }
     },

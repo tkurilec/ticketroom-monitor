@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T16:20:22.603028+00:00"
+    "checked_at": "2026-12-02T17:14:14.629416+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "4f6b8e95158d3e7310039aec36524ccdca59792e985e58be446e614333b9f010",
+    "hash": "c27d9a63fd3b0f53d99d3ef2c10ed3063f8ad57c938e5ce2721c02046c8a163d",
     "confirmed": [
       {
         "name": "Double Up",
@@ -38,6 +38,19 @@
         },
         "odds": {
           "Patrik Schick": -115
+        }
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Kylian Mbappe"
+        ],
+        "rr": false,
+        "info": {
+          "Kylian Mbappe": "Real Madrid vs Real Sociedad \u00b7 Wed Dec 2 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Kylian Mbappe": -220
         }
       },
       {
@@ -73,17 +86,21 @@
       ],
       "Near Post": [
         "Patrik Schick"
+      ],
+      "Target Man": [
+        "Kylian Mbappe"
       ]
     },
     "abets": [
       "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
+      "|anytime goalscorer|Kylian Mbappe",
       "|anytime goalscorer|Patrik Schick"
     ],
     "slate": "2026-12-02",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T16:20:26.247868+00:00"
+    "checked_at": "2026-12-02T17:14:18.036147+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -94,7 +111,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T16:20:26.449673+00:00"
+    "checked_at": "2026-12-02T17:14:18.297643+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -105,6 +122,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T16:20:26.893713+00:00"
+    "checked_at": "2026-12-02T17:14:18.941690+00:00"
   }
 }
