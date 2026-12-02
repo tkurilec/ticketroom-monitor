@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T03:07:25.081082+00:00"
+    "checked_at": "2026-12-02T04:01:15.487453+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "7db7d7b197ef4a553ebb1b60ee2ebba65e825315a0b6a6ae6b81c96997adc3ad",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T03:07:25.822081+00:00"
+    "checked_at": "2026-12-02T04:01:15.987112+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,7 +93,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T03:07:26.044680+00:00"
+    "checked_at": "2026-12-02T04:01:16.163093+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "d2b8a7c8a865dc6787e621d7f9a806a9634c32de51822a8a7b2107396e02a91f",
@@ -257,10 +257,11 @@
     ],
     "slate": "2026-12-01",
     "hits": [
-      "dt:Nickeil Alexander-Walker"
+      "dt:Nickeil Alexander-Walker",
+      "dt:Reed Sheppard"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T03:07:27.488453+00:00"
+    "checked_at": "2026-12-02T04:01:17.246481+00:00"
   }
 }
