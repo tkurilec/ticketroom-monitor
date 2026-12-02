@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:14:14.629416+00:00"
+    "checked_at": "2026-12-02T17:19:25.260801+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c27d9a63fd3b0f53d99d3ef2c10ed3063f8ad57c938e5ce2721c02046c8a163d",
@@ -97,10 +97,12 @@
       "|anytime goalscorer|Patrik Schick"
     ],
     "slate": "2026-12-02",
-    "hits": [],
+    "hits": [
+      "a:Patrik Schick"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:14:18.036147+00:00"
+    "checked_at": "2026-12-02T17:19:27.566572+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -111,7 +113,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:14:18.297643+00:00"
+    "checked_at": "2026-12-02T17:19:27.746172+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -122,6 +124,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:14:18.941690+00:00"
+    "checked_at": "2026-12-02T17:19:28.000420+00:00"
   }
 }
