@@ -1,7 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-16": {},
       "2026-11-17": {
         "Go-To Man": {
           "legs": [
@@ -928,8 +927,9 @@
             "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals": -162
           },
           "bkey": "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.617283950617284,
+          "legs_hit": 1
         },
         "Both Barrels": {
           "legs": [
@@ -942,8 +942,9 @@
             "Lautaro Martinez": -115
           },
           "bkey": "|anytime goalscorer|Lautaro Martinez",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -2,
+          "legs_hit": 0
         },
         "The Poacher": {
           "legs": [
@@ -956,6 +957,27 @@
             "Francesco Pio Esposito": -115
           },
           "bkey": "|anytime goalscorer|Francesco Pio Esposito",
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
+        }
+      },
+      "2026-12-02": {
+        "The Totals Board": {
+          "legs": [
+            "Manchester City v Leeds United: Leeds United to score",
+            "Real Sociedad v Real Madrid: Both teams to score",
+            "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Real Sociedad v Real Madrid: Both teams to score": -210,
+            "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals": -275,
+            "Manchester City v Leeds United: Leeds United to score": -232
+          },
+          "bkey": "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
           "result": null,
           "pl": null
         }
