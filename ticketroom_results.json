@@ -1106,6 +1106,20 @@
           "bkey": "|anytime goalscorer|Tasos Douvikas",
           "result": null,
           "pl": null
+        },
+        "Tap-In": {
+          "legs": [
+            "Daniel Jebbison"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Daniel Jebbison": 165
+          },
+          "bkey": "|anytime goalscorer|Daniel Jebbison",
+          "result": null,
+          "pl": null
         }
       }
     },

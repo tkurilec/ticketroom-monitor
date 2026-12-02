@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:45:30.686270+00:00"
+    "checked_at": "2026-12-02T20:00:31.300079+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "bb6055ff256b43c1c9362c7ac09a3a21fe196bba1169fdfab3745e6a07cb7c11",
+    "hash": "de22ae7b74f014974632780d145f5702e0a432991d25bae68a62d963e44907ce",
     "confirmed": [
       {
         "name": "Double Up",
@@ -119,6 +119,19 @@
         }
       },
       {
+        "name": "Tap-In",
+        "legs": [
+          "Daniel Jebbison"
+        ],
+        "rr": false,
+        "info": {
+          "Daniel Jebbison": "AFC Bournemouth vs Brighton & Hove Albion \u00b7 Wed Dec 2 \u00b7 3:15 PM ET"
+        },
+        "odds": {
+          "Daniel Jebbison": 165
+        }
+      },
+      {
         "name": "Target Man",
         "legs": [
           "Kylian Mbappe"
@@ -201,11 +214,15 @@
       ],
       "Runs the Channel": [
         "Tasos Douvikas"
+      ],
+      "Tap-In": [
+        "Daniel Jebbison"
       ]
     },
     "abets": [
       "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
       "|anytime goalscorer|Alexander Isak",
+      "|anytime goalscorer|Daniel Jebbison",
       "|anytime goalscorer|Emanuel Emegha",
       "|anytime goalscorer|Erling Haaland",
       "|anytime goalscorer|Joao Pedro",
@@ -221,7 +238,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:45:33.366308+00:00"
+    "checked_at": "2026-12-02T20:00:34.219366+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -232,7 +249,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:45:33.559581+00:00"
+    "checked_at": "2026-12-02T20:00:34.908533+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -243,6 +260,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:45:33.762165+00:00"
+    "checked_at": "2026-12-02T20:00:35.815220+00:00"
   }
 }
