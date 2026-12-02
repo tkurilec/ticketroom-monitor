@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:19:25.260801+00:00"
+    "checked_at": "2026-12-02T19:15:20.541117+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c27d9a63fd3b0f53d99d3ef2c10ed3063f8ad57c938e5ce2721c02046c8a163d",
+    "hash": "32c465ed131aee1a104e66f8f037ed7550b6b1818c1c6be4898c21eaa973ca00",
     "confirmed": [
       {
         "name": "Double Up",
@@ -28,6 +28,45 @@
         "units": 2
       },
       {
+        "name": "First Time",
+        "legs": [
+          "Emanuel Emegha"
+        ],
+        "rr": false,
+        "info": {
+          "Emanuel Emegha": "Chelsea vs Crystal Palace \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Emanuel Emegha": 119
+        }
+      },
+      {
+        "name": "Gets Across",
+        "legs": [
+          "Alexander Isak"
+        ],
+        "rr": false,
+        "info": {
+          "Alexander Isak": "Liverpool vs Sunderland \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Alexander Isak": -130
+        }
+      },
+      {
+        "name": "Header Home",
+        "legs": [
+          "Lewis Koumas"
+        ],
+        "rr": false,
+        "info": {
+          "Lewis Koumas": "Liverpool vs Sunderland \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Lewis Koumas": 100
+        }
+      },
+      {
         "name": "Near Post",
         "legs": [
           "Patrik Schick"
@@ -41,6 +80,19 @@
         }
       },
       {
+        "name": "Six-Yard Box",
+        "legs": [
+          "Erling Haaland"
+        ],
+        "rr": false,
+        "info": {
+          "Erling Haaland": "Manchester City vs Leeds United \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Erling Haaland": -140
+        }
+      },
+      {
         "name": "Target Man",
         "legs": [
           "Kylian Mbappe"
@@ -51,6 +103,19 @@
         },
         "odds": {
           "Kylian Mbappe": -220
+        }
+      },
+      {
+        "name": "The Nine",
+        "legs": [
+          "Joao Pedro"
+        ],
+        "rr": false,
+        "info": {
+          "Joao Pedro": "Chelsea vs Crystal Palace \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Joao Pedro": -110
         }
       },
       {
@@ -89,11 +154,31 @@
       ],
       "Target Man": [
         "Kylian Mbappe"
+      ],
+      "First Time": [
+        "Emanuel Emegha"
+      ],
+      "Gets Across": [
+        "Alexander Isak"
+      ],
+      "Header Home": [
+        "Lewis Koumas"
+      ],
+      "Six-Yard Box": [
+        "Erling Haaland"
+      ],
+      "The Nine": [
+        "Joao Pedro"
       ]
     },
     "abets": [
       "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
+      "|anytime goalscorer|Alexander Isak",
+      "|anytime goalscorer|Emanuel Emegha",
+      "|anytime goalscorer|Erling Haaland",
+      "|anytime goalscorer|Joao Pedro",
       "|anytime goalscorer|Kylian Mbappe",
+      "|anytime goalscorer|Lewis Koumas",
       "|anytime goalscorer|Patrik Schick"
     ],
     "slate": "2026-12-02",
@@ -102,7 +187,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:19:27.566572+00:00"
+    "checked_at": "2026-12-02T19:15:23.749411+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -113,7 +198,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:19:27.746172+00:00"
+    "checked_at": "2026-12-02T19:15:23.988891+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -124,6 +209,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T17:19:28.000420+00:00"
+    "checked_at": "2026-12-02T19:15:24.206448+00:00"
   }
 }

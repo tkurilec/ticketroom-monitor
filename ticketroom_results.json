@@ -1008,6 +1008,76 @@
           "bkey": "|anytime goalscorer|Kylian Mbappe",
           "result": null,
           "pl": null
+        },
+        "First Time": {
+          "legs": [
+            "Emanuel Emegha"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Emanuel Emegha": 119
+          },
+          "bkey": "|anytime goalscorer|Emanuel Emegha",
+          "result": null,
+          "pl": null
+        },
+        "Gets Across": {
+          "legs": [
+            "Alexander Isak"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Alexander Isak": -130
+          },
+          "bkey": "|anytime goalscorer|Alexander Isak",
+          "result": null,
+          "pl": null
+        },
+        "Header Home": {
+          "legs": [
+            "Lewis Koumas"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Lewis Koumas": 100
+          },
+          "bkey": "|anytime goalscorer|Lewis Koumas",
+          "result": null,
+          "pl": null
+        },
+        "Six-Yard Box": {
+          "legs": [
+            "Erling Haaland"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Erling Haaland": -140
+          },
+          "bkey": "|anytime goalscorer|Erling Haaland",
+          "result": null,
+          "pl": null
+        },
+        "The Nine": {
+          "legs": [
+            "Joao Pedro"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Joao Pedro": -110
+          },
+          "bkey": "|anytime goalscorer|Joao Pedro",
+          "result": null,
+          "pl": null
         }
       }
     },
