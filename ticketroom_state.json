@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:12:15.020288+00:00"
+    "checked_at": "2026-12-02T20:15:18.702341+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "de22ae7b74f014974632780d145f5702e0a432991d25bae68a62d963e44907ce",
+    "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
     "confirmed": [
+      {
+        "name": "Back Post",
+        "legs": [
+          "Raphinha"
+        ],
+        "rr": false,
+        "info": {
+          "Raphinha": "Barcelona vs Atl\u00e9tico Madrid \u00b7 Wed Dec 2 \u00b7 3:30 PM ET"
+        },
+        "odds": {
+          "Raphinha": -160
+        }
+      },
       {
         "name": "Double Up",
         "legs": [
@@ -103,6 +116,19 @@
         },
         "odds": {
           "Tasos Douvikas": -120
+        }
+      },
+      {
+        "name": "Shoulder of the Last Man",
+        "legs": [
+          "Gabriel Jesus"
+        ],
+        "rr": false,
+        "info": {
+          "Gabriel Jesus": "Barcelona vs Atl\u00e9tico Madrid \u00b7 Wed Dec 2 \u00b7 3:30 PM ET"
+        },
+        "odds": {
+          "Gabriel Jesus": -105
         }
       },
       {
@@ -217,6 +243,12 @@
       ],
       "Tap-In": [
         "Daniel Jebbison"
+      ],
+      "Back Post": [
+        "Raphinha"
+      ],
+      "Shoulder of the Last Man": [
+        "Gabriel Jesus"
       ]
     },
     "abets": [
@@ -225,10 +257,12 @@
       "|anytime goalscorer|Daniel Jebbison",
       "|anytime goalscorer|Emanuel Emegha",
       "|anytime goalscorer|Erling Haaland",
+      "|anytime goalscorer|Gabriel Jesus",
       "|anytime goalscorer|Joao Pedro",
       "|anytime goalscorer|Kylian Mbappe",
       "|anytime goalscorer|Lewis Koumas",
       "|anytime goalscorer|Patrik Schick",
+      "|anytime goalscorer|Raphinha",
       "|anytime goalscorer|Serhou Guirassy",
       "|anytime goalscorer|Tasos Douvikas"
     ],
@@ -239,7 +273,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:12:17.802232+00:00"
+    "checked_at": "2026-12-02T20:15:22.593593+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -250,7 +284,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:12:18.597941+00:00"
+    "checked_at": "2026-12-02T20:15:22.895290+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -261,6 +295,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T20:12:18.986754+00:00"
+    "checked_at": "2026-12-02T20:15:23.383256+00:00"
   }
 }

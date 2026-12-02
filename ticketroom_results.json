@@ -1120,6 +1120,34 @@
           "bkey": "|anytime goalscorer|Daniel Jebbison",
           "result": null,
           "pl": null
+        },
+        "Back Post": {
+          "legs": [
+            "Raphinha"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Raphinha": -160
+          },
+          "bkey": "|anytime goalscorer|Raphinha",
+          "result": null,
+          "pl": null
+        },
+        "Shoulder of the Last Man": {
+          "legs": [
+            "Gabriel Jesus"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Gabriel Jesus": -105
+          },
+          "bkey": "|anytime goalscorer|Gabriel Jesus",
+          "result": null,
+          "pl": null
         }
       }
     },
