@@ -8,11 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T11:05:18.594867+00:00"
+    "checked_at": "2026-12-02T16:20:22.603028+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "7db7d7b197ef4a553ebb1b60ee2ebba65e825315a0b6a6ae6b81c96997adc3ad",
+    "hash": "4f6b8e95158d3e7310039aec36524ccdca59792e985e58be446e614333b9f010",
     "confirmed": [
+      {
+        "name": "Double Up",
+        "legs": [
+          "Patrik Schick"
+        ],
+        "rr": false,
+        "info": {
+          "Patrik Schick": "Bayer Leverkusen vs RB Leipzig \u00b7 Wed Dec 2 \u00b7 12:00 PM ET"
+        },
+        "odds": {
+          "Patrik Schick": -115
+        },
+        "units": 2
+      },
+      {
+        "name": "Near Post",
+        "legs": [
+          "Patrik Schick"
+        ],
+        "rr": false,
+        "info": {
+          "Patrik Schick": "Bayer Leverkusen vs RB Leipzig \u00b7 Wed Dec 2 \u00b7 12:00 PM ET"
+        },
+        "odds": {
+          "Patrik Schick": -115
+        }
+      },
       {
         "name": "The Totals Board",
         "legs": [
@@ -40,16 +67,23 @@
         "Manchester City v Leeds United: Leeds United to score",
         "Real Sociedad v Real Madrid: Both teams to score",
         "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals"
+      ],
+      "Double Up": [
+        "Patrik Schick"
+      ],
+      "Near Post": [
+        "Patrik Schick"
       ]
     },
     "abets": [
-      "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals"
+      "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
+      "|anytime goalscorer|Patrik Schick"
     ],
     "slate": "2026-12-02",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T11:05:19.430059+00:00"
+    "checked_at": "2026-12-02T16:20:26.247868+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,7 +94,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T11:05:19.583726+00:00"
+    "checked_at": "2026-12-02T16:20:26.449673+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -71,6 +105,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T11:05:20.022362+00:00"
+    "checked_at": "2026-12-02T16:20:26.893713+00:00"
   }
 }

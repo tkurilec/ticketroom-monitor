@@ -980,6 +980,20 @@
           "bkey": "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
           "result": null,
           "pl": null
+        },
+        "Double Up": {
+          "legs": [
+            "Patrik Schick"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Patrik Schick": -115
+          },
+          "bkey": "|anytime goalscorer|Patrik Schick",
+          "result": null,
+          "pl": null
         }
       }
     },
