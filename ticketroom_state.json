@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T00:37:13.167140+00:00"
+    "checked_at": "2026-12-02T00:49:12.069549+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6aebe0430df3816d79a521f0b632e5330d941e21ab05a13d222ee50f5f0ddf64",
@@ -94,7 +94,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T00:37:13.748601+00:00"
+    "checked_at": "2026-12-02T00:49:12.590761+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -138,10 +138,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T00:37:13.917067+00:00"
+    "checked_at": "2026-12-02T00:49:12.927574+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "26ce18cd441c6fbc0c9a1acf4a6e142357a0b7b93e007242af27636a6f887f01",
+    "hash": "aa817864994351e502bb6473137777b3e62eecde9f0a37e4303b7a670b00cc41",
     "confirmed": [
       {
         "name": "Bricklayer",
@@ -159,6 +159,21 @@
         }
       },
       {
+        "name": "Get on the Board",
+        "legs": [
+          "Oso Ighodaro"
+        ],
+        "rr": false,
+        "info": {
+          "Oso Ighodaro": "Suns vs Clippers \u00b7 Tue Dec 1 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Oso Ighodaro": 1300
+        },
+        "units": 0.6,
+        "group": "6"
+      },
+      {
         "name": "Open Floor",
         "legs": [
           "Onyeka Okongwu"
@@ -172,21 +187,6 @@
         },
         "units": 0.6,
         "group": "3"
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "Oso Ighodaro"
-        ],
-        "rr": false,
-        "info": {
-          "Oso Ighodaro": "Suns vs Clippers \u00b7 Tue Dec 1 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Oso Ighodaro": 1300
-        },
-        "units": 0.6,
-        "group": "6"
       },
       {
         "name": "Under Construction",
@@ -216,6 +216,9 @@
       ],
       "Tip-Off Call": [
         "Oso Ighodaro"
+      ],
+      "Get on the Board": [
+        "Oso Ighodaro"
       ]
     },
     "abets": [
@@ -228,6 +231,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T00:37:16.059991+00:00"
+    "checked_at": "2026-12-02T00:49:13.957665+00:00"
   }
 }
