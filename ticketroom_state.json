@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:15:20.541117+00:00"
+    "checked_at": "2026-12-02T19:30:28.031466+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "32c465ed131aee1a104e66f8f037ed7550b6b1818c1c6be4898c21eaa973ca00",
+    "hash": "d858d74b18a46a031c6369da5b733907394c2a3d8eee29a5eec1bfc8d6e6dff4",
     "confirmed": [
       {
         "name": "Double Up",
@@ -26,6 +26,19 @@
           "Patrik Schick": -115
         },
         "units": 2
+      },
+      {
+        "name": "Far Post",
+        "legs": [
+          "Serhou Guirassy"
+        ],
+        "rr": false,
+        "info": {
+          "Serhou Guirassy": "Borussia Dortmund vs Eintracht Frankfurt \u00b7 Wed Dec 2 \u00b7 2:45 PM ET"
+        },
+        "odds": {
+          "Serhou Guirassy": 100
+        }
       },
       {
         "name": "First Time",
@@ -169,6 +182,9 @@
       ],
       "The Nine": [
         "Joao Pedro"
+      ],
+      "Far Post": [
+        "Serhou Guirassy"
       ]
     },
     "abets": [
@@ -179,7 +195,8 @@
       "|anytime goalscorer|Joao Pedro",
       "|anytime goalscorer|Kylian Mbappe",
       "|anytime goalscorer|Lewis Koumas",
-      "|anytime goalscorer|Patrik Schick"
+      "|anytime goalscorer|Patrik Schick",
+      "|anytime goalscorer|Serhou Guirassy"
     ],
     "slate": "2026-12-02",
     "hits": [
@@ -187,7 +204,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:15:23.749411+00:00"
+    "checked_at": "2026-12-02T19:30:31.385884+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -198,7 +215,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:15:23.988891+00:00"
+    "checked_at": "2026-12-02T19:30:31.612372+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -209,6 +226,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T19:15:24.206448+00:00"
+    "checked_at": "2026-12-02T19:30:31.958838+00:00"
   }
 }

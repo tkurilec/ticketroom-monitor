@@ -1078,6 +1078,20 @@
           "bkey": "|anytime goalscorer|Joao Pedro",
           "result": null,
           "pl": null
+        },
+        "Far Post": {
+          "legs": [
+            "Serhou Guirassy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Serhou Guirassy": 100
+          },
+          "bkey": "|anytime goalscorer|Serhou Guirassy",
+          "result": null,
+          "pl": null
         }
       }
     },
