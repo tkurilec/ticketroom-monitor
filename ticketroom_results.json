@@ -2541,68 +2541,6 @@
       "2026-12-03": {}
     },
     "NBA Board": {
-      "2026-11-16": {
-        "Ribbon Cutting": {
-          "legs": [
-            "Bobby Portis Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bobby Portis Jr.": 200
-          },
-          "bkey": "downtown|over 1.5 threes|Bobby Portis Jr.",
-          "result": "won",
-          "pl": 2.0,
-          "legs_hit": 1
-        },
-        "First Touch": {
-          "legs": [
-            "Nolan Traore"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Nolan Traore": 1300
-          },
-          "bkey": "|first basket|Nolan Traore",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Lead the Break": {
-          "legs": [
-            "Day'Ron Sharpe"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Day'Ron Sharpe": 1100
-          },
-          "bkey": "|first basket|Day'Ron Sharpe",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Two Points": {
-          "legs": [
-            "Oso Ighodaro"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Oso Ighodaro": 1500
-          },
-          "bkey": "|first basket|Oso Ighodaro",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-11-17": {
         "The Masonry": {
           "legs": [
@@ -3914,8 +3852,9 @@
             "LeBron James": -132
           },
           "bkey": "downtown|under 1.5 threes|LeBron James",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Open Floor": {
           "legs": [
@@ -3928,8 +3867,9 @@
             "Onyeka Okongwu": 950
           },
           "bkey": "|first basket|Onyeka Okongwu",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Under Construction": {
           "legs": [
@@ -3942,8 +3882,9 @@
             "Nickeil Alexander-Walker": -140
           },
           "bkey": "downtown|under 3.5 threes|Nickeil Alexander-Walker",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.7142857142857144,
+          "legs_hit": 1
         },
         "Tip-Off Call": {
           "legs": [
@@ -3956,8 +3897,9 @@
             "Oso Ighodaro": 1300
           },
           "bkey": "|first basket|Oso Ighodaro",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Back Iron": {
           "legs": [
@@ -3970,8 +3912,9 @@
             "Reed Sheppard": -138
           },
           "bkey": "downtown|under 2.5 threes|Reed Sheppard",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.7246376811594204,
+          "legs_hit": 1
         },
         "Cinder Block": {
           "legs": [
@@ -3984,8 +3927,9 @@
             "Kevin Durant": 114
           },
           "bkey": "downtown|under 1.5 threes|Kevin Durant",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Look": {
           "legs": [
@@ -3998,10 +3942,12 @@
             "Charles Bassey": 800
           },
           "bkey": "|first basket|Charles Bassey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-02": {}
     }
   },
   "recap_sent": "2026-12-01",

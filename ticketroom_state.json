@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T08:10:18.540212+00:00"
+    "checked_at": "2026-12-02T11:05:18.594867+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "7db7d7b197ef4a553ebb1b60ee2ebba65e825315a0b6a6ae6b81c96997adc3ad",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T08:10:19.088916+00:00"
+    "checked_at": "2026-12-02T11:05:19.430059+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,54 +60,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T08:10:19.423756+00:00"
+    "checked_at": "2026-12-02T11:05:19.583726+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bricklayer": [
-        "LeBron James"
-      ],
-      "Open Floor": [
-        "Onyeka Okongwu"
-      ],
-      "Under Construction": [
-        "Nickeil Alexander-Walker"
-      ],
-      "Tip-Off Call": [
-        "Jakob Poeltl"
-      ],
-      "Get on the Board": [
-        "Oso Ighodaro"
-      ],
-      "Back Iron": [
-        "Reed Sheppard"
-      ],
-      "Cinder Block": [
-        "Kevin Durant"
-      ],
-      "First Look": [
-        "Charles Bassey"
-      ]
-    },
-    "abets": [
-      "downtown|under 1.5 threes|Kevin Durant",
-      "downtown|under 1.5 threes|LeBron James",
-      "downtown|under 2.5 threes|Reed Sheppard",
-      "downtown|under 3.5 threes|Nickeil Alexander-Walker",
-      "|first basket|Charles Bassey",
-      "|first basket|Jakob Poeltl",
-      "|first basket|Onyeka Okongwu",
-      "|first basket|Oso Ighodaro"
-    ],
-    "slate": "2026-12-01",
-    "hits": [
-      "dt:Nickeil Alexander-Walker",
-      "dt:Reed Sheppard"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-02",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T08:10:19.907500+00:00"
+    "checked_at": "2026-12-02T11:05:20.022362+00:00"
   }
 }
