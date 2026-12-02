@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T23:35:15.366432+00:00"
+    "checked_at": "2026-12-02T00:14:14.389942+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6aebe0430df3816d79a521f0b632e5330d941e21ab05a13d222ee50f5f0ddf64",
@@ -94,7 +94,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T23:35:15.996473+00:00"
+    "checked_at": "2026-12-02T00:14:14.850219+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -138,10 +138,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T23:35:16.175260+00:00"
+    "checked_at": "2026-12-02T00:14:15.008355+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e9a806d67d5ef27a68b8a8938a20cedf1cec0bc719dcbc8512c453f96c14d83f",
+    "hash": "e7c278f93f2a78f11c3cfd2c8accc6681b3efbd24bea9f04a6043027c80136a1",
     "confirmed": [
       {
         "name": "Bricklayer",
@@ -157,20 +157,58 @@
         "odds": {
           "LeBron James": -132
         }
+      },
+      {
+        "name": "Open Floor",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs Heat \u00b7 Tue Dec 1 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 950
+        },
+        "units": 0.6,
+        "group": "3"
+      },
+      {
+        "name": "Under Construction",
+        "legs": [
+          "Nickeil Alexander-Walker"
+        ],
+        "rr": false,
+        "market": "under 3.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Nickeil Alexander-Walker": "Hawks vs Heat \u00b7 Tue Dec 1 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Nickeil Alexander-Walker": -140
+        }
       }
     ],
     "announced": {
       "Bricklayer": [
         "LeBron James"
+      ],
+      "Open Floor": [
+        "Onyeka Okongwu"
+      ],
+      "Under Construction": [
+        "Nickeil Alexander-Walker"
       ]
     },
     "abets": [
-      "downtown|under 1.5 threes|LeBron James"
+      "downtown|under 1.5 threes|LeBron James",
+      "downtown|under 3.5 threes|Nickeil Alexander-Walker",
+      "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-01T23:35:18.186176+00:00"
+    "checked_at": "2026-12-02T00:14:16.942074+00:00"
   }
 }
