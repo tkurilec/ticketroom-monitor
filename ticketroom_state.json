@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T04:01:15.487453+00:00"
+    "checked_at": "2026-12-02T05:00:24.387223+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "7db7d7b197ef4a553ebb1b60ee2ebba65e825315a0b6a6ae6b81c96997adc3ad",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T04:01:15.987112+00:00"
+    "checked_at": "2026-12-02T05:00:24.961800+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,132 +93,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T04:01:16.163093+00:00"
+    "checked_at": "2026-12-02T05:00:25.198627+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "d2b8a7c8a865dc6787e621d7f9a806a9634c32de51822a8a7b2107396e02a91f",
-    "confirmed": [
-      {
-        "name": "Back Iron",
-        "legs": [
-          "Reed Sheppard"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Reed Sheppard": "Rockets vs Raptors \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
-        },
-        "odds": {
-          "Reed Sheppard": -138
-        }
-      },
-      {
-        "name": "Bricklayer",
-        "legs": [
-          "LeBron James"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "LeBron James": "76ers vs Grizzlies \u00b7 Tue Dec 1 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "LeBron James": -132
-        }
-      },
-      {
-        "name": "Cinder Block",
-        "legs": [
-          "Kevin Durant"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Kevin Durant": "Rockets vs Raptors \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
-        },
-        "odds": {
-          "Kevin Durant": 114
-        }
-      },
-      {
-        "name": "First Look",
-        "legs": [
-          "Charles Bassey"
-        ],
-        "rr": false,
-        "info": {
-          "Charles Bassey": "Warriors vs Jazz \u00b7 Tue Dec 1 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Charles Bassey": 800
-        },
-        "units": 0.6,
-        "group": "7"
-      },
-      {
-        "name": "Get on the Board",
-        "legs": [
-          "Oso Ighodaro"
-        ],
-        "rr": false,
-        "info": {
-          "Oso Ighodaro": "Suns vs Clippers \u00b7 Tue Dec 1 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Oso Ighodaro": 1300
-        },
-        "units": 0.6,
-        "group": "6"
-      },
-      {
-        "name": "Open Floor",
-        "legs": [
-          "Onyeka Okongwu"
-        ],
-        "rr": false,
-        "info": {
-          "Onyeka Okongwu": "Hawks vs Heat \u00b7 Tue Dec 1 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Onyeka Okongwu": 950
-        },
-        "units": 0.6,
-        "group": "3"
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "Jakob Poeltl"
-        ],
-        "rr": false,
-        "info": {
-          "Jakob Poeltl": "Raptors vs Rockets \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
-        },
-        "odds": {
-          "Jakob Poeltl": 800
-        },
-        "units": 0.6,
-        "group": "5"
-      },
-      {
-        "name": "Under Construction",
-        "legs": [
-          "Nickeil Alexander-Walker"
-        ],
-        "rr": false,
-        "market": "under 3.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Nickeil Alexander-Walker": "Hawks vs Heat \u00b7 Tue Dec 1 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Nickeil Alexander-Walker": -140
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bricklayer": [
         "LeBron James"
@@ -262,6 +141,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T04:01:17.246481+00:00"
+    "checked_at": "2026-12-02T05:00:25.839957+00:00"
   }
 }
