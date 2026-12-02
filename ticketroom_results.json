@@ -4091,6 +4091,20 @@
           "bkey": "downtown|under 1.5 threes|Kevin Durant",
           "result": null,
           "pl": null
+        },
+        "First Look": {
+          "legs": [
+            "Charles Bassey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Charles Bassey": 800
+          },
+          "bkey": "|first basket|Charles Bassey",
+          "result": null,
+          "pl": null
         }
       }
     }

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:27:13.433001+00:00"
+    "checked_at": "2026-12-02T02:40:17.574893+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "7db7d7b197ef4a553ebb1b60ee2ebba65e825315a0b6a6ae6b81c96997adc3ad",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:27:15.545917+00:00"
+    "checked_at": "2026-12-02T02:40:18.298981+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,10 +93,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:27:15.699206+00:00"
+    "checked_at": "2026-12-02T02:40:18.665422+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "0500b4acf0d05edd388703e9d00930f99aa6d258b3d579d2947c0f62d50457a9",
+    "hash": "d2b8a7c8a865dc6787e621d7f9a806a9634c32de51822a8a7b2107396e02a91f",
     "confirmed": [
       {
         "name": "Back Iron",
@@ -142,6 +142,21 @@
         "odds": {
           "Kevin Durant": 114
         }
+      },
+      {
+        "name": "First Look",
+        "legs": [
+          "Charles Bassey"
+        ],
+        "rr": false,
+        "info": {
+          "Charles Bassey": "Warriors vs Jazz \u00b7 Tue Dec 1 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Charles Bassey": 800
+        },
+        "units": 0.6,
+        "group": "7"
       },
       {
         "name": "Get on the Board",
@@ -225,6 +240,9 @@
       ],
       "Cinder Block": [
         "Kevin Durant"
+      ],
+      "First Look": [
+        "Charles Bassey"
       ]
     },
     "abets": [
@@ -232,6 +250,7 @@
       "downtown|under 1.5 threes|LeBron James",
       "downtown|under 2.5 threes|Reed Sheppard",
       "downtown|under 3.5 threes|Nickeil Alexander-Walker",
+      "|first basket|Charles Bassey",
       "|first basket|Jakob Poeltl",
       "|first basket|Onyeka Okongwu",
       "|first basket|Oso Ighodaro"
@@ -240,6 +259,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:27:16.661843+00:00"
+    "checked_at": "2026-12-02T02:40:20.745915+00:00"
   }
 }
