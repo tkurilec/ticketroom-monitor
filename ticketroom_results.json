@@ -1092,6 +1092,20 @@
           "bkey": "|anytime goalscorer|Serhou Guirassy",
           "result": null,
           "pl": null
+        },
+        "Runs the Channel": {
+          "legs": [
+            "Tasos Douvikas"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tasos Douvikas": -120
+          },
+          "bkey": "|anytime goalscorer|Tasos Douvikas",
+          "result": null,
+          "pl": null
         }
       }
     },
