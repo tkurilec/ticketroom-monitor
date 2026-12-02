@@ -4027,6 +4027,20 @@
           "bkey": "downtown|under 3.5 threes|Nickeil Alexander-Walker",
           "result": null,
           "pl": null
+        },
+        "Tip-Off Call": {
+          "legs": [
+            "Oso Ighodaro"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Oso Ighodaro": 1300
+          },
+          "bkey": "|first basket|Oso Ighodaro",
+          "result": null,
+          "pl": null
         }
       }
     }
