@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:09:12.261017+00:00"
+    "checked_at": "2026-12-02T01:10:17.820260+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6aebe0430df3816d79a521f0b632e5330d941e21ab05a13d222ee50f5f0ddf64",
@@ -94,7 +94,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:09:13.143033+00:00"
+    "checked_at": "2026-12-02T01:10:18.358046+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -138,11 +138,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:09:13.360944+00:00"
+    "checked_at": "2026-12-02T01:10:18.576442+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "aa817864994351e502bb6473137777b3e62eecde9f0a37e4303b7a670b00cc41",
+    "hash": "0500b4acf0d05edd388703e9d00930f99aa6d258b3d579d2947c0f62d50457a9",
     "confirmed": [
+      {
+        "name": "Back Iron",
+        "legs": [
+          "Reed Sheppard"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Reed Sheppard": "Rockets vs Raptors \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
+        },
+        "odds": {
+          "Reed Sheppard": -138
+        }
+      },
       {
         "name": "Bricklayer",
         "legs": [
@@ -156,6 +171,21 @@
         },
         "odds": {
           "LeBron James": -132
+        }
+      },
+      {
+        "name": "Cinder Block",
+        "legs": [
+          "Kevin Durant"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Kevin Durant": "Rockets vs Raptors \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
+        },
+        "odds": {
+          "Kevin Durant": 114
         }
       },
       {
@@ -187,6 +217,21 @@
         },
         "units": 0.6,
         "group": "3"
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Jakob Poeltl"
+        ],
+        "rr": false,
+        "info": {
+          "Jakob Poeltl": "Raptors vs Rockets \u00b7 Tue Dec 1 \u00b7 8:30 PM ET"
+        },
+        "odds": {
+          "Jakob Poeltl": 800
+        },
+        "units": 0.6,
+        "group": "5"
       },
       {
         "name": "Under Construction",
@@ -240,6 +285,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T01:09:14.542381+00:00"
+    "checked_at": "2026-12-02T01:10:19.276040+00:00"
   }
 }
