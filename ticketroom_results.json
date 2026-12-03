@@ -4199,6 +4199,34 @@
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
           "result": null,
           "pl": null
+        },
+        "Hard Hat Zone": {
+          "legs": [
+            "Miles Bridges"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Miles Bridges": 122
+          },
+          "bkey": "downtown|under 1.5 threes|Miles Bridges",
+          "result": null,
+          "pl": null
+        },
+        "Set Play": {
+          "legs": [
+            "De'Andre Hunter"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "De'Andre Hunter": 1100
+          },
+          "bkey": "|first basket|De'Andre Hunter",
+          "result": null,
+          "pl": null
         }
       }
     }

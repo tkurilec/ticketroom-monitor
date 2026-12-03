@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T01:17:13.913334+00:00"
+    "checked_at": "2026-12-03T01:44:12.502699+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "ae7b1bb7618733c359e11f2d94618d4d2419776d79f7634dbee590fcd30cb623",
@@ -170,7 +170,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T01:17:15.554071+00:00"
+    "checked_at": "2026-12-03T01:44:14.194508+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -181,10 +181,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T01:17:16.265985+00:00"
+    "checked_at": "2026-12-03T01:44:14.458849+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "b438c5419bacfe7631268be5fb6a54913c3e2b9ab0c310b83e410bb798b58e4a",
+    "hash": "aa801edb95642fb2a2e9681e27f5be50ce25b6fad8abc3008595d2c6cbfae456",
     "confirmed": [
       {
         "name": "Brick by Brick",
@@ -232,6 +232,21 @@
         "group": "9"
       },
       {
+        "name": "Hard Hat Zone",
+        "legs": [
+          "Miles Bridges"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Miles Bridges": "Suns vs Kings \u00b7 Wed Dec 2 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Miles Bridges": 122
+        }
+      },
+      {
         "name": "New Construction",
         "legs": [
           "Grayson Allen"
@@ -260,6 +275,21 @@
         "odds": {
           "Kenrich Williams": -160
         }
+      },
+      {
+        "name": "Set Play",
+        "legs": [
+          "De'Andre Hunter"
+        ],
+        "rr": false,
+        "info": {
+          "De'Andre Hunter": "Kings vs Suns \u00b7 Wed Dec 2 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "De'Andre Hunter": 1100
+        },
+        "units": 0.6,
+        "group": "10"
       },
       {
         "name": "Tip-Off Call",
@@ -295,13 +325,21 @@
       ],
       "Rebar": [
         "Kenrich Williams"
+      ],
+      "Hard Hat Zone": [
+        "Miles Bridges"
+      ],
+      "Set Play": [
+        "De'Andre Hunter"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Grayson Allen",
       "downtown|under 1.5 threes|Karl-Anthony Towns",
       "downtown|under 1.5 threes|Kenrich Williams",
+      "downtown|under 1.5 threes|Miles Bridges",
       "|first basket|Aday Mara",
+      "|first basket|De'Andre Hunter",
       "|first basket|Jakob Poeltl",
       "|first basket|James Wiseman",
       "|first basket|Jamison Battle"
@@ -310,6 +348,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T01:17:17.559185+00:00"
+    "checked_at": "2026-12-03T01:44:16.983422+00:00"
   }
 }
