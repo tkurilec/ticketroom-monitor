@@ -1119,7 +1119,8 @@
           },
           "bkey": "|anytime goalscorer|Daniel Jebbison",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         },
         "Back Post": {
           "legs": [
