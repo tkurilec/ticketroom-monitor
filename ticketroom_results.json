@@ -1077,7 +1077,8 @@
           },
           "bkey": "|anytime goalscorer|Joao Pedro",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         },
         "Far Post": {
           "legs": [
