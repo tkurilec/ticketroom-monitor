@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T02:24:13.966652+00:00"
+    "checked_at": "2026-12-03T04:26:12.040608+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "512527c76c1b70a3ef3d948ac5c176e85c8069b010fd84e21e00942de0c0ead4",
@@ -157,7 +157,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T02:24:15.898031+00:00"
+    "checked_at": "2026-12-03T04:26:15.764604+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -168,7 +168,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T02:24:16.056510+00:00"
+    "checked_at": "2026-12-03T04:26:15.956111+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "aa801edb95642fb2a2e9681e27f5be50ce25b6fad8abc3008595d2c6cbfae456",
@@ -332,9 +332,11 @@
       "|first basket|Jamison Battle"
     ],
     "slate": "2026-12-02",
-    "hits": [],
+    "hits": [
+      "dt:Miles Bridges"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T02:24:17.324407+00:00"
+    "checked_at": "2026-12-03T04:26:20.136034+00:00"
   }
 }
