@@ -4171,6 +4171,34 @@
           "bkey": "|first basket|Aday Mara",
           "result": null,
           "pl": null
+        },
+        "Brick by Brick": {
+          "legs": [
+            "Karl-Anthony Towns"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Karl-Anthony Towns": 116
+          },
+          "bkey": "downtown|under 1.5 threes|Karl-Anthony Towns",
+          "result": null,
+          "pl": null
+        },
+        "Rebar": {
+          "legs": [
+            "Kenrich Williams"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenrich Williams": -160
+          },
+          "bkey": "downtown|under 1.5 threes|Kenrich Williams",
+          "result": null,
+          "pl": null
         }
       }
     }

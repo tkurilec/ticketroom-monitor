@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:40:19.460052+00:00"
+    "checked_at": "2026-12-03T00:45:17.696968+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
@@ -274,7 +274,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:40:21.487709+00:00"
+    "checked_at": "2026-12-03T00:45:21.687791+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -285,11 +285,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:40:21.960937+00:00"
+    "checked_at": "2026-12-03T00:45:21.965145+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "adc167802675830ac98b91407e16e1d0931849ea60e6b3fc8d9a68551a36792b",
+    "hash": "b438c5419bacfe7631268be5fb6a54913c3e2b9ab0c310b83e410bb798b58e4a",
     "confirmed": [
+      {
+        "name": "Brick by Brick",
+        "legs": [
+          "Karl-Anthony Towns"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Karl-Anthony Towns": "Knicks vs Bucks \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Karl-Anthony Towns": 116
+        }
+      },
       {
         "name": "First Look",
         "legs": [
@@ -300,7 +315,7 @@
           "Jamison Battle": "Raptors vs Spurs \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
         },
         "odds": {
-          "Jamison Battle": 1200
+          "Jamison Battle": 1100
         },
         "units": 0.3,
         "group": "9"
@@ -336,19 +351,34 @@
         }
       },
       {
+        "name": "Rebar",
+        "legs": [
+          "Kenrich Williams"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Kenrich Williams": "Thunder vs Nets \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Kenrich Williams": -160
+        }
+      },
+      {
         "name": "Tip-Off Call",
         "legs": [
-          "Aday Mara"
+          "James Wiseman"
         ],
         "rr": false,
         "info": {
-          "Aday Mara": "Thunder vs Nets \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+          "James Wiseman": "Knicks vs Bucks \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
         },
         "odds": {
-          "Aday Mara": 850
+          "James Wiseman": 900
         },
         "units": 0.6,
-        "group": "7"
+        "group": "4"
       }
     ],
     "announced": {
@@ -362,19 +392,28 @@
         "Jakob Poeltl"
       ],
       "Tip-Off Call": [
-        "Aday Mara"
+        "James Wiseman"
+      ],
+      "Brick by Brick": [
+        "Karl-Anthony Towns"
+      ],
+      "Rebar": [
+        "Kenrich Williams"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Grayson Allen",
+      "downtown|under 1.5 threes|Karl-Anthony Towns",
+      "downtown|under 1.5 threes|Kenrich Williams",
       "|first basket|Aday Mara",
       "|first basket|Jakob Poeltl",
+      "|first basket|James Wiseman",
       "|first basket|Jamison Battle"
     ],
     "slate": "2026-12-02",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:40:23.935662+00:00"
+    "checked_at": "2026-12-03T00:45:24.597906+00:00"
   }
 }
