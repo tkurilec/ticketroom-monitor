@@ -2708,53 +2708,6 @@
       "2026-12-03": {}
     },
     "NBA Board": {
-      "2026-11-17": {
-        "The Masonry": {
-          "legs": [
-            "Damian Lillard"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Damian Lillard": -122
-          },
-          "bkey": "downtown|under 3.5 threes|Damian Lillard",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Touch": {
-          "legs": [
-            "Mo Bamba"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Mo Bamba": 1200
-          },
-          "bkey": "|first basket|Mo Bamba",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Two Points": {
-          "legs": [
-            "Sandro Mamukelashvili"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Sandro Mamukelashvili": 850
-          },
-          "bkey": "|first basket|Sandro Mamukelashvili",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-11-18": {
         "Two Points": {
           "legs": [
@@ -4126,8 +4079,9 @@
             "Grayson Allen": 122
           },
           "bkey": "downtown|over 2.5 threes|Grayson Allen",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Look": {
           "legs": [
@@ -4140,8 +4094,9 @@
             "Jamison Battle": 1200
           },
           "bkey": "|first basket|Jamison Battle",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Get on the Board": {
           "legs": [
@@ -4154,8 +4109,9 @@
             "Jakob Poeltl": 1000
           },
           "bkey": "|first basket|Jakob Poeltl",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Tip-Off Call": {
           "legs": [
@@ -4168,8 +4124,9 @@
             "Aday Mara": 850
           },
           "bkey": "|first basket|Aday Mara",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Brick by Brick": {
           "legs": [
@@ -4182,8 +4139,9 @@
             "Karl-Anthony Towns": 116
           },
           "bkey": "downtown|under 1.5 threes|Karl-Anthony Towns",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Rebar": {
           "legs": [
@@ -4196,8 +4154,9 @@
             "Kenrich Williams": -160
           },
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Hard Hat Zone": {
           "legs": [
@@ -4210,8 +4169,9 @@
             "Miles Bridges": 122
           },
           "bkey": "downtown|under 1.5 threes|Miles Bridges",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.2199999999999998,
+          "legs_hit": 1
         },
         "Set Play": {
           "legs": [
@@ -4224,10 +4184,12 @@
             "De'Andre Hunter": 1100
           },
           "bkey": "|first basket|De'Andre Hunter",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-03": {}
     }
   },
   "recap_sent": "2026-12-02",

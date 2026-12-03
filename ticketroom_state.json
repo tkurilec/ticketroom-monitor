@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T06:11:13.099938+00:00"
+    "checked_at": "2026-12-03T11:07:14.379087+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b3212f66fe7bf9cb28488d911dfc2a11f4c4c98ed73cc3aa42b1405eb8dfd2d4",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T06:11:15.056936+00:00"
+    "checked_at": "2026-12-03T11:07:14.750639+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -52,54 +52,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T06:11:15.393233+00:00"
+    "checked_at": "2026-12-03T11:07:15.071785+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "New Construction": [
-        "Grayson Allen"
-      ],
-      "First Look": [
-        "Jamison Battle"
-      ],
-      "Get on the Board": [
-        "Jakob Poeltl"
-      ],
-      "Tip-Off Call": [
-        "James Wiseman"
-      ],
-      "Brick by Brick": [
-        "Karl-Anthony Towns"
-      ],
-      "Rebar": [
-        "Kenrich Williams"
-      ],
-      "Hard Hat Zone": [
-        "Miles Bridges"
-      ],
-      "Set Play": [
-        "De'Andre Hunter"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Grayson Allen",
-      "downtown|under 1.5 threes|Karl-Anthony Towns",
-      "downtown|under 1.5 threes|Kenrich Williams",
-      "downtown|under 1.5 threes|Miles Bridges",
-      "|first basket|Aday Mara",
-      "|first basket|De'Andre Hunter",
-      "|first basket|Jakob Poeltl",
-      "|first basket|James Wiseman",
-      "|first basket|Jamison Battle"
-    ],
-    "slate": "2026-12-02",
-    "hits": [
-      "dt:Miles Bridges"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-03",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T06:11:16.810780+00:00"
+    "checked_at": "2026-12-03T11:07:15.673956+00:00"
   }
 }
