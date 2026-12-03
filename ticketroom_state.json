@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:08:13.014584+00:00"
+    "checked_at": "2026-12-03T00:40:19.460052+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
@@ -274,7 +274,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:08:16.659960+00:00"
+    "checked_at": "2026-12-03T00:40:21.487709+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -285,11 +285,41 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:08:17.170916+00:00"
+    "checked_at": "2026-12-03T00:40:21.960937+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "591cb1e9cdf8a026253d2b61d9ec0f87b70bbdd8f6eaacbd4187ab75e8ba2449",
+    "hash": "adc167802675830ac98b91407e16e1d0931849ea60e6b3fc8d9a68551a36792b",
     "confirmed": [
+      {
+        "name": "First Look",
+        "legs": [
+          "Jamison Battle"
+        ],
+        "rr": false,
+        "info": {
+          "Jamison Battle": "Raptors vs Spurs \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Jamison Battle": 1200
+        },
+        "units": 0.3,
+        "group": "9"
+      },
+      {
+        "name": "Get on the Board",
+        "legs": [
+          "Jakob Poeltl"
+        ],
+        "rr": false,
+        "info": {
+          "Jakob Poeltl": "Raptors vs Spurs \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Jakob Poeltl": 1000
+        },
+        "units": 0.3,
+        "group": "9"
+      },
       {
         "name": "New Construction",
         "legs": [
@@ -304,20 +334,47 @@
         "odds": {
           "Grayson Allen": 122
         }
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Aday Mara"
+        ],
+        "rr": false,
+        "info": {
+          "Aday Mara": "Thunder vs Nets \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Aday Mara": 850
+        },
+        "units": 0.6,
+        "group": "7"
       }
     ],
     "announced": {
       "New Construction": [
         "Grayson Allen"
+      ],
+      "First Look": [
+        "Jamison Battle"
+      ],
+      "Get on the Board": [
+        "Jakob Poeltl"
+      ],
+      "Tip-Off Call": [
+        "Aday Mara"
       ]
     },
     "abets": [
-      "downtown|over 2.5 threes|Grayson Allen"
+      "downtown|over 2.5 threes|Grayson Allen",
+      "|first basket|Aday Mara",
+      "|first basket|Jakob Poeltl",
+      "|first basket|Jamison Battle"
     ],
     "slate": "2026-12-02",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:08:19.505823+00:00"
+    "checked_at": "2026-12-03T00:40:23.935662+00:00"
   }
 }

@@ -4129,6 +4129,48 @@
           "bkey": "downtown|over 2.5 threes|Grayson Allen",
           "result": null,
           "pl": null
+        },
+        "First Look": {
+          "legs": [
+            "Jamison Battle"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Jamison Battle": 1200
+          },
+          "bkey": "|first basket|Jamison Battle",
+          "result": null,
+          "pl": null
+        },
+        "Get on the Board": {
+          "legs": [
+            "Jakob Poeltl"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Jakob Poeltl": 1000
+          },
+          "bkey": "|first basket|Jakob Poeltl",
+          "result": null,
+          "pl": null
+        },
+        "Tip-Off Call": {
+          "legs": [
+            "Aday Mara"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Aday Mara": 850
+          },
+          "bkey": "|first basket|Aday Mara",
+          "result": null,
+          "pl": null
         }
       }
     }
