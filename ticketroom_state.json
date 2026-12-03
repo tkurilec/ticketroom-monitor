@@ -8,81 +8,40 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T05:00:23.985915+00:00"
+    "checked_at": "2026-12-03T06:11:13.099938+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
+    "hash": "b3212f66fe7bf9cb28488d911dfc2a11f4c4c98ed73cc3aa42b1405eb8dfd2d4",
+    "confirmed": [
+      {
+        "name": "Ninety Minutes",
+        "legs": [
+          "Tottenham Hotspur v Fulham: Fulham to score"
+        ],
+        "rr": false,
+        "market": "",
+        "kind": "totals",
+        "info": {
+          "Tottenham Hotspur v Fulham: Fulham to score": "Thu Dec 3 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Tottenham Hotspur v Fulham: Fulham to score": -190
+        }
+      }
+    ],
     "announced": {
-      "The Totals Board": [
-        "Manchester City v Leeds United: Leeds United to score",
-        "Real Sociedad v Real Madrid: Both teams to score",
-        "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals"
-      ],
-      "Double Up": [
-        "Patrik Schick"
-      ],
-      "Near Post": [
-        "Patrik Schick"
-      ],
-      "Target Man": [
-        "Kylian Mbappe"
-      ],
-      "First Time": [
-        "Emanuel Emegha"
-      ],
-      "Gets Across": [
-        "Alexander Isak"
-      ],
-      "Header Home": [
-        "Lewis Koumas"
-      ],
-      "Six-Yard Box": [
-        "Erling Haaland"
-      ],
-      "The Nine": [
-        "Joao Pedro"
-      ],
-      "Far Post": [
-        "Serhou Guirassy"
-      ],
-      "Runs the Channel": [
-        "Tasos Douvikas"
-      ],
-      "Tap-In": [
-        "Daniel Jebbison"
-      ],
-      "Back Post": [
-        "Raphinha"
-      ],
-      "Shoulder of the Last Man": [
-        "Gabriel Jesus"
+      "Ninety Minutes": [
+        "Tottenham Hotspur v Fulham: Fulham to score"
       ]
     },
     "abets": [
-      "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
-      "|anytime goalscorer|Alexander Isak",
-      "|anytime goalscorer|Daniel Jebbison",
-      "|anytime goalscorer|Emanuel Emegha",
-      "|anytime goalscorer|Erling Haaland",
-      "|anytime goalscorer|Gabriel Jesus",
-      "|anytime goalscorer|Joao Pedro",
-      "|anytime goalscorer|Kylian Mbappe",
-      "|anytime goalscorer|Lewis Koumas",
-      "|anytime goalscorer|Patrik Schick",
-      "|anytime goalscorer|Raphinha",
-      "|anytime goalscorer|Serhou Guirassy",
-      "|anytime goalscorer|Tasos Douvikas"
+      "totals||Tottenham Hotspur v Fulham: Fulham to score"
     ],
-    "slate": "2026-12-02",
-    "hits": [
-      "a:Erling Haaland",
-      "a:Patrik Schick",
-      "a:Raphinha"
-    ],
+    "slate": "2026-12-03",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T05:00:24.236014+00:00"
+    "checked_at": "2026-12-03T06:11:15.056936+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,7 +52,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T05:00:24.434146+00:00"
+    "checked_at": "2026-12-03T06:11:15.393233+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -141,6 +100,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T05:00:25.624921+00:00"
+    "checked_at": "2026-12-03T06:11:16.810780+00:00"
   }
 }

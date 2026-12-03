@@ -1,38 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-17": {
-        "Go-To Man": {
-          "legs": [
-            "Erling Haaland"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Erling Haaland": -125
-          },
-          "bkey": "|anytime goalscorer|Erling Haaland",
-          "result": "won",
-          "pl": 1.6,
-          "legs_hit": 1
-        },
-        "The Poacher": {
-          "legs": [
-            "Robert Lewandowski"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Robert Lewandowski": -120
-          },
-          "bkey": "|anytime goalscorer|Robert Lewandowski",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-19": {
         "The Net Count": {
           "legs": [
@@ -978,8 +946,9 @@
             "Manchester City v Leeds United: Leeds United to score": -232
           },
           "bkey": "totals||Manchester City v Leeds United: Leeds United to score,Real Sociedad v Real Madrid: Both teams to score,San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Double Up": {
           "legs": [
@@ -992,8 +961,9 @@
             "Patrik Schick": -115
           },
           "bkey": "|anytime goalscorer|Patrik Schick",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.7391304347826084,
+          "legs_hit": 1
         },
         "Target Man": {
           "legs": [
@@ -1006,8 +976,9 @@
             "Kylian Mbappe": -220
           },
           "bkey": "|anytime goalscorer|Kylian Mbappe",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Time": {
           "legs": [
@@ -1020,8 +991,9 @@
             "Emanuel Emegha": 119
           },
           "bkey": "|anytime goalscorer|Emanuel Emegha",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Gets Across": {
           "legs": [
@@ -1034,8 +1006,9 @@
             "Alexander Isak": -130
           },
           "bkey": "|anytime goalscorer|Alexander Isak",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Header Home": {
           "legs": [
@@ -1048,8 +1021,9 @@
             "Lewis Koumas": 100
           },
           "bkey": "|anytime goalscorer|Lewis Koumas",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Six-Yard Box": {
           "legs": [
@@ -1062,8 +1036,9 @@
             "Erling Haaland": -140
           },
           "bkey": "|anytime goalscorer|Erling Haaland",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.7142857142857144,
+          "legs_hit": 1
         },
         "The Nine": {
           "legs": [
@@ -1076,9 +1051,10 @@
             "Joao Pedro": -110
           },
           "bkey": "|anytime goalscorer|Joao Pedro",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         },
         "Far Post": {
           "legs": [
@@ -1091,8 +1067,9 @@
             "Serhou Guirassy": 100
           },
           "bkey": "|anytime goalscorer|Serhou Guirassy",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Runs the Channel": {
           "legs": [
@@ -1105,8 +1082,9 @@
             "Tasos Douvikas": -120
           },
           "bkey": "|anytime goalscorer|Tasos Douvikas",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Tap-In": {
           "legs": [
@@ -1119,9 +1097,10 @@
             "Daniel Jebbison": 165
           },
           "bkey": "|anytime goalscorer|Daniel Jebbison",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         },
         "Back Post": {
           "legs": [
@@ -1134,8 +1113,9 @@
             "Raphinha": -160
           },
           "bkey": "|anytime goalscorer|Raphinha",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.625,
+          "legs_hit": 1
         },
         "Shoulder of the Last Man": {
           "legs": [
@@ -1148,6 +1128,23 @@
             "Gabriel Jesus": -105
           },
           "bkey": "|anytime goalscorer|Gabriel Jesus",
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
+        }
+      },
+      "2026-12-03": {
+        "Ninety Minutes": {
+          "legs": [
+            "Tottenham Hotspur v Fulham: Fulham to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tottenham Hotspur v Fulham: Fulham to score": -190
+          },
+          "bkey": "totals||Tottenham Hotspur v Fulham: Fulham to score",
           "result": null,
           "pl": null
         }
