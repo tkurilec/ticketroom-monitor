@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T11:07:14.379087+00:00"
+    "checked_at": "2026-12-03T20:22:14.298632+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b3212f66fe7bf9cb28488d911dfc2a11f4c4c98ed73cc3aa42b1405eb8dfd2d4",
@@ -38,10 +38,12 @@
       "totals||Tottenham Hotspur v Fulham: Fulham to score"
     ],
     "slate": "2026-12-03",
-    "hits": [],
+    "hits": [
+      "t:Tottenham Hotspur v Fulham: Fulham to score"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T11:07:14.750639+00:00"
+    "checked_at": "2026-12-03T20:22:15.131936+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -52,7 +54,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T11:07:15.071785+00:00"
+    "checked_at": "2026-12-03T20:22:15.364940+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -63,6 +65,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T11:07:15.673956+00:00"
+    "checked_at": "2026-12-03T20:22:15.628336+00:00"
   }
 }
