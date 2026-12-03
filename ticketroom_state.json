@@ -8,24 +8,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:45:17.696968+00:00"
+    "checked_at": "2026-12-03T01:17:13.913334+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
+    "hash": "ae7b1bb7618733c359e11f2d94618d4d2419776d79f7634dbee590fcd30cb623",
     "confirmed": [
-      {
-        "name": "Back Post",
-        "legs": [
-          "Raphinha"
-        ],
-        "rr": false,
-        "info": {
-          "Raphinha": "Barcelona vs Atl\u00e9tico Madrid \u00b7 Wed Dec 2 \u00b7 3:30 PM ET"
-        },
-        "odds": {
-          "Raphinha": -160
-        }
-      },
       {
         "name": "Double Up",
         "legs": [
@@ -41,19 +28,6 @@
         "units": 2
       },
       {
-        "name": "Far Post",
-        "legs": [
-          "Serhou Guirassy"
-        ],
-        "rr": false,
-        "info": {
-          "Serhou Guirassy": "Borussia Dortmund vs Eintracht Frankfurt \u00b7 Wed Dec 2 \u00b7 2:45 PM ET"
-        },
-        "odds": {
-          "Serhou Guirassy": 100
-        }
-      },
-      {
         "name": "First Time",
         "legs": [
           "Emanuel Emegha"
@@ -67,32 +41,6 @@
         }
       },
       {
-        "name": "Gets Across",
-        "legs": [
-          "Alexander Isak"
-        ],
-        "rr": false,
-        "info": {
-          "Alexander Isak": "Liverpool vs Sunderland \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Alexander Isak": -130
-        }
-      },
-      {
-        "name": "Header Home",
-        "legs": [
-          "Lewis Koumas"
-        ],
-        "rr": false,
-        "info": {
-          "Lewis Koumas": "Liverpool vs Sunderland \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Lewis Koumas": 100
-        }
-      },
-      {
         "name": "Near Post",
         "legs": [
           "Patrik Schick"
@@ -103,45 +51,6 @@
         },
         "odds": {
           "Patrik Schick": -115
-        }
-      },
-      {
-        "name": "Runs the Channel",
-        "legs": [
-          "Tasos Douvikas"
-        ],
-        "rr": false,
-        "info": {
-          "Tasos Douvikas": "Como vs Cremonese \u00b7 Wed Dec 2 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Tasos Douvikas": -120
-        }
-      },
-      {
-        "name": "Shoulder of the Last Man",
-        "legs": [
-          "Gabriel Jesus"
-        ],
-        "rr": false,
-        "info": {
-          "Gabriel Jesus": "Barcelona vs Atl\u00e9tico Madrid \u00b7 Wed Dec 2 \u00b7 3:30 PM ET"
-        },
-        "odds": {
-          "Gabriel Jesus": -105
-        }
-      },
-      {
-        "name": "Six-Yard Box",
-        "legs": [
-          "Erling Haaland"
-        ],
-        "rr": false,
-        "info": {
-          "Erling Haaland": "Manchester City vs Leeds United \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Erling Haaland": -140
         }
       },
       {
@@ -168,19 +77,6 @@
         },
         "odds": {
           "Kylian Mbappe": -220
-        }
-      },
-      {
-        "name": "The Nine",
-        "legs": [
-          "Joao Pedro"
-        ],
-        "rr": false,
-        "info": {
-          "Joao Pedro": "Chelsea vs Crystal Palace \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Joao Pedro": -110
         }
       },
       {
@@ -274,7 +170,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:45:21.687791+00:00"
+    "checked_at": "2026-12-03T01:17:15.554071+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -285,7 +181,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:45:21.965145+00:00"
+    "checked_at": "2026-12-03T01:17:16.265985+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "b438c5419bacfe7631268be5fb6a54913c3e2b9ab0c310b83e410bb798b58e4a",
@@ -414,6 +310,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T00:45:24.597906+00:00"
+    "checked_at": "2026-12-03T01:17:17.559185+00:00"
   }
 }
