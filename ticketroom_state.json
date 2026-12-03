@@ -8,86 +8,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T04:26:12.040608+00:00"
+    "checked_at": "2026-12-03T05:00:23.985915+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "512527c76c1b70a3ef3d948ac5c176e85c8069b010fd84e21e00942de0c0ead4",
-    "confirmed": [
-      {
-        "name": "Double Up",
-        "legs": [
-          "Patrik Schick"
-        ],
-        "rr": false,
-        "info": {
-          "Patrik Schick": "Bayer Leverkusen vs RB Leipzig \u00b7 Wed Dec 2 \u00b7 12:00 PM ET"
-        },
-        "odds": {
-          "Patrik Schick": -115
-        },
-        "units": 2
-      },
-      {
-        "name": "First Time",
-        "legs": [
-          "Emanuel Emegha"
-        ],
-        "rr": false,
-        "info": {
-          "Emanuel Emegha": "Chelsea vs Crystal Palace \u00b7 Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Emanuel Emegha": 119
-        }
-      },
-      {
-        "name": "Near Post",
-        "legs": [
-          "Patrik Schick"
-        ],
-        "rr": false,
-        "info": {
-          "Patrik Schick": "Bayer Leverkusen vs RB Leipzig \u00b7 Wed Dec 2 \u00b7 12:00 PM ET"
-        },
-        "odds": {
-          "Patrik Schick": -115
-        }
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Kylian Mbappe"
-        ],
-        "rr": false,
-        "info": {
-          "Kylian Mbappe": "Real Madrid vs Real Sociedad \u00b7 Wed Dec 2 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Kylian Mbappe": -220
-        }
-      },
-      {
-        "name": "The Totals Board",
-        "legs": [
-          "Manchester City v Leeds United: Leeds United to score",
-          "Real Sociedad v Real Madrid: Both teams to score",
-          "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals"
-        ],
-        "rr": false,
-        "market": "",
-        "kind": "totals",
-        "info": {
-          "Real Sociedad v Real Madrid: Both teams to score": "Wed Dec 2 \u00b7 1:00 PM ET",
-          "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals": "Wed Dec 2 \u00b7 10:00 PM ET",
-          "Manchester City v Leeds United: Leeds United to score": "Wed Dec 2 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Real Sociedad v Real Madrid: Both teams to score": -210,
-          "San Jose Earthquakes v Houston Dynamo FC: Houston Dynamo FC under 1.5 goals": -275,
-          "Manchester City v Leeds United: Leeds United to score": -232
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "The Totals Board": [
         "Manchester City v Leeds United: Leeds United to score",
@@ -157,7 +82,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T04:26:15.764604+00:00"
+    "checked_at": "2026-12-03T05:00:24.236014+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -168,132 +93,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T04:26:15.956111+00:00"
+    "checked_at": "2026-12-03T05:00:24.434146+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "aa801edb95642fb2a2e9681e27f5be50ce25b6fad8abc3008595d2c6cbfae456",
-    "confirmed": [
-      {
-        "name": "Brick by Brick",
-        "legs": [
-          "Karl-Anthony Towns"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Karl-Anthony Towns": "Knicks vs Bucks \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Karl-Anthony Towns": 116
-        }
-      },
-      {
-        "name": "First Look",
-        "legs": [
-          "Jamison Battle"
-        ],
-        "rr": false,
-        "info": {
-          "Jamison Battle": "Raptors vs Spurs \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Jamison Battle": 1100
-        },
-        "units": 0.3,
-        "group": "9"
-      },
-      {
-        "name": "Get on the Board",
-        "legs": [
-          "Jakob Poeltl"
-        ],
-        "rr": false,
-        "info": {
-          "Jakob Poeltl": "Raptors vs Spurs \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Jakob Poeltl": 1000
-        },
-        "units": 0.3,
-        "group": "9"
-      },
-      {
-        "name": "Hard Hat Zone",
-        "legs": [
-          "Miles Bridges"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Miles Bridges": "Suns vs Kings \u00b7 Wed Dec 2 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Miles Bridges": 122
-        }
-      },
-      {
-        "name": "New Construction",
-        "legs": [
-          "Grayson Allen"
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Grayson Allen": "Hornets vs Celtics \u00b7 Wed Dec 2 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Grayson Allen": 122
-        }
-      },
-      {
-        "name": "Rebar",
-        "legs": [
-          "Kenrich Williams"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Kenrich Williams": "Thunder vs Nets \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Kenrich Williams": -160
-        }
-      },
-      {
-        "name": "Set Play",
-        "legs": [
-          "De'Andre Hunter"
-        ],
-        "rr": false,
-        "info": {
-          "De'Andre Hunter": "Kings vs Suns \u00b7 Wed Dec 2 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "De'Andre Hunter": 1100
-        },
-        "units": 0.6,
-        "group": "10"
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "James Wiseman"
-        ],
-        "rr": false,
-        "info": {
-          "James Wiseman": "Knicks vs Bucks \u00b7 Wed Dec 2 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "James Wiseman": 900
-        },
-        "units": 0.6,
-        "group": "4"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "New Construction": [
         "Grayson Allen"
@@ -337,6 +141,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T04:26:20.136034+00:00"
+    "checked_at": "2026-12-03T05:00:25.624921+00:00"
   }
 }

@@ -1078,7 +1078,7 @@
           "bkey": "|anytime goalscorer|Joao Pedro",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "Far Post": {
           "legs": [
@@ -1121,7 +1121,7 @@
           "bkey": "|anytime goalscorer|Daniel Jebbison",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "Back Post": {
           "legs": [
