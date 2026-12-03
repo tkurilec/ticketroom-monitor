@@ -4115,7 +4115,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-02": {}
+      "2026-12-02": {
+        "New Construction": {
+          "legs": [
+            "Grayson Allen"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Grayson Allen": 122
+          },
+          "bkey": "downtown|over 2.5 threes|Grayson Allen",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-02",

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T21:00:26.106193+00:00"
+    "checked_at": "2026-12-03T00:08:13.014584+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a7dbfc38a5f9cf8e8ad04754ac175569ef2dd84408eca3d3a233ef2e2090f1b7",
@@ -274,7 +274,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T21:00:29.384200+00:00"
+    "checked_at": "2026-12-03T00:08:16.659960+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -285,17 +285,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T21:00:29.710842+00:00"
+    "checked_at": "2026-12-03T00:08:17.170916+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "591cb1e9cdf8a026253d2b61d9ec0f87b70bbdd8f6eaacbd4187ab75e8ba2449",
+    "confirmed": [
+      {
+        "name": "New Construction",
+        "legs": [
+          "Grayson Allen"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Grayson Allen": "Hornets vs Celtics \u00b7 Wed Dec 2 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Grayson Allen": 122
+        }
+      }
+    ],
+    "announced": {
+      "New Construction": [
+        "Grayson Allen"
+      ]
+    },
+    "abets": [
+      "downtown|over 2.5 threes|Grayson Allen"
+    ],
     "slate": "2026-12-02",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-02T21:00:29.946363+00:00"
+    "checked_at": "2026-12-03T00:08:19.505823+00:00"
   }
 }
