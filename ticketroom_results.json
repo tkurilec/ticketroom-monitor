@@ -1,55 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-19": {
-        "The Net Count": {
-          "legs": [
-            "Orlando City SC v FC Cincinnati: Orlando City SC over 1.5 goals",
-            "Seattle Sounders FC v Real Salt Lake: Both teams to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Seattle Sounders FC v Real Salt Lake: Both teams to score": -200,
-            "Orlando City SC v FC Cincinnati: Orlando City SC over 1.5 goals": -160
-          },
-          "bkey": "totals||Orlando City SC v FC Cincinnati: Orlando City SC over 1.5 goals,Seattle Sounders FC v Real Salt Lake: Both teams to score",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 1
-        },
-        "Target Man": {
-          "legs": [
-            "Antoine Griezmann"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Antoine Griezmann": 112
-          },
-          "bkey": "|anytime goalscorer|Antoine Griezmann",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        },
-        "Six-Yard Box": {
-          "legs": [
-            "Dejan Joveljic"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Dejan Joveljic": 122
-          },
-          "bkey": "|anytime goalscorer|Dejan Joveljic",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-20": {
         "Target Man": {
           "legs": [
@@ -1145,6 +1096,25 @@
             "Tottenham Hotspur v Fulham: Fulham to score": -190
           },
           "bkey": "totals||Tottenham Hotspur v Fulham: Fulham to score",
+          "result": "won",
+          "pl": 0.5263157894736841,
+          "legs_hit": 1
+        }
+      },
+      "2026-12-04": {
+        "Back of the Net": {
+          "legs": [
+            "Alavés v Espanyol: Espanyol to score",
+            "Bologna v AS Roma: Bologna to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bologna v AS Roma: Bologna to score": -226,
+            "Alavés v Espanyol: Espanyol to score": -200
+          },
+          "bkey": "totals||Alavés v Espanyol: Espanyol to score,Bologna v AS Roma: Bologna to score",
           "result": null,
           "pl": null
         }
