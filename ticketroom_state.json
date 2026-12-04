@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:46:13.383925+00:00"
+    "checked_at": "2026-12-04T23:53:17.354439+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e98d7ca33274a941005bb32c97d391ced9c4a5363d544937bb823543c7dfbf98",
@@ -82,7 +82,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:46:14.247046+00:00"
+    "checked_at": "2026-12-04T23:53:17.937219+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -113,17 +113,39 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:46:14.468948+00:00"
+    "checked_at": "2026-12-04T23:53:18.110773+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "9ebf1375dc36a229fc25da9d172114d5c7ecb8af66ecd1347fb65f8731dd9a44",
+    "confirmed": [
+      {
+        "name": "First Look",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs 76ers \u00b7 Fri Dec 4 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 950
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "First Look": [
+        "Onyeka Okongwu"
+      ]
+    },
+    "abets": [
+      "|first basket|Onyeka Okongwu"
+    ],
     "slate": "2026-12-04",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:46:14.694653+00:00"
+    "checked_at": "2026-12-04T23:53:19.822257+00:00"
   }
 }

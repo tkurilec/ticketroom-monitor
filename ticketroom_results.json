@@ -4143,7 +4143,22 @@
         }
       },
       "2026-12-03": {},
-      "2026-12-04": {}
+      "2026-12-04": {
+        "First Look": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Onyeka Okongwu": 950
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-04",
