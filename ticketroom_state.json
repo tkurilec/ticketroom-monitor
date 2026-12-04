@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T01:35:17.814017+00:00"
+    "checked_at": "2026-12-04T03:39:10.597949+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b44858b21a96f9620ce57c9e91f8de112126e711823e6a8ad59a656965e3d7ab",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T01:35:20.022754+00:00"
+    "checked_at": "2026-12-04T03:39:11.405087+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "f63864a7d618d9ef70c1aaa0b872963fefbdd7c1f9bab5b0fb66eb6b5c595444",
@@ -126,10 +126,12 @@
       "|anytime touchdown|Kyren Williams"
     ],
     "slate": "2026-12-03",
-    "hits": [],
+    "hits": [
+      "a:Kenneth Walker III"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T01:35:20.480624+00:00"
+    "checked_at": "2026-12-04T03:39:12.123518+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -140,6 +142,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T01:35:20.662578+00:00"
+    "checked_at": "2026-12-04T03:39:12.307165+00:00"
   }
 }
