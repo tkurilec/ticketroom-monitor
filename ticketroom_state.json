@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T11:06:13.253031+00:00"
+    "checked_at": "2026-12-04T18:43:18.484411+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "b44858b21a96f9620ce57c9e91f8de112126e711823e6a8ad59a656965e3d7ab",
+    "hash": "e98d7ca33274a941005bb32c97d391ced9c4a5363d544937bb823543c7dfbf98",
     "confirmed": [
       {
         "name": "Back of the Net",
@@ -30,22 +30,56 @@
           "Bologna v AS Roma: Bologna to score": -226,
           "Alav\u00e9s v Espanyol: Espanyol to score": -200
         }
+      },
+      {
+        "name": "Heavy Boot",
+        "legs": [
+          "Noah Codjo Evora"
+        ],
+        "rr": false,
+        "info": {
+          "Noah Codjo Evora": "Bayern Munich vs SC Paderborn 07 \u00b7 Fri Dec 4 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Noah Codjo Evora": -102
+        },
+        "units": 2
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Noah Codjo Evora"
+        ],
+        "rr": false,
+        "info": {
+          "Noah Codjo Evora": "Bayern Munich vs SC Paderborn 07 \u00b7 Fri Dec 4 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Noah Codjo Evora": -102
+        }
       }
     ],
     "announced": {
       "Back of the Net": [
         "Alav\u00e9s v Espanyol: Espanyol to score",
         "Bologna v AS Roma: Bologna to score"
+      ],
+      "Heavy Boot": [
+        "Noah Codjo Evora"
+      ],
+      "Target Man": [
+        "Noah Codjo Evora"
       ]
     },
     "abets": [
-      "totals||Alav\u00e9s v Espanyol: Espanyol to score,Bologna v AS Roma: Bologna to score"
+      "totals||Alav\u00e9s v Espanyol: Espanyol to score,Bologna v AS Roma: Bologna to score",
+      "|anytime goalscorer|Noah Codjo Evora"
     ],
     "slate": "2026-12-04",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T11:06:13.848060+00:00"
+    "checked_at": "2026-12-04T18:43:20.799506+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -76,7 +110,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T11:06:14.030190+00:00"
+    "checked_at": "2026-12-04T18:43:21.029423+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,6 +121,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T11:06:14.384198+00:00"
+    "checked_at": "2026-12-04T18:43:21.391019+00:00"
   }
 }
