@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T03:39:10.597949+00:00"
+    "checked_at": "2026-12-04T05:00:24.832348+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b44858b21a96f9620ce57c9e91f8de112126e711823e6a8ad59a656965e3d7ab",
@@ -45,66 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T03:39:11.405087+00:00"
+    "checked_at": "2026-12-04T05:00:25.277167+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "f63864a7d618d9ef70c1aaa0b872963fefbdd7c1f9bab5b0fb66eb6b5c595444",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Kyren Williams"
-        ],
-        "rr": false,
-        "info": {
-          "Kyren Williams": "Rams vs Chiefs \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Kyren Williams": 153
-        }
-      },
-      {
-        "name": "First to Paydirt",
-        "legs": [
-          "Kenneth Walker III"
-        ],
-        "rr": false,
-        "info": {
-          "Kenneth Walker III": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Kenneth Walker III": 475
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Emmett Johnson"
-        ],
-        "rr": false,
-        "info": {
-          "Emmett Johnson": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Emmett Johnson": 260
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Kenneth Walker III"
-        ],
-        "rr": false,
-        "info": {
-          "Kenneth Walker III": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Kenneth Walker III": -115
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bell Cow": [
         "Kyren Williams"
@@ -131,7 +76,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T03:39:12.123518+00:00"
+    "checked_at": "2026-12-04T05:00:25.443150+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -142,6 +87,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T03:39:12.307165+00:00"
+    "checked_at": "2026-12-04T05:00:25.623743+00:00"
   }
 }
