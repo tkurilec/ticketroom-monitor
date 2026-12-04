@@ -2705,7 +2705,64 @@
           "legs_hit": 1
         }
       },
-      "2026-12-03": {}
+      "2026-12-03": {
+        "Bell Cow": {
+          "legs": [
+            "Kyren Williams"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kyren Williams": 153
+          },
+          "bkey": "|anytime touchdown|Kyren Williams",
+          "result": null,
+          "pl": null
+        },
+        "First to Paydirt": {
+          "legs": [
+            "Kenneth Walker III"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenneth Walker III": 475
+          },
+          "bkey": "ftd|first touchdown scorer|Kenneth Walker III",
+          "result": null,
+          "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Emmett Johnson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Emmett Johnson": 260
+          },
+          "bkey": "|anytime touchdown|Emmett Johnson",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Kenneth Walker III"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenneth Walker III": -115
+          },
+          "bkey": "|anytime touchdown|Kenneth Walker III",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-18": {

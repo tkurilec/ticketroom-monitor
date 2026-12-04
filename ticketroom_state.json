@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T20:22:14.298632+00:00"
+    "checked_at": "2026-12-04T00:00:24.178696+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b3212f66fe7bf9cb28488d911dfc2a11f4c4c98ed73cc3aa42b1405eb8dfd2d4",
@@ -43,18 +43,91 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T20:22:15.131936+00:00"
+    "checked_at": "2026-12-04T00:00:24.658949+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "f63864a7d618d9ef70c1aaa0b872963fefbdd7c1f9bab5b0fb66eb6b5c595444",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Kyren Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Kyren Williams": "Rams vs Chiefs \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kyren Williams": 153
+        }
+      },
+      {
+        "name": "First to Paydirt",
+        "legs": [
+          "Kenneth Walker III"
+        ],
+        "rr": false,
+        "info": {
+          "Kenneth Walker III": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kenneth Walker III": 475
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Emmett Johnson"
+        ],
+        "rr": false,
+        "info": {
+          "Emmett Johnson": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Emmett Johnson": 260
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Kenneth Walker III"
+        ],
+        "rr": false,
+        "info": {
+          "Kenneth Walker III": "Chiefs vs Rams \u00b7 Thu Dec 3 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kenneth Walker III": -115
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Kyren Williams"
+      ],
+      "First to Paydirt": [
+        "Kenneth Walker III"
+      ],
+      "Goal Line Back": [
+        "Emmett Johnson"
+      ],
+      "The Workhorse": [
+        "Kenneth Walker III"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Kenneth Walker III",
+      "|anytime touchdown|Emmett Johnson",
+      "|anytime touchdown|Kenneth Walker III",
+      "|anytime touchdown|Kyren Williams"
+    ],
     "slate": "2026-12-03",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T20:22:15.364940+00:00"
+    "checked_at": "2026-12-04T00:00:26.409356+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -65,6 +138,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-03T20:22:15.628336+00:00"
+    "checked_at": "2026-12-04T00:00:26.596085+00:00"
   }
 }
