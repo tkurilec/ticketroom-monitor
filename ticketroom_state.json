@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:31:12.717121+00:00"
+    "checked_at": "2026-12-04T20:46:13.383925+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e98d7ca33274a941005bb32c97d391ced9c4a5363d544937bb823543c7dfbf98",
@@ -77,11 +77,12 @@
     ],
     "slate": "2026-12-04",
     "hits": [
+      "t:Alav\u00e9s v Espanyol: Espanyol to score",
       "t:Bologna v AS Roma: Bologna to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:31:13.864376+00:00"
+    "checked_at": "2026-12-04T20:46:14.247046+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -112,7 +113,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:31:14.102463+00:00"
+    "checked_at": "2026-12-04T20:46:14.468948+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -123,6 +124,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-04T20:31:14.313761+00:00"
+    "checked_at": "2026-12-04T20:46:14.694653+00:00"
   }
 }
