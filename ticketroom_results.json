@@ -2735,98 +2735,6 @@
       }
     },
     "NBA Board": {
-      "2026-11-18": {
-        "Two Points": {
-          "legs": [
-            "Tyrese Proctor"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Tyrese Proctor": 1000
-          },
-          "bkey": "|first basket|Tyrese Proctor",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "The Starter": {
-          "legs": [
-            "Klay Thompson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Klay Thompson": 900
-          },
-          "bkey": "|first basket|Klay Thompson",
-          "result": "won",
-          "pl": 5.3999999999999995,
-          "legs_hit": 1
-        },
-        "Floor Plan": {
-          "legs": [
-            "Sam Merrill"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Sam Merrill": 100
-          },
-          "bkey": "downtown|over 1.5 threes|Sam Merrill",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Builder Grade": {
-          "legs": [
-            "Bobby Portis Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bobby Portis Jr.": 150
-          },
-          "bkey": "downtown|over 1.5 threes|Bobby Portis Jr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Jump Ball": {
-          "legs": [
-            "Jeremiah Fears"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Jeremiah Fears": 950
-          },
-          "bkey": "|first basket|Jeremiah Fears",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Opening Set": {
-          "legs": [
-            "Daniss Jenkins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Daniss Jenkins": 900
-          },
-          "bkey": "|first basket|Daniss Jenkins",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        }
-      },
       "2026-11-19": {
         "The Starter": {
           "legs": [
@@ -4216,7 +4124,8 @@
           "legs_hit": 0
         }
       },
-      "2026-12-03": {}
+      "2026-12-03": {},
+      "2026-12-04": {}
     }
   },
   "recap_sent": "2026-12-03",
