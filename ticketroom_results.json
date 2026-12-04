@@ -2687,8 +2687,9 @@
             "Kyren Williams": 153
           },
           "bkey": "|anytime touchdown|Kyren Williams",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First to Paydirt": {
           "legs": [
@@ -2701,8 +2702,9 @@
             "Kenneth Walker III": 475
           },
           "bkey": "ftd|first touchdown scorer|Kenneth Walker III",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Goal Line Back": {
           "legs": [
@@ -2715,8 +2717,9 @@
             "Emmett Johnson": 260
           },
           "bkey": "|anytime touchdown|Emmett Johnson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -2729,8 +2732,9 @@
             "Kenneth Walker III": -115
           },
           "bkey": "|anytime touchdown|Kenneth Walker III",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.8695652173913042,
+          "legs_hit": 1
         }
       }
     },
@@ -4128,7 +4132,7 @@
       "2026-12-04": {}
     }
   },
-  "recap_sent": "2026-12-03",
+  "recap_sent": "2026-12-04",
   "daily": {
     "Soccer Board": {
       "2026-11-02": {
@@ -4305,6 +4309,13 @@
         "v": 0,
         "pl": -6.92,
         "unk": 0
+      },
+      "2026-12-03": {
+        "w": 1,
+        "l": 0,
+        "v": 0,
+        "pl": 0.53,
+        "unk": 0
       }
     },
     "NFL Board": {
@@ -4411,6 +4422,13 @@
         "l": 5,
         "v": 0,
         "pl": -3.22,
+        "unk": 0
+      },
+      "2026-12-03": {
+        "w": 1,
+        "l": 3,
+        "v": 0,
+        "pl": -2.13,
         "unk": 0
       }
     },
