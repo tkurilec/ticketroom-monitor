@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T19:16:12.363867+00:00"
+    "checked_at": "2026-12-05T22:16:12.702296+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "75dbc29645f46fda746c953b2af6c04886f0fe7ab25d30ce85685185501c1866",
@@ -171,13 +171,14 @@
     "slate": "2026-12-05",
     "hits": [
       "a:Dominic Calvert-Lewin",
+      "a:Gabriel Jesus",
       "a:Georges Mikautadze",
       "t:Aston Villa v Crystal Palace: Crystal Palace to score",
       "t:Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T19:16:16.005840+00:00"
+    "checked_at": "2026-12-05T22:16:15.902366+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -188,7 +189,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T19:16:16.178164+00:00"
+    "checked_at": "2026-12-05T22:16:16.090973+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -199,6 +200,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T19:16:16.357933+00:00"
+    "checked_at": "2026-12-05T22:16:16.274197+00:00"
   }
 }
