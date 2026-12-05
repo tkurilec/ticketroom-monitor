@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T12:17:22.136084+00:00"
+    "checked_at": "2026-12-05T13:46:13.189338+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "81c55394a23ab5acb29b8f04c591cd458dfcfa8454f002597229bc7b61133100",
+    "hash": "32a783343fa29e7b239ddbd85e337d31f9d307b8f1905c575d43f14c068469cc",
     "confirmed": [
       {
         "name": "Full-Time Whistle",
@@ -38,6 +38,46 @@
         }
       },
       {
+        "name": "Gets Across",
+        "legs": [
+          "Romulo"
+        ],
+        "rr": false,
+        "info": {
+          "Romulo": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Romulo": 110
+        }
+      },
+      {
+        "name": "Go-To Man",
+        "legs": [
+          "Romulo"
+        ],
+        "rr": false,
+        "info": {
+          "Romulo": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Romulo": 110
+        },
+        "units": 2
+      },
+      {
+        "name": "Runs the Channel",
+        "legs": [
+          "Christopher Nkunku"
+        ],
+        "rr": false,
+        "info": {
+          "Christopher Nkunku": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Christopher Nkunku": 125
+        }
+      },
+      {
         "name": "The Poacher",
         "legs": [
           "Yassir Zabiri"
@@ -60,17 +100,28 @@
       ],
       "The Poacher": [
         "Yassir Zabiri"
+      ],
+      "Gets Across": [
+        "Romulo"
+      ],
+      "Go-To Man": [
+        "Romulo"
+      ],
+      "Runs the Channel": [
+        "Christopher Nkunku"
       ]
     },
     "abets": [
       "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
+      "|anytime goalscorer|Christopher Nkunku",
+      "|anytime goalscorer|Romulo",
       "|anytime goalscorer|Yassir Zabiri"
     ],
     "slate": "2026-12-05",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T12:17:25.291413+00:00"
+    "checked_at": "2026-12-05T13:46:19.265601+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -81,7 +132,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T12:17:25.451008+00:00"
+    "checked_at": "2026-12-05T13:46:19.439852+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -92,6 +143,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T12:17:25.582386+00:00"
+    "checked_at": "2026-12-05T13:46:19.602646+00:00"
   }
 }

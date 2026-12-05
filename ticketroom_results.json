@@ -1137,6 +1137,34 @@
           "bkey": "|anytime goalscorer|Yassir Zabiri",
           "result": null,
           "pl": null
+        },
+        "Gets Across": {
+          "legs": [
+            "Romulo"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Romulo": 110
+          },
+          "bkey": "|anytime goalscorer|Romulo",
+          "result": null,
+          "pl": null
+        },
+        "Runs the Channel": {
+          "legs": [
+            "Christopher Nkunku"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Christopher Nkunku": 125
+          },
+          "bkey": "|anytime goalscorer|Christopher Nkunku",
+          "result": null,
+          "pl": null
         }
       }
     },
