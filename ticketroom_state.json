@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:08:11.899689+00:00"
+    "checked_at": "2026-12-05T11:19:13.154214+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "39cc7258faddbc18d82a62ab3f16d50cd0a42bf7def46e4d08b04775b43360d9",
@@ -53,38 +53,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:08:12.593610+00:00"
+    "checked_at": "2026-12-05T11:19:13.869504+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Kyren Williams"
-      ],
-      "First to Paydirt": [
-        "Kenneth Walker III"
-      ],
-      "Goal Line Back": [
-        "Emmett Johnson"
-      ],
-      "The Workhorse": [
-        "Kenneth Walker III"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Kenneth Walker III",
-      "|anytime touchdown|Emmett Johnson",
-      "|anytime touchdown|Kenneth Walker III",
-      "|anytime touchdown|Kyren Williams"
-    ],
-    "slate": "2026-12-03",
-    "hits": [
-      "a:Kenneth Walker III"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-06",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:08:12.756035+00:00"
+    "checked_at": "2026-12-05T11:19:14.234417+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,6 +75,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:08:13.090484+00:00"
+    "checked_at": "2026-12-05T11:19:14.385628+00:00"
   }
 }
