@@ -1165,6 +1165,20 @@
           "bkey": "|anytime goalscorer|Christopher Nkunku",
           "result": null,
           "pl": null
+        },
+        "Target Man": {
+          "legs": [
+            "Dominic Calvert-Lewin"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Dominic Calvert-Lewin": -105
+          },
+          "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
+          "result": null,
+          "pl": null
         }
       }
     },

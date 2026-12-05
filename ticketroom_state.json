@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T13:46:13.189338+00:00"
+    "checked_at": "2026-12-05T14:17:10.823336+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "32a783343fa29e7b239ddbd85e337d31f9d307b8f1905c575d43f14c068469cc",
+    "hash": "98c902915b3f0aa842f48be8e044bfedce2e5699007f1bd8626d44dafb8550de",
     "confirmed": [
       {
         "name": "Full-Time Whistle",
@@ -78,6 +78,19 @@
         }
       },
       {
+        "name": "Target Man",
+        "legs": [
+          "Dominic Calvert-Lewin"
+        ],
+        "rr": false,
+        "info": {
+          "Dominic Calvert-Lewin": "Leeds United vs Ipswich Town \u00b7 Sat Dec 5 \u00b7 10:00 AM ET"
+        },
+        "odds": {
+          "Dominic Calvert-Lewin": -105
+        }
+      },
+      {
         "name": "The Poacher",
         "legs": [
           "Yassir Zabiri"
@@ -109,11 +122,15 @@
       ],
       "Runs the Channel": [
         "Christopher Nkunku"
+      ],
+      "Target Man": [
+        "Dominic Calvert-Lewin"
       ]
     },
     "abets": [
       "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
       "|anytime goalscorer|Christopher Nkunku",
+      "|anytime goalscorer|Dominic Calvert-Lewin",
       "|anytime goalscorer|Romulo",
       "|anytime goalscorer|Yassir Zabiri"
     ],
@@ -121,7 +138,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T13:46:19.265601+00:00"
+    "checked_at": "2026-12-05T14:17:15.703530+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -132,7 +149,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T13:46:19.439852+00:00"
+    "checked_at": "2026-12-05T14:17:15.942633+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -143,6 +160,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T13:46:19.602646+00:00"
+    "checked_at": "2026-12-05T14:17:16.148301+00:00"
   }
 }
