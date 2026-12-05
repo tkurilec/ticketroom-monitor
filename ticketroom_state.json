@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T15:14:21.464445+00:00"
+    "checked_at": "2026-12-05T16:47:10.168474+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "98c902915b3f0aa842f48be8e044bfedce2e5699007f1bd8626d44dafb8550de",
+    "hash": "3a6d78fd820a1bf81d168c1d3129315ec3982d94dda5d3f0b37e74e1b0602511",
     "confirmed": [
+      {
+        "name": "First Time",
+        "legs": [
+          "Georges Mikautadze"
+        ],
+        "rr": false,
+        "info": {
+          "Georges Mikautadze": "Villarreal vs Real Sociedad \u00b7 Sat Dec 5 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Georges Mikautadze": 120
+        }
+      },
       {
         "name": "Full-Time Whistle",
         "legs": [
@@ -125,12 +138,16 @@
       ],
       "Target Man": [
         "Dominic Calvert-Lewin"
+      ],
+      "First Time": [
+        "Georges Mikautadze"
       ]
     },
     "abets": [
       "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
       "|anytime goalscorer|Christopher Nkunku",
       "|anytime goalscorer|Dominic Calvert-Lewin",
+      "|anytime goalscorer|Georges Mikautadze",
       "|anytime goalscorer|Romulo",
       "|anytime goalscorer|Yassir Zabiri"
     ],
@@ -142,7 +159,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T15:14:24.060314+00:00"
+    "checked_at": "2026-12-05T16:47:16.718099+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -153,7 +170,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T15:14:24.289162+00:00"
+    "checked_at": "2026-12-05T16:47:16.918724+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -164,6 +181,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T15:14:24.437978+00:00"
+    "checked_at": "2026-12-05T16:47:17.166247+00:00"
   }
 }
