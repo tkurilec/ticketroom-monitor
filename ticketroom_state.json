@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T18:55:16.818061+00:00"
+    "checked_at": "2026-12-05T19:16:12.363867+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "3a6d78fd820a1bf81d168c1d3129315ec3982d94dda5d3f0b37e74e1b0602511",
+    "hash": "75dbc29645f46fda746c953b2af6c04886f0fe7ab25d30ce85685185501c1866",
     "confirmed": [
       {
         "name": "First Time",
@@ -104,6 +104,19 @@
         }
       },
       {
+        "name": "The Nine",
+        "legs": [
+          "Gabriel Jesus"
+        ],
+        "rr": false,
+        "info": {
+          "Gabriel Jesus": "Barcelona vs Celta Vigo \u00b7 Sat Dec 5 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Gabriel Jesus": 105
+        }
+      },
+      {
         "name": "The Poacher",
         "legs": [
           "Yassir Zabiri"
@@ -141,12 +154,16 @@
       ],
       "First Time": [
         "Georges Mikautadze"
+      ],
+      "The Nine": [
+        "Gabriel Jesus"
       ]
     },
     "abets": [
       "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
       "|anytime goalscorer|Christopher Nkunku",
       "|anytime goalscorer|Dominic Calvert-Lewin",
+      "|anytime goalscorer|Gabriel Jesus",
       "|anytime goalscorer|Georges Mikautadze",
       "|anytime goalscorer|Romulo",
       "|anytime goalscorer|Yassir Zabiri"
@@ -160,7 +177,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T18:55:19.246495+00:00"
+    "checked_at": "2026-12-05T19:16:16.005840+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -171,7 +188,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T18:55:19.441004+00:00"
+    "checked_at": "2026-12-05T19:16:16.178164+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -182,6 +199,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T18:55:19.793079+00:00"
+    "checked_at": "2026-12-05T19:16:16.357933+00:00"
   }
 }
