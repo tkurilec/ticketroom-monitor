@@ -1123,6 +1123,20 @@
           "bkey": "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia Mönchengladbach: Borussia Mönchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
           "result": null,
           "pl": null
+        },
+        "The Poacher": {
+          "legs": [
+            "Yassir Zabiri"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Yassir Zabiri": -105
+          },
+          "bkey": "|anytime goalscorer|Yassir Zabiri",
+          "result": null,
+          "pl": null
         }
       }
     },

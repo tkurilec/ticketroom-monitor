@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:19:13.154214+00:00"
+    "checked_at": "2026-12-05T12:17:22.136084+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "39cc7258faddbc18d82a62ab3f16d50cd0a42bf7def46e4d08b04775b43360d9",
+    "hash": "81c55394a23ab5acb29b8f04c591cd458dfcfa8454f002597229bc7b61133100",
     "confirmed": [
       {
         "name": "Full-Time Whistle",
@@ -36,6 +36,19 @@
           "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score": -225,
           "Chelsea v Liverpool: Both teams to score": -204
         }
+      },
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Yassir Zabiri"
+        ],
+        "rr": false,
+        "info": {
+          "Yassir Zabiri": "Racing Santander vs Deportivo \u00b7 Sat Dec 5 \u00b7 8:00 AM ET"
+        },
+        "odds": {
+          "Yassir Zabiri": -105
+        }
       }
     ],
     "announced": {
@@ -44,16 +57,20 @@
         "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score",
         "Chelsea v Liverpool: Both teams to score",
         "FC Augsburg v FC Cologne: Both teams to score"
+      ],
+      "The Poacher": [
+        "Yassir Zabiri"
       ]
     },
     "abets": [
-      "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score"
+      "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
+      "|anytime goalscorer|Yassir Zabiri"
     ],
     "slate": "2026-12-05",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:19:13.869504+00:00"
+    "checked_at": "2026-12-05T12:17:25.291413+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +81,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:19:14.234417+00:00"
+    "checked_at": "2026-12-05T12:17:25.451008+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +92,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T11:19:14.385628+00:00"
+    "checked_at": "2026-12-05T12:17:25.582386+00:00"
   }
 }
