@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T14:35:13.917061+00:00"
+    "checked_at": "2026-12-05T15:05:14.842725+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "98c902915b3f0aa842f48be8e044bfedce2e5699007f1bd8626d44dafb8550de",
@@ -136,11 +136,12 @@
     ],
     "slate": "2026-12-05",
     "hits": [
+      "a:Dominic Calvert-Lewin",
       "t:Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T14:35:16.700509+00:00"
+    "checked_at": "2026-12-05T15:05:16.880660+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -151,7 +152,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T14:35:16.923581+00:00"
+    "checked_at": "2026-12-05T15:05:17.144353+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -162,6 +163,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T14:35:17.121825+00:00"
+    "checked_at": "2026-12-05T15:05:17.307708+00:00"
   }
 }
