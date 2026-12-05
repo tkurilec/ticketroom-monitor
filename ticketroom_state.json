@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T01:29:10.930516+00:00"
+    "checked_at": "2026-12-05T02:10:17.575139+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "39cc7258faddbc18d82a62ab3f16d50cd0a42bf7def46e4d08b04775b43360d9",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T01:29:12.910046+00:00"
+    "checked_at": "2026-12-05T02:10:18.235686+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -84,10 +84,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T01:29:13.090895+00:00"
+    "checked_at": "2026-12-05T02:10:18.427431+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "9ebf1375dc36a229fc25da9d172114d5c7ecb8af66ecd1347fb65f8731dd9a44",
+    "hash": "2052af647fd1abf1d960a27431430729a0011a05473ba6e85942676a63f41af5",
     "confirmed": [
       {
         "name": "First Look",
@@ -103,20 +103,39 @@
         },
         "units": 0.6,
         "group": "1"
+      },
+      {
+        "name": "Set Play",
+        "legs": [
+          "Devin Vassell"
+        ],
+        "rr": false,
+        "info": {
+          "Devin Vassell": "Spurs vs Mavericks \u00b7 Fri Dec 4 \u00b7 9:30 PM ET"
+        },
+        "odds": {
+          "Devin Vassell": 950
+        },
+        "units": 0.6,
+        "group": "2"
       }
     ],
     "announced": {
       "First Look": [
         "Onyeka Okongwu"
+      ],
+      "Set Play": [
+        "Devin Vassell"
       ]
     },
     "abets": [
+      "|first basket|Devin Vassell",
       "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-04",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T01:29:13.333104+00:00"
+    "checked_at": "2026-12-05T02:10:20.437469+00:00"
   }
 }

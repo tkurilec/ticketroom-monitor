@@ -4149,6 +4149,20 @@
           "bkey": "|first basket|Onyeka Okongwu",
           "result": null,
           "pl": null
+        },
+        "Set Play": {
+          "legs": [
+            "Devin Vassell"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Devin Vassell": 950
+          },
+          "bkey": "|first basket|Devin Vassell",
+          "result": null,
+          "pl": null
         }
       }
     }
