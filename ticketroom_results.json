@@ -2504,98 +2504,6 @@
       "2026-12-06": {}
     },
     "NBA Board": {
-      "2026-11-20": {
-        "Jump Ball": {
-          "legs": [
-            "Jakob Poeltl"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Jakob Poeltl": 850
-          },
-          "bkey": "|first basket|Jakob Poeltl",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Opening Set": {
-          "legs": [
-            "John Collins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "John Collins": 750
-          },
-          "bkey": "|first basket|John Collins",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "General Contractor": {
-          "legs": [
-            "Obi Toppin"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Obi Toppin": 172
-          },
-          "bkey": "downtown|over 1.5 threes|Obi Toppin",
-          "result": "won",
-          "pl": 1.7199999999999998,
-          "legs_hit": 1
-        },
-        "Groundbreaking": {
-          "legs": [
-            "Saddiq Bey"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Saddiq Bey": 164
-          },
-          "bkey": "downtown|over 2.5 threes|Saddiq Bey",
-          "result": "won",
-          "pl": 1.6399999999999997,
-          "legs_hit": 1
-        },
-        "Brick and Mortar": {
-          "legs": [
-            "Reed Sheppard"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Reed Sheppard": -122
-          },
-          "bkey": "downtown|over 1.5 threes|Reed Sheppard",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Floor Plan": {
-          "legs": [
-            "Ziaire Williams"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Ziaire Williams": 172
-          },
-          "bkey": "downtown|over 1.5 threes|Ziaire Williams",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-21": {
         "Floor Plan": {
           "legs": [
@@ -3849,7 +3757,8 @@
           "legs_hit": 0
         }
       },
-      "2026-12-05": {}
+      "2026-12-05": {},
+      "2026-12-06": {}
     }
   },
   "recap_sent": "2026-12-05",
