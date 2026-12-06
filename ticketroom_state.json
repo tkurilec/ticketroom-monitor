@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T16:45:18.820992+00:00"
+    "checked_at": "2026-12-06T16:51:10.506882+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -73,10 +73,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T16:45:21.175649+00:00"
+    "checked_at": "2026-12-06T16:51:13.132752+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "105b88dab796b868e1633fd2f2644e148471d3e5a51110f49a8c9654976d5b4f",
+    "hash": "3395e920d7f920548b7b3061d0af05330867fb65d7e5d52134a48bbb98e5408c",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -89,6 +89,19 @@
         },
         "odds": {
           "Chase Brown": 154
+        }
+      },
+      {
+        "name": "First Read",
+        "legs": [
+          "Devaughn Vele"
+        ],
+        "rr": false,
+        "info": {
+          "Devaughn Vele": "Saints vs Packers \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Devaughn Vele": 390
         }
       },
       {
@@ -145,11 +158,15 @@
       ],
       "Short Yardage": [
         "Emeka Egbuka"
+      ],
+      "First Read": [
+        "Devaughn Vele"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Jahmyr Gibbs",
       "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Devaughn Vele",
       "|anytime touchdown|Emeka Egbuka",
       "|anytime touchdown|Samaje Perine"
     ],
@@ -157,7 +174,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T16:45:22.674992+00:00"
+    "checked_at": "2026-12-06T16:51:14.826968+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -168,6 +185,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T16:45:22.871428+00:00"
+    "checked_at": "2026-12-06T16:51:14.989360+00:00"
   }
 }

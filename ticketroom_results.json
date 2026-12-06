@@ -2571,6 +2571,20 @@
           "bkey": "|anytime touchdown|Emeka Egbuka",
           "result": null,
           "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Devaughn Vele"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Devaughn Vele": 390
+          },
+          "bkey": "|anytime touchdown|Devaughn Vele",
+          "result": null,
+          "pl": null
         }
       }
     },
