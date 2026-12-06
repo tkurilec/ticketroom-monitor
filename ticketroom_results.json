@@ -2515,7 +2515,64 @@
           "legs_hit": 1
         }
       },
-      "2026-12-06": {}
+      "2026-12-06": {
+        "Bell Cow": {
+          "legs": [
+            "Chase Brown"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chase Brown": 154
+          },
+          "bkey": "|anytime touchdown|Chase Brown",
+          "result": null,
+          "pl": null
+        },
+        "Kickoff Call": {
+          "legs": [
+            "Jahmyr Gibbs"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jahmyr Gibbs": 250
+          },
+          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "Samaje Perine"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Samaje Perine": 225
+          },
+          "bkey": "|anytime touchdown|Samaje Perine",
+          "result": null,
+          "pl": null
+        },
+        "Short Yardage": {
+          "legs": [
+            "Emeka Egbuka"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Emeka Egbuka": 220
+          },
+          "bkey": "|anytime touchdown|Emeka Egbuka",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-21": {

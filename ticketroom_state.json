@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T14:55:14.005871+00:00"
+    "checked_at": "2026-12-06T16:45:18.820992+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -73,18 +73,91 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T14:55:17.374620+00:00"
+    "checked_at": "2026-12-06T16:45:21.175649+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "105b88dab796b868e1633fd2f2644e148471d3e5a51110f49a8c9654976d5b4f",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Chase Brown"
+        ],
+        "rr": false,
+        "info": {
+          "Chase Brown": "Bengals vs Browns \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Chase Brown": 154
+        }
+      },
+      {
+        "name": "Kickoff Call",
+        "legs": [
+          "Jahmyr Gibbs"
+        ],
+        "rr": false,
+        "info": {
+          "Jahmyr Gibbs": "Lions vs Falcons \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jahmyr Gibbs": 250
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "Samaje Perine"
+        ],
+        "rr": false,
+        "info": {
+          "Samaje Perine": "Bengals vs Browns \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Samaje Perine": 225
+        }
+      },
+      {
+        "name": "Short Yardage",
+        "legs": [
+          "Emeka Egbuka"
+        ],
+        "rr": false,
+        "info": {
+          "Emeka Egbuka": "Buccaneers vs Chargers \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Emeka Egbuka": 220
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Chase Brown"
+      ],
+      "Kickoff Call": [
+        "Jahmyr Gibbs"
+      ],
+      "Red Zone Target": [
+        "Samaje Perine"
+      ],
+      "Short Yardage": [
+        "Emeka Egbuka"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Jahmyr Gibbs",
+      "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Emeka Egbuka",
+      "|anytime touchdown|Samaje Perine"
+    ],
     "slate": "2026-12-06",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T14:55:17.574334+00:00"
+    "checked_at": "2026-12-06T16:45:22.674992+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,6 +168,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T14:55:17.732004+00:00"
+    "checked_at": "2026-12-06T16:45:22.871428+00:00"
   }
 }
