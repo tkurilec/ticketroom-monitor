@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T13:36:12.465517+00:00"
+    "checked_at": "2026-12-06T14:55:14.005871+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -68,11 +68,12 @@
     ],
     "slate": "2026-12-06",
     "hits": [
+      "a:Sehrou Guirassy",
       "t:Genoa v Torino: Torino to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T13:36:15.955004+00:00"
+    "checked_at": "2026-12-06T14:55:17.374620+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -83,7 +84,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T13:36:16.323847+00:00"
+    "checked_at": "2026-12-06T14:55:17.574334+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -94,6 +95,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T13:36:16.547695+00:00"
+    "checked_at": "2026-12-06T14:55:17.732004+00:00"
   }
 }
