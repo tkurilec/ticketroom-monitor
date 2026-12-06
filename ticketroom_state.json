@@ -8,177 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T22:16:12.702296+00:00"
+    "checked_at": "2026-12-06T03:16:12.525046+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "75dbc29645f46fda746c953b2af6c04886f0fe7ab25d30ce85685185501c1866",
+    "hash": "f126e4fd2bcaf50d4e0cf1be8c4fb81a9ea075d946d3189e3a9218cb6c72f637",
     "confirmed": [
       {
-        "name": "First Time",
+        "name": "The Ninety",
         "legs": [
-          "Georges Mikautadze"
-        ],
-        "rr": false,
-        "info": {
-          "Georges Mikautadze": "Villarreal vs Real Sociedad \u00b7 Sat Dec 5 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Georges Mikautadze": 120
-        }
-      },
-      {
-        "name": "Full-Time Whistle",
-        "legs": [
-          "Aston Villa v Crystal Palace: Crystal Palace to score",
-          "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score",
-          "Chelsea v Liverpool: Both teams to score",
-          "FC Augsburg v FC Cologne: Both teams to score"
+          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals",
+          "Genoa v Torino: Torino to score",
+          "Schalke 04 v Borussia Dortmund: Schalke 04 to score",
+          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Aston Villa v Crystal Palace: Crystal Palace to score": "Sat Dec 5 \u00b7 10:00 AM ET",
-          "FC Augsburg v FC Cologne: Both teams to score": "Sat Dec 5 \u00b7 9:30 AM ET",
-          "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score": "Sat Dec 5 \u00b7 9:30 AM ET",
-          "Chelsea v Liverpool: Both teams to score": "Sat Dec 5 \u00b7 7:30 AM ET"
+          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score": "Sun Dec 6 \u00b7 11:30 AM ET",
+          "Schalke 04 v Borussia Dortmund: Schalke 04 to score": "Sun Dec 6 \u00b7 9:30 AM ET",
+          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals": "Sun Dec 6 \u00b7 3:30 PM ET",
+          "Genoa v Torino: Torino to score": "Sun Dec 6 \u00b7 6:30 AM ET"
         },
         "odds": {
-          "Aston Villa v Crystal Palace: Crystal Palace to score": -250,
-          "FC Augsburg v FC Cologne: Both teams to score": -227,
-          "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score": -225,
-          "Chelsea v Liverpool: Both teams to score": -204
-        }
-      },
-      {
-        "name": "Gets Across",
-        "legs": [
-          "Romulo"
-        ],
-        "rr": false,
-        "info": {
-          "Romulo": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Romulo": 110
-        }
-      },
-      {
-        "name": "Go-To Man",
-        "legs": [
-          "Romulo"
-        ],
-        "rr": false,
-        "info": {
-          "Romulo": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Romulo": 110
-        },
-        "units": 2
-      },
-      {
-        "name": "Runs the Channel",
-        "legs": [
-          "Christopher Nkunku"
-        ],
-        "rr": false,
-        "info": {
-          "Christopher Nkunku": "RB Leipzig vs Mainz \u00b7 Sat Dec 5 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Christopher Nkunku": 125
-        }
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Dominic Calvert-Lewin"
-        ],
-        "rr": false,
-        "info": {
-          "Dominic Calvert-Lewin": "Leeds United vs Ipswich Town \u00b7 Sat Dec 5 \u00b7 10:00 AM ET"
-        },
-        "odds": {
-          "Dominic Calvert-Lewin": -105
-        }
-      },
-      {
-        "name": "The Nine",
-        "legs": [
-          "Gabriel Jesus"
-        ],
-        "rr": false,
-        "info": {
-          "Gabriel Jesus": "Barcelona vs Celta Vigo \u00b7 Sat Dec 5 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Gabriel Jesus": 105
-        }
-      },
-      {
-        "name": "The Poacher",
-        "legs": [
-          "Yassir Zabiri"
-        ],
-        "rr": false,
-        "info": {
-          "Yassir Zabiri": "Racing Santander vs Deportivo \u00b7 Sat Dec 5 \u00b7 8:00 AM ET"
-        },
-        "odds": {
-          "Yassir Zabiri": -105
+          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score": -237,
+          "Schalke 04 v Borussia Dortmund: Schalke 04 to score": -226,
+          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals": -250,
+          "Genoa v Torino: Torino to score": -205
         }
       }
     ],
     "announced": {
-      "Full-Time Whistle": [
-        "Aston Villa v Crystal Palace: Crystal Palace to score",
-        "Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score",
-        "Chelsea v Liverpool: Both teams to score",
-        "FC Augsburg v FC Cologne: Both teams to score"
-      ],
-      "The Poacher": [
-        "Yassir Zabiri"
-      ],
-      "Gets Across": [
-        "Romulo"
-      ],
-      "Go-To Man": [
-        "Romulo"
-      ],
-      "Runs the Channel": [
-        "Christopher Nkunku"
-      ],
-      "Target Man": [
-        "Dominic Calvert-Lewin"
-      ],
-      "First Time": [
-        "Georges Mikautadze"
-      ],
-      "The Nine": [
-        "Gabriel Jesus"
+      "The Ninety": [
+        "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals",
+        "Genoa v Torino: Torino to score",
+        "Schalke 04 v Borussia Dortmund: Schalke 04 to score",
+        "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
       ]
     },
     "abets": [
-      "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
-      "|anytime goalscorer|Christopher Nkunku",
-      "|anytime goalscorer|Dominic Calvert-Lewin",
-      "|anytime goalscorer|Gabriel Jesus",
-      "|anytime goalscorer|Georges Mikautadze",
-      "|anytime goalscorer|Romulo",
-      "|anytime goalscorer|Yassir Zabiri"
+      "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
     ],
-    "slate": "2026-12-05",
-    "hits": [
-      "a:Dominic Calvert-Lewin",
-      "a:Gabriel Jesus",
-      "a:Georges Mikautadze",
-      "t:Aston Villa v Crystal Palace: Crystal Palace to score",
-      "t:Bayer Leverkusen v Borussia M\u00f6nchengladbach: Borussia M\u00f6nchengladbach to score"
-    ],
+    "slate": "2026-12-06",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T22:16:15.902366+00:00"
+    "checked_at": "2026-12-06T03:16:14.453087+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -189,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T22:16:16.090973+00:00"
+    "checked_at": "2026-12-06T03:16:14.616775+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -200,6 +75,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-05T22:16:16.274197+00:00"
+    "checked_at": "2026-12-06T03:16:14.803879+00:00"
   }
 }
