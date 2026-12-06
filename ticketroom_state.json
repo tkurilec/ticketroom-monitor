@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:08:13.224357+00:00"
+    "checked_at": "2026-12-06T11:46:12.582640+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f126e4fd2bcaf50d4e0cf1be8c4fb81a9ea075d946d3189e3a9218cb6c72f637",
@@ -50,10 +50,12 @@
       "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
     ],
     "slate": "2026-12-06",
-    "hits": [],
+    "hits": [
+      "t:Genoa v Torino: Torino to score"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:08:13.950706+00:00"
+    "checked_at": "2026-12-06T11:46:13.588155+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +66,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:08:14.121372+00:00"
+    "checked_at": "2026-12-06T11:46:13.773768+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +77,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:08:14.491777+00:00"
+    "checked_at": "2026-12-06T11:46:14.138852+00:00"
   }
 }
