@@ -1093,6 +1093,20 @@
           "bkey": "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score",
           "result": null,
           "pl": null
+        },
+        "The Poacher": {
+          "legs": [
+            "Sehrou Guirassy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sehrou Guirassy": -103
+          },
+          "bkey": "|anytime goalscorer|Sehrou Guirassy",
+          "result": null,
+          "pl": null
         }
       }
     },

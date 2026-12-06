@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:46:12.582640+00:00"
+    "checked_at": "2026-12-06T13:36:12.465517+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "f126e4fd2bcaf50d4e0cf1be8c4fb81a9ea075d946d3189e3a9218cb6c72f637",
+    "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
     "confirmed": [
       {
         "name": "The Ninety",
@@ -36,6 +36,19 @@
           "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals": -250,
           "Genoa v Torino: Torino to score": -205
         }
+      },
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Sehrou Guirassy"
+        ],
+        "rr": false,
+        "info": {
+          "Sehrou Guirassy": "Borussia Dortmund vs Schalke 04 \u00b7 Sun Dec 6 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Sehrou Guirassy": -103
+        }
       }
     ],
     "announced": {
@@ -44,10 +57,14 @@
         "Genoa v Torino: Torino to score",
         "Schalke 04 v Borussia Dortmund: Schalke 04 to score",
         "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
+      ],
+      "The Poacher": [
+        "Sehrou Guirassy"
       ]
     },
     "abets": [
-      "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
+      "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score",
+      "|anytime goalscorer|Sehrou Guirassy"
     ],
     "slate": "2026-12-06",
     "hits": [
@@ -55,7 +72,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:46:13.588155+00:00"
+    "checked_at": "2026-12-06T13:36:15.955004+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -66,7 +83,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:46:13.773768+00:00"
+    "checked_at": "2026-12-06T13:36:16.323847+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -77,6 +94,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T11:46:14.138852+00:00"
+    "checked_at": "2026-12-06T13:36:16.547695+00:00"
   }
 }
