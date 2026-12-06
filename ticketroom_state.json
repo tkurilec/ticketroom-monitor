@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:47:10.807012+00:00"
+    "checked_at": "2026-12-06T23:56:12.030806+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "3d9db73965ca27bce86e774a54485af75bb3a9233a4a2576d55ac1d320c7cf4a",
@@ -92,7 +92,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:47:14.413735+00:00"
+    "checked_at": "2026-12-06T23:56:13.866072+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
@@ -226,12 +226,13 @@
     "slate": "2026-12-06",
     "hits": [
       "a:Devaughn Vele",
+      "a:James Cook",
       "a:Khalil Shakir",
       "a:Samaje Perine"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:47:15.672033+00:00"
+    "checked_at": "2026-12-06T23:56:14.984810+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "67b6e69976aa87cc133d551a0536b6afb5d3be8f238d50edd5e1c6ee1010353b",
@@ -306,6 +307,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:47:16.387168+00:00"
+    "checked_at": "2026-12-06T23:56:15.565323+00:00"
   }
 }
