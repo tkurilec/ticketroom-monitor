@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:10:16.867275+00:00"
+    "checked_at": "2026-12-06T20:28:18.682690+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -74,7 +74,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:10:20.579799+00:00"
+    "checked_at": "2026-12-06T20:28:21.881051+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
@@ -207,11 +207,12 @@
     ],
     "slate": "2026-12-06",
     "hits": [
+      "a:Devaughn Vele",
       "a:Samaje Perine"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:10:23.208597+00:00"
+    "checked_at": "2026-12-06T20:28:22.807044+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -222,6 +223,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:10:23.471049+00:00"
+    "checked_at": "2026-12-06T20:28:23.020925+00:00"
   }
 }
