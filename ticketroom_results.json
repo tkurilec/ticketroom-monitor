@@ -3871,7 +3871,36 @@
         }
       },
       "2026-12-05": {},
-      "2026-12-06": {}
+      "2026-12-06": {
+        "Out of the Huddle": {
+          "legs": [
+            "Jusuf Nurkic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Jusuf Nurkic": 800
+          },
+          "bkey": "|first basket|Jusuf Nurkic",
+          "result": null,
+          "pl": null
+        },
+        "Top of the Key": {
+          "legs": [
+            "Ace Bailey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Ace Bailey": 850
+          },
+          "bkey": "|first basket|Ace Bailey",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-06",

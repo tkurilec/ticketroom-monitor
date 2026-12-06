@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:28:18.682690+00:00"
+    "checked_at": "2026-12-06T21:40:22.566214+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -74,7 +74,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:28:21.881051+00:00"
+    "checked_at": "2026-12-06T21:40:23.833790+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
@@ -208,21 +208,63 @@
     "slate": "2026-12-06",
     "hits": [
       "a:Devaughn Vele",
+      "a:Khalil Shakir",
       "a:Samaje Perine"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:28:22.807044+00:00"
+    "checked_at": "2026-12-06T21:40:24.855980+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "3ae65e0b8fca9b8e05acd8781b6c6d457e4a385fce085e2d52596a4fc5d31131",
+    "confirmed": [
+      {
+        "name": "Out of the Huddle",
+        "legs": [
+          "Jusuf Nurkic"
+        ],
+        "rr": false,
+        "info": {
+          "Jusuf Nurkic": "Jazz vs Bucks \u00b7 Sun Dec 6 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Jusuf Nurkic": 800
+        },
+        "units": 0.3,
+        "group": "2"
+      },
+      {
+        "name": "Top of the Key",
+        "legs": [
+          "Ace Bailey"
+        ],
+        "rr": false,
+        "info": {
+          "Ace Bailey": "Jazz vs Bucks \u00b7 Sun Dec 6 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Ace Bailey": 850
+        },
+        "units": 0.3,
+        "group": "2"
+      }
+    ],
+    "announced": {
+      "Out of the Huddle": [
+        "Jusuf Nurkic"
+      ],
+      "Top of the Key": [
+        "Ace Bailey"
+      ]
+    },
+    "abets": [
+      "|first basket|Ace Bailey",
+      "|first basket|Jusuf Nurkic"
+    ],
     "slate": "2026-12-06",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T20:28:23.020925+00:00"
+    "checked_at": "2026-12-06T21:40:26.246035+00:00"
   }
 }
