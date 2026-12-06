@@ -2585,6 +2585,34 @@
           "bkey": "|anytime touchdown|Devaughn Vele",
           "result": null,
           "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Khalil Shakir"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Khalil Shakir": 290
+          },
+          "bkey": "|anytime touchdown|Khalil Shakir",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "James Cook"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "James Cook": -165
+          },
+          "bkey": "|anytime touchdown|James Cook",
+          "result": null,
+          "pl": null
         }
       }
     },
