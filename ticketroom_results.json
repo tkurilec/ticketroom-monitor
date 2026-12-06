@@ -3899,6 +3899,20 @@
           "bkey": "|first basket|Ace Bailey",
           "result": null,
           "pl": null
+        },
+        "Off the Tip": {
+          "legs": [
+            "Brice Sensabaugh"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.2,
+          "odds": {
+            "Brice Sensabaugh": 1000
+          },
+          "bkey": "|first basket|Brice Sensabaugh",
+          "result": null,
+          "pl": null
         }
       }
     }
