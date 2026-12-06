@@ -3913,6 +3913,20 @@
           "bkey": "|first basket|Brice Sensabaugh",
           "result": null,
           "pl": null
+        },
+        "Early Offense": {
+          "legs": [
+            "Bennett Stirtz"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Bennett Stirtz": 1200
+          },
+          "bkey": "|first basket|Bennett Stirtz",
+          "result": null,
+          "pl": null
         }
       }
     }

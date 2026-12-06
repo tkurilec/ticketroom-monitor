@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T21:46:12.798321+00:00"
+    "checked_at": "2026-12-06T23:40:15.559654+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
@@ -74,7 +74,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T21:46:15.160282+00:00"
+    "checked_at": "2026-12-06T23:40:17.668442+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
@@ -213,11 +213,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T21:46:16.104703+00:00"
+    "checked_at": "2026-12-06T23:40:18.433358+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "67b6e69976aa87cc133d551a0536b6afb5d3be8f238d50edd5e1c6ee1010353b",
+    "hash": "03bc2b549824e4efb607e006a7c7b267adb79d9f384c69a665d7d89c0b211d5a",
     "confirmed": [
+      {
+        "name": "Early Offense",
+        "legs": [
+          "Bennett Stirtz"
+        ],
+        "rr": false,
+        "info": {
+          "Bennett Stirtz": "Thunder vs Lakers \u00b7 Sun Dec 6 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Bennett Stirtz": 1200
+        },
+        "units": 0.6,
+        "group": "5"
+      },
       {
         "name": "Off the Tip",
         "legs": [
@@ -273,10 +288,14 @@
       ],
       "Off the Tip": [
         "Brice Sensabaugh"
+      ],
+      "Early Offense": [
+        "Bennett Stirtz"
       ]
     },
     "abets": [
       "|first basket|Ace Bailey",
+      "|first basket|Bennett Stirtz",
       "|first basket|Brice Sensabaugh",
       "|first basket|Jusuf Nurkic"
     ],
@@ -284,6 +303,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T21:46:18.097825+00:00"
+    "checked_at": "2026-12-06T23:40:20.239001+00:00"
   }
 }
