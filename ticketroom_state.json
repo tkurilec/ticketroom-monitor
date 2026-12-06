@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:40:15.559654+00:00"
+    "checked_at": "2026-12-06T23:47:10.807012+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "20204c9c3223a4205cdebfadcef05139abff5508634df94273a9cbc1191be8ef",
+    "hash": "3d9db73965ca27bce86e774a54485af75bb3a9233a4a2576d55ac1d320c7cf4a",
     "confirmed": [
+      {
+        "name": "Full Stake",
+        "legs": [
+          "Brian White"
+        ],
+        "rr": false,
+        "info": {
+          "Brian White": "Vancouver Whitecaps vs San Jose Earthquakes \u00b7 Sun Dec 6 \u00b7 6:30 PM ET"
+        },
+        "odds": {
+          "Brian White": -105
+        },
+        "units": 2
+      },
       {
         "name": "The Ninety",
         "legs": [
@@ -60,10 +74,14 @@
       ],
       "The Poacher": [
         "Sehrou Guirassy"
+      ],
+      "Full Stake": [
+        "Brian White"
       ]
     },
     "abets": [
       "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score",
+      "|anytime goalscorer|Brian White",
       "|anytime goalscorer|Sehrou Guirassy"
     ],
     "slate": "2026-12-06",
@@ -74,7 +92,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:40:17.668442+00:00"
+    "checked_at": "2026-12-06T23:47:14.413735+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
@@ -213,26 +231,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:40:18.433358+00:00"
+    "checked_at": "2026-12-06T23:47:15.672033+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "03bc2b549824e4efb607e006a7c7b267adb79d9f384c69a665d7d89c0b211d5a",
+    "hash": "67b6e69976aa87cc133d551a0536b6afb5d3be8f238d50edd5e1c6ee1010353b",
     "confirmed": [
-      {
-        "name": "Early Offense",
-        "legs": [
-          "Bennett Stirtz"
-        ],
-        "rr": false,
-        "info": {
-          "Bennett Stirtz": "Thunder vs Lakers \u00b7 Sun Dec 6 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Bennett Stirtz": 1200
-        },
-        "units": 0.6,
-        "group": "5"
-      },
       {
         "name": "Off the Tip",
         "legs": [
@@ -303,6 +306,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:40:20.239001+00:00"
+    "checked_at": "2026-12-06T23:47:16.387168+00:00"
   }
 }
