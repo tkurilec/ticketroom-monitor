@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:22:12.401021+00:00"
+    "checked_at": "2026-12-07T01:40:16.082539+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "3d9db73965ca27bce86e774a54485af75bb3a9233a4a2576d55ac1d320c7cf4a",
@@ -93,7 +93,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:22:15.245800+00:00"
+    "checked_at": "2026-12-07T01:40:23.714466+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "09b1b71e7a319e2d239a0925ed604b07be4e7e808df85eba4a48045031b81341",
@@ -250,11 +250,41 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:22:16.445646+00:00"
+    "checked_at": "2026-12-07T01:40:29.176567+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "67b6e69976aa87cc133d551a0536b6afb5d3be8f238d50edd5e1c6ee1010353b",
+    "hash": "41afe5ecf4785c4830840ff4090797f316e3c9651cc85b31bc61dc56b1d34bda",
     "confirmed": [
+      {
+        "name": "Early Offense",
+        "legs": [
+          "Domantas Sabonis"
+        ],
+        "rr": false,
+        "info": {
+          "Domantas Sabonis": "Kings vs Nuggets \u00b7 Sun Dec 6 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Domantas Sabonis": 750
+        },
+        "units": 0.4,
+        "group": "7"
+      },
+      {
+        "name": "Ice Breaker",
+        "legs": [
+          "De'Andre Hunter"
+        ],
+        "rr": false,
+        "info": {
+          "De'Andre Hunter": "Kings vs Nuggets \u00b7 Sun Dec 6 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "De'Andre Hunter": 1300
+        },
+        "units": 0.2,
+        "group": "7"
+      },
       {
         "name": "Off the Tip",
         "legs": [
@@ -312,19 +342,24 @@
         "Brice Sensabaugh"
       ],
       "Early Offense": [
-        "Bennett Stirtz"
+        "Domantas Sabonis"
+      ],
+      "Ice Breaker": [
+        "De'Andre Hunter"
       ]
     },
     "abets": [
       "|first basket|Ace Bailey",
       "|first basket|Bennett Stirtz",
       "|first basket|Brice Sensabaugh",
+      "|first basket|De'Andre Hunter",
+      "|first basket|Domantas Sabonis",
       "|first basket|Jusuf Nurkic"
     ],
     "slate": "2026-12-06",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:22:17.082058+00:00"
+    "checked_at": "2026-12-07T01:40:31.611853+00:00"
   }
 }
