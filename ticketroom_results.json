@@ -928,127 +928,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-09": {
-        "Bell Cow": {
-          "legs": [
-            "Aaron Jones"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Aaron Jones": 267
-          },
-          "bkey": "|anytime touchdown|Aaron Jones",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Greg Dortch"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Greg Dortch": 3000
-          },
-          "bkey": "|anytime touchdown|Greg Dortch",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "King of the End Zone: Khalil Shakir": {
-          "legs": [
-            "Khalil Shakir"
-          ],
-          "kind": "longtd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Khalil Shakir": 310
-          },
-          "bkey": "longtd|longest touchdown scorer|Khalil Shakir",
-          "result": "lost",
-          "pl": -1.0
-        },
-        "Opening Statement": {
-          "legs": [
-            "Aaron Jones"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Aaron Jones": 1300
-          },
-          "bkey": "ftd|first touchdown scorer|Aaron Jones",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Gavin Bartholomew"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Gavin Bartholomew": 1550
-          },
-          "bkey": "|anytime touchdown|Gavin Bartholomew",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Short Yardage": {
-          "legs": [
-            "Keleki Latu"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Keleki Latu": 2663
-          },
-          "bkey": "|anytime touchdown|Keleki Latu",
-          "result": "won",
-          "pl": 26.63,
-          "legs_hit": 1
-        },
-        "The Checkdown": {
-          "legs": [
-            "Keon Coleman"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Keon Coleman": 425
-          },
-          "bkey": "|anytime touchdown|Keon Coleman",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "James Cook"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "James Cook": -113
-          },
-          "bkey": "|anytime touchdown|James Cook",
-          "result": "won",
-          "pl": 0.8849557522123894,
-          "legs_hit": 1
-        }
-      },
       "2026-11-12": {
         "Bell Cow": {
           "legs": [
@@ -2344,8 +2223,9 @@
             "Chase Brown": 154
           },
           "bkey": "|anytime touchdown|Chase Brown",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Kickoff Call": {
           "legs": [
@@ -2358,8 +2238,9 @@
             "Jahmyr Gibbs": 250
           },
           "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Red Zone Target": {
           "legs": [
@@ -2372,8 +2253,9 @@
             "Samaje Perine": 225
           },
           "bkey": "|anytime touchdown|Samaje Perine",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.25,
+          "legs_hit": 1
         },
         "Short Yardage": {
           "legs": [
@@ -2386,8 +2268,9 @@
             "Emeka Egbuka": 220
           },
           "bkey": "|anytime touchdown|Emeka Egbuka",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Read": {
           "legs": [
@@ -2400,8 +2283,9 @@
             "Devaughn Vele": 390
           },
           "bkey": "|anytime touchdown|Devaughn Vele",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.9000000000000004,
+          "legs_hit": 1
         },
         "Goal Line Back": {
           "legs": [
@@ -2414,8 +2298,9 @@
             "Khalil Shakir": 290
           },
           "bkey": "|anytime touchdown|Khalil Shakir",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.9,
+          "legs_hit": 1
         },
         "The Workhorse": {
           "legs": [
@@ -2428,8 +2313,9 @@
             "James Cook": -165
           },
           "bkey": "|anytime touchdown|James Cook",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.606060606060606,
+          "legs_hit": 1
         },
         "The Checkdown": {
           "legs": [
@@ -2442,10 +2328,12 @@
             "Woody Marks": 325
           },
           "bkey": "|anytime touchdown|Woody Marks",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-07": {}
     },
     "NBA Board": {
       "2026-11-21": {

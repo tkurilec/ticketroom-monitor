@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T05:00:25.091733+00:00"
+    "checked_at": "2026-12-07T05:27:19.015935+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -45,57 +45,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T05:00:25.714038+00:00"
+    "checked_at": "2026-12-07T05:27:19.841233+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Chase Brown"
-      ],
-      "Kickoff Call": [
-        "Jahmyr Gibbs"
-      ],
-      "Red Zone Target": [
-        "Samaje Perine"
-      ],
-      "Short Yardage": [
-        "Emeka Egbuka"
-      ],
-      "First Read": [
-        "Devaughn Vele"
-      ],
-      "Goal Line Back": [
-        "Khalil Shakir"
-      ],
-      "The Workhorse": [
-        "James Cook"
-      ],
-      "The Checkdown": [
-        "Woody Marks"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Jahmyr Gibbs",
-      "|anytime touchdown|Chase Brown",
-      "|anytime touchdown|Devaughn Vele",
-      "|anytime touchdown|Emeka Egbuka",
-      "|anytime touchdown|James Cook",
-      "|anytime touchdown|Khalil Shakir",
-      "|anytime touchdown|Samaje Perine",
-      "|anytime touchdown|Woody Marks"
-    ],
-    "slate": "2026-12-06",
-    "hits": [
-      "a:Devaughn Vele",
-      "a:James Cook",
-      "a:Khalil Shakir",
-      "a:Samaje Perine"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-07",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T05:00:25.906065+00:00"
+    "checked_at": "2026-12-07T05:27:20.176902+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -130,6 +91,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T05:00:26.115355+00:00"
+    "checked_at": "2026-12-07T05:27:20.336204+00:00"
   }
 }
