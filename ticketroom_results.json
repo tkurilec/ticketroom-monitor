@@ -3545,7 +3545,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-07": {}
+      "2026-12-07": {
+        "Cornerstone": {
+          "legs": [
+            "Kelly Oubre Jr."
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kelly Oubre Jr.": -146
+          },
+          "bkey": "downtown|under 1.5 threes|Kelly Oubre Jr.",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-07",

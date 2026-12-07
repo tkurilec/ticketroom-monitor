@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T20:04:12.941377+00:00"
+    "checked_at": "2026-12-07T23:44:13.024899+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -48,7 +48,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T20:04:13.818489+00:00"
+    "checked_at": "2026-12-07T23:44:13.678779+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -59,17 +59,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T20:04:14.162136+00:00"
+    "checked_at": "2026-12-07T23:44:13.868648+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "7407949e5c15eab3b681b4b0e0ff5e49d7a6d188c6214044773a065172c359ae",
+    "confirmed": [
+      {
+        "name": "Cornerstone",
+        "legs": [
+          "Kelly Oubre Jr."
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Kelly Oubre Jr.": "Pacers vs Heat \u00b7 Mon Dec 7 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Kelly Oubre Jr.": -146
+        }
+      }
+    ],
+    "announced": {
+      "Cornerstone": [
+        "Kelly Oubre Jr."
+      ]
+    },
+    "abets": [
+      "downtown|under 1.5 threes|Kelly Oubre Jr."
+    ],
     "slate": "2026-12-07",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T20:04:14.539361+00:00"
+    "checked_at": "2026-12-07T23:44:15.650411+00:00"
   }
 }
