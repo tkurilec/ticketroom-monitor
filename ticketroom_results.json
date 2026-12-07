@@ -2627,6 +2627,20 @@
           "bkey": "|anytime touchdown|James Cook",
           "result": null,
           "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Woody Marks"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Woody Marks": 325
+          },
+          "bkey": "|anytime touchdown|Woody Marks",
+          "result": null,
+          "pl": null
         }
       }
     },

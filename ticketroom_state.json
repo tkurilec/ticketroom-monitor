@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:56:12.030806+00:00"
+    "checked_at": "2026-12-07T00:05:23.081292+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "3d9db73965ca27bce86e774a54485af75bb3a9233a4a2576d55ac1d320c7cf4a",
@@ -92,10 +92,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:56:13.866072+00:00"
+    "checked_at": "2026-12-07T00:05:25.357984+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "a642bf4100a4e22780f022a96392d593da782d6e89d3800a21404f1a5b591d59",
+    "hash": "09b1b71e7a319e2d239a0925ed604b07be4e7e808df85eba4a48045031b81341",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -178,6 +178,19 @@
         }
       },
       {
+        "name": "The Checkdown",
+        "legs": [
+          "Woody Marks"
+        ],
+        "rr": false,
+        "info": {
+          "Woody Marks": "Texans vs Steelers \u00b7 Sun Dec 6 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Woody Marks": 325
+        }
+      },
+      {
         "name": "The Workhorse",
         "legs": [
           "James Cook"
@@ -212,6 +225,9 @@
       ],
       "The Workhorse": [
         "James Cook"
+      ],
+      "The Checkdown": [
+        "Woody Marks"
       ]
     },
     "abets": [
@@ -221,7 +237,8 @@
       "|anytime touchdown|Emeka Egbuka",
       "|anytime touchdown|James Cook",
       "|anytime touchdown|Khalil Shakir",
-      "|anytime touchdown|Samaje Perine"
+      "|anytime touchdown|Samaje Perine",
+      "|anytime touchdown|Woody Marks"
     ],
     "slate": "2026-12-06",
     "hits": [
@@ -232,7 +249,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:56:14.984810+00:00"
+    "checked_at": "2026-12-07T00:05:27.922456+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "67b6e69976aa87cc133d551a0536b6afb5d3be8f238d50edd5e1c6ee1010353b",
@@ -307,6 +324,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-06T23:56:15.565323+00:00"
+    "checked_at": "2026-12-07T00:05:28.444877+00:00"
   }
 }
