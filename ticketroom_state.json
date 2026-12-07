@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:44:13.024899+00:00"
+    "checked_at": "2026-12-07T23:55:23.543575+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -48,18 +48,57 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:44:13.678779+00:00"
+    "checked_at": "2026-12-07T23:55:24.029878+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "8ac6680d55346fdf73ff9237d9ac9f9f5908b60d3423f28ad6053d6650c1f23a",
+    "confirmed": [
+      {
+        "name": "First Blood",
+        "legs": [
+          "Javonte Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Javonte Williams": "Cowboys vs Seahawks \u00b7 Mon Dec 7 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Javonte Williams": 525
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Emanuel Wilson"
+        ],
+        "rr": false,
+        "info": {
+          "Emanuel Wilson": "Seahawks vs Cowboys \u00b7 Mon Dec 7 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Emanuel Wilson": 305
+        }
+      }
+    ],
+    "announced": {
+      "First Blood": [
+        "Javonte Williams"
+      ],
+      "The Workhorse": [
+        "Emanuel Wilson"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Javonte Williams",
+      "|anytime touchdown|Emanuel Wilson"
+    ],
     "slate": "2026-12-07",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:44:13.868648+00:00"
+    "checked_at": "2026-12-07T23:55:25.849689+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7407949e5c15eab3b681b4b0e0ff5e49d7a6d188c6214044773a065172c359ae",
@@ -92,6 +131,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:44:15.650411+00:00"
+    "checked_at": "2026-12-07T23:55:26.281523+00:00"
   }
 }
