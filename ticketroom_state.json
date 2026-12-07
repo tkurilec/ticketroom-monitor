@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T02:20:16.704371+00:00"
+    "checked_at": "2026-12-07T05:00:25.091733+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -45,118 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T02:20:18.908273+00:00"
+    "checked_at": "2026-12-07T05:00:25.714038+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "09b1b71e7a319e2d239a0925ed604b07be4e7e808df85eba4a48045031b81341",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Chase Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Chase Brown": "Bengals vs Browns \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Chase Brown": 154
-        }
-      },
-      {
-        "name": "First Read",
-        "legs": [
-          "Devaughn Vele"
-        ],
-        "rr": false,
-        "info": {
-          "Devaughn Vele": "Saints vs Packers \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Devaughn Vele": 390
-        }
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Khalil Shakir"
-        ],
-        "rr": false,
-        "info": {
-          "Khalil Shakir": "Bills vs Patriots \u00b7 Sun Dec 6 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Khalil Shakir": 290
-        }
-      },
-      {
-        "name": "Kickoff Call",
-        "legs": [
-          "Jahmyr Gibbs"
-        ],
-        "rr": false,
-        "info": {
-          "Jahmyr Gibbs": "Lions vs Falcons \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Jahmyr Gibbs": 250
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "Samaje Perine"
-        ],
-        "rr": false,
-        "info": {
-          "Samaje Perine": "Bengals vs Browns \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Samaje Perine": 225
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Emeka Egbuka"
-        ],
-        "rr": false,
-        "info": {
-          "Emeka Egbuka": "Buccaneers vs Chargers \u00b7 Sun Dec 6 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Emeka Egbuka": 220
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Woody Marks"
-        ],
-        "rr": false,
-        "info": {
-          "Woody Marks": "Texans vs Steelers \u00b7 Sun Dec 6 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Woody Marks": 325
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "James Cook"
-        ],
-        "rr": false,
-        "info": {
-          "James Cook": "Bills vs Patriots \u00b7 Sun Dec 6 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "James Cook": -165
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bell Cow": [
         "Chase Brown"
@@ -202,87 +95,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T02:20:20.231211+00:00"
+    "checked_at": "2026-12-07T05:00:25.906065+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "0e0770c02eadd31725eabf451742eb55574e7ef25d61be550bd476c764eccc85",
-    "confirmed": [
-      {
-        "name": "Early Offense",
-        "legs": [
-          "De'Andre Hunter"
-        ],
-        "rr": false,
-        "info": {
-          "De'Andre Hunter": "Kings vs Nuggets \u00b7 Sun Dec 6 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "De'Andre Hunter": 1300
-        },
-        "units": 0.3,
-        "group": "7"
-      },
-      {
-        "name": "Ice Breaker",
-        "legs": [
-          "Precious Achiuwa"
-        ],
-        "rr": false,
-        "info": {
-          "Precious Achiuwa": "Kings vs Nuggets \u00b7 Sun Dec 6 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Precious Achiuwa": 1400
-        },
-        "units": 0.3,
-        "group": "7"
-      },
-      {
-        "name": "Off the Tip",
-        "legs": [
-          "Brice Sensabaugh"
-        ],
-        "rr": false,
-        "info": {
-          "Brice Sensabaugh": "Jazz vs Bucks \u00b7 Sun Dec 6 \u00b7 5:00 PM ET"
-        },
-        "odds": {
-          "Brice Sensabaugh": 1000
-        },
-        "units": 0.2,
-        "group": "2"
-      },
-      {
-        "name": "Out of the Huddle",
-        "legs": [
-          "Jusuf Nurkic"
-        ],
-        "rr": false,
-        "info": {
-          "Jusuf Nurkic": "Jazz vs Bucks \u00b7 Sun Dec 6 \u00b7 5:00 PM ET"
-        },
-        "odds": {
-          "Jusuf Nurkic": 800
-        },
-        "units": 0.2,
-        "group": "2"
-      },
-      {
-        "name": "Top of the Key",
-        "legs": [
-          "Ace Bailey"
-        ],
-        "rr": false,
-        "info": {
-          "Ace Bailey": "Jazz vs Bucks \u00b7 Sun Dec 6 \u00b7 5:00 PM ET"
-        },
-        "odds": {
-          "Ace Bailey": 950
-        },
-        "units": 0.2,
-        "group": "2"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Out of the Huddle": [
         "Jusuf Nurkic"
@@ -313,6 +130,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T02:20:20.797113+00:00"
+    "checked_at": "2026-12-07T05:00:26.115355+00:00"
   }
 }
