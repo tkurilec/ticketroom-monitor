@@ -2336,128 +2336,6 @@
       "2026-12-07": {}
     },
     "NBA Board": {
-      "2026-11-21": {
-        "Floor Plan": {
-          "legs": [
-            "Kentavious Caldwell-Pope"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kentavious Caldwell-Pope": 138
-          },
-          "bkey": "downtown|over 1.5 threes|Kentavious Caldwell-Pope",
-          "result": "won",
-          "pl": 1.38,
-          "legs_hit": 1
-        },
-        "Center Circle": {
-          "legs": [
-            "Kyle Kuzma"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Kyle Kuzma": 1300
-          },
-          "bkey": "|first basket|Kyle Kuzma",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Jump Ball": {
-          "legs": [
-            "Ryan Rollins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Ryan Rollins": 1200
-          },
-          "bkey": "|first basket|Ryan Rollins",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Brick and Mortar": {
-          "legs": [
-            "Toumani Camara"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Toumani Camara": 142
-          },
-          "bkey": "downtown|over 2.5 threes|Toumani Camara",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Clay Pit": {
-          "legs": [
-            "Jalen Brunson"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jalen Brunson": 128
-          },
-          "bkey": "downtown|under 2.5 threes|Jalen Brunson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Bucket": {
-          "legs": [
-            "Brook Lopez"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.4,
-          "odds": {
-            "Brook Lopez": 700
-          },
-          "bkey": "|first basket|Brook Lopez",
-          "result": "lost",
-          "pl": -0.4,
-          "legs_hit": 0
-        },
-        "Win the Tip": {
-          "legs": [
-            "Max Strus"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "Max Strus": 1200
-          },
-          "bkey": "|first basket|Max Strus",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        },
-        "Master Builder": {
-          "legs": [
-            "Payton Pritchard"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Payton Pritchard": 152
-          },
-          "bkey": "downtown|over 3.5 threes|Payton Pritchard",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-22": {
         "Center Circle": {
           "legs": [
@@ -3602,8 +3480,9 @@
             "Jusuf Nurkic": 800
           },
           "bkey": "|first basket|Jusuf Nurkic",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Top of the Key": {
           "legs": [
@@ -3616,8 +3495,9 @@
             "Ace Bailey": 850
           },
           "bkey": "|first basket|Ace Bailey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Off the Tip": {
           "legs": [
@@ -3630,8 +3510,9 @@
             "Brice Sensabaugh": 1000
           },
           "bkey": "|first basket|Brice Sensabaugh",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Early Offense": {
           "legs": [
@@ -3644,8 +3525,9 @@
             "Bennett Stirtz": 1200
           },
           "bkey": "|first basket|Bennett Stirtz",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Ice Breaker": {
           "legs": [
@@ -3658,10 +3540,12 @@
             "De'Andre Hunter": 1300
           },
           "bkey": "|first basket|De'Andre Hunter",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-07": {}
     }
   },
   "recap_sent": "2026-12-06",
