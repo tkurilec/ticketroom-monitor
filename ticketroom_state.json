@@ -8,92 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:56:22.201659+00:00"
+    "checked_at": "2026-12-07T02:20:16.704371+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "3d9db73965ca27bce86e774a54485af75bb3a9233a4a2576d55ac1d320c7cf4a",
+    "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
     "confirmed": [
       {
-        "name": "Full Stake",
+        "name": "Scoreline Special",
         "legs": [
-          "Brian White"
-        ],
-        "rr": false,
-        "info": {
-          "Brian White": "Vancouver Whitecaps vs San Jose Earthquakes \u00b7 Sun Dec 6 \u00b7 6:30 PM ET"
-        },
-        "odds": {
-          "Brian White": -105
-        },
-        "units": 2
-      },
-      {
-        "name": "The Ninety",
-        "legs": [
-          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals",
-          "Genoa v Torino: Torino to score",
-          "Schalke 04 v Borussia Dortmund: Schalke 04 to score",
-          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
+          "Fiorentina v Cagliari: Cagliari to score",
+          "Venezia v Sassuolo: Sassuolo under 1.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score": "Sun Dec 6 \u00b7 11:30 AM ET",
-          "Schalke 04 v Borussia Dortmund: Schalke 04 to score": "Sun Dec 6 \u00b7 9:30 AM ET",
-          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals": "Sun Dec 6 \u00b7 3:30 PM ET",
-          "Genoa v Torino: Torino to score": "Sun Dec 6 \u00b7 6:30 AM ET"
+          "Venezia v Sassuolo: Sassuolo under 1.5 goals": "Mon Dec 7 \u00b7 12:30 PM ET",
+          "Fiorentina v Cagliari: Cagliari to score": "Mon Dec 7 \u00b7 2:45 PM ET"
         },
         "odds": {
-          "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score": -237,
-          "Schalke 04 v Borussia Dortmund: Schalke 04 to score": -226,
-          "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals": -250,
-          "Genoa v Torino: Torino to score": -205
-        }
-      },
-      {
-        "name": "The Poacher",
-        "legs": [
-          "Sehrou Guirassy"
-        ],
-        "rr": false,
-        "info": {
-          "Sehrou Guirassy": "Borussia Dortmund vs Schalke 04 \u00b7 Sun Dec 6 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Sehrou Guirassy": -103
+          "Venezia v Sassuolo: Sassuolo under 1.5 goals": -200,
+          "Fiorentina v Cagliari: Cagliari to score": -215
         }
       }
     ],
     "announced": {
-      "The Ninety": [
-        "FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals",
-        "Genoa v Torino: Torino to score",
-        "Schalke 04 v Borussia Dortmund: Schalke 04 to score",
-        "Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
-      ],
-      "The Poacher": [
-        "Sehrou Guirassy"
-      ],
-      "Full Stake": [
-        "Brian White"
+      "Scoreline Special": [
+        "Fiorentina v Cagliari: Cagliari to score",
+        "Venezia v Sassuolo: Sassuolo under 1.5 goals"
       ]
     },
     "abets": [
-      "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score",
-      "|anytime goalscorer|Brian White",
-      "|anytime goalscorer|Sehrou Guirassy"
+      "totals||Fiorentina v Cagliari: Cagliari to score,Venezia v Sassuolo: Sassuolo under 1.5 goals"
     ],
-    "slate": "2026-12-06",
-    "hits": [
-      "a:Brian White",
-      "a:Sehrou Guirassy",
-      "t:Genoa v Torino: Torino to score",
-      "t:Tottenham Hotspur v Arsenal: Tottenham Hotspur to score"
-    ],
+    "slate": "2026-12-07",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:56:24.110874+00:00"
+    "checked_at": "2026-12-07T02:20:18.908273+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "09b1b71e7a319e2d239a0925ed604b07be4e7e808df85eba4a48045031b81341",
@@ -250,7 +202,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:56:25.933309+00:00"
+    "checked_at": "2026-12-07T02:20:20.231211+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "0e0770c02eadd31725eabf451742eb55574e7ef25d61be550bd476c764eccc85",
@@ -361,6 +313,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T01:56:27.839414+00:00"
+    "checked_at": "2026-12-07T02:20:20.797113+00:00"
   }
 }

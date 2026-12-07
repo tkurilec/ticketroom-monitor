@@ -1,224 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-22": {
-        "The Score Sheet": {
-          "legs": [
-            "AC Milan v Frosinone: Both teams to score",
-            "Nashville SC v FC Cincinnati: FC Cincinnati under 1.5 goals",
-            "Vancouver Whitecaps v Real Salt Lake: Real Salt Lake under 1.5 goals",
-            "Werder Bremen v Hamburg SV: Werder Bremen under 2.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "AC Milan v Frosinone: Both teams to score": -235,
-            "Nashville SC v FC Cincinnati: FC Cincinnati under 1.5 goals": -275,
-            "Vancouver Whitecaps v Real Salt Lake: Real Salt Lake under 1.5 goals": -271,
-            "Werder Bremen v Hamburg SV: Werder Bremen under 2.5 goals": -209
-          },
-          "bkey": "totals||AC Milan v Frosinone: Both teams to score,Nashville SC v FC Cincinnati: FC Cincinnati under 1.5 goals,Vancouver Whitecaps v Real Salt Lake: Real Salt Lake under 1.5 goals,Werder Bremen v Hamburg SV: Werder Bremen under 2.5 goals",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 3
-        },
-        "Six-Yard Box": {
-          "legs": [
-            "Lamine Yamal Nasraqui Ebana"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Lamine Yamal Nasraqui Ebana": -115
-          },
-          "bkey": "|anytime goalscorer|Lamine Yamal Nasraqui Ebana",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Target Man": {
-          "legs": [
-            "Raphinha"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Raphinha": -240
-          },
-          "bkey": "|anytime goalscorer|Raphinha",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Far Post": {
-          "legs": [
-            "Orri Oskarsson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Orri Oskarsson": 120
-          },
-          "bkey": "|anytime goalscorer|Orri Oskarsson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Nine": {
-          "legs": [
-            "Yassir Zabiri"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Yassir Zabiri": -105
-          },
-          "bkey": "|anytime goalscorer|Yassir Zabiri",
-          "result": "won",
-          "pl": 0.9523809523809523,
-          "legs_hit": 1
-        },
-        "Low and Hard": {
-          "legs": [
-            "Alexander Isak"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Alexander Isak": -100
-          },
-          "bkey": "|anytime goalscorer|Alexander Isak",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Through on Goal": {
-          "legs": [
-            "Niclas Fullkrug"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Niclas Fullkrug": -107
-          },
-          "bkey": "|anytime goalscorer|Niclas Fullkrug",
-          "result": "won",
-          "pl": 0.9345794392523366,
-          "legs_hit": 1
-        },
-        "Rebound": {
-          "legs": [
-            "Goncalo Ramos"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Goncalo Ramos": -106
-          },
-          "bkey": "|anytime goalscorer|Goncalo Ramos",
-          "result": "won",
-          "pl": 0.9433962264150944,
-          "legs_hit": 1
-        },
-        "First Time": {
-          "legs": [
-            "Ante Budimir"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Ante Budimir": -105
-          },
-          "bkey": "|anytime goalscorer|Ante Budimir",
-          "result": "won",
-          "pl": 0.9523809523809523,
-          "legs_hit": 1
-        },
-        "Cutback": {
-          "legs": [
-            "Amine Gouiri"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Amine Gouiri": -105
-          },
-          "bkey": "|anytime goalscorer|Amine Gouiri",
-          "result": "won",
-          "pl": 0.9523809523809523,
-          "legs_hit": 1
-        },
-        "Bottom Corner": {
-          "legs": [
-            "Hany Mukhtar"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Hany Mukhtar": 115
-          },
-          "bkey": "|anytime goalscorer|Hany Mukhtar",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Poacher": {
-          "legs": [
-            "Sam Surridge"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Sam Surridge": -130
-          },
-          "bkey": "|anytime goalscorer|Sam Surridge",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Back Post": {
-          "legs": [
-            "Robert Lewandowski"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Robert Lewandowski": -117
-          },
-          "bkey": "|anytime goalscorer|Robert Lewandowski",
-          "result": "won",
-          "pl": 0.8547008547008548,
-          "legs_hit": 1
-        },
-        "Danger Man": {
-          "legs": [
-            "Brian White"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Brian White": -106
-          },
-          "bkey": "|anytime goalscorer|Brian White",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        }
-      },
       "2026-11-23": {
         "Ninety Minutes": {
           "legs": [
@@ -1091,8 +873,9 @@
             "Genoa v Torino: Torino to score": -205
           },
           "bkey": "totals||FC Dallas v St. Louis CITY SC: St. Louis CITY SC under 1.5 goals,Genoa v Torino: Torino to score,Schalke 04 v Borussia Dortmund: Schalke 04 to score,Tottenham Hotspur v Arsenal: Tottenham Hotspur to score",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 2
         },
         "The Poacher": {
           "legs": [
@@ -1105,8 +888,9 @@
             "Sehrou Guirassy": -103
           },
           "bkey": "|anytime goalscorer|Sehrou Guirassy",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.970873786407767,
+          "legs_hit": 1
         },
         "Full Stake": {
           "legs": [
@@ -1119,6 +903,25 @@
             "Brian White": -105
           },
           "bkey": "|anytime goalscorer|Brian White",
+          "result": "won",
+          "pl": 1.9047619047619047,
+          "legs_hit": 1
+        }
+      },
+      "2026-12-07": {
+        "Scoreline Special": {
+          "legs": [
+            "Fiorentina v Cagliari: Cagliari to score",
+            "Venezia v Sassuolo: Sassuolo under 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Venezia v Sassuolo: Sassuolo under 1.5 goals": -200,
+            "Fiorentina v Cagliari: Cagliari to score": -215
+          },
+          "bkey": "totals||Fiorentina v Cagliari: Cagliari to score,Venezia v Sassuolo: Sassuolo under 1.5 goals",
           "result": null,
           "pl": null
         }
