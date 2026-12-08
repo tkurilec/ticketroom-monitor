@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T01:26:13.179968+00:00"
+    "checked_at": "2026-12-08T03:17:12.151598+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "ae7055b224c9a598a7eb41ab5324326e238090cdc0a08047a650c5dd0f893dbd",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T01:26:15.049904+00:00"
+    "checked_at": "2026-12-08T03:17:12.701100+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "8ac6680d55346fdf73ff9237d9ac9f9f5908b60d3423f28ad6053d6650c1f23a",
@@ -95,7 +95,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T01:26:15.481132+00:00"
+    "checked_at": "2026-12-08T03:17:12.980364+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "cd55e97a3c6ac7c5258f95d2686030ca2b175e999f54ece39c06b078b6990632",
@@ -182,9 +182,11 @@
       "|first basket|Draymond Green"
     ],
     "slate": "2026-12-07",
-    "hits": [],
+    "hits": [
+      "dt:Buddy Hield"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T01:26:16.286454+00:00"
+    "checked_at": "2026-12-08T03:17:14.345679+00:00"
   }
 }
