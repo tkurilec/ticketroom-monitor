@@ -3602,6 +3602,34 @@
           "bkey": "|first basket|Draymond Green",
           "result": null,
           "pl": null
+        },
+        "Raise the Roof": {
+          "legs": [
+            "Herbert Jones"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Herbert Jones": 200
+          },
+          "bkey": "downtown|over 1.5 threes|Herbert Jones",
+          "result": null,
+          "pl": null
+        },
+        "The Kiln": {
+          "legs": [
+            "Buddy Hield"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Buddy Hield": -148
+          },
+          "bkey": "downtown|under 3.5 threes|Buddy Hield",
+          "result": null,
+          "pl": null
         }
       }
     }

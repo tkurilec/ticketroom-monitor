@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T00:40:17.499098+00:00"
+    "checked_at": "2026-12-08T00:49:19.705986+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -48,7 +48,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T00:40:18.143803+00:00"
+    "checked_at": "2026-12-08T00:49:20.115541+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "8ac6680d55346fdf73ff9237d9ac9f9f5908b60d3423f28ad6053d6650c1f23a",
@@ -98,10 +98,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T00:40:18.393263+00:00"
+    "checked_at": "2026-12-08T00:49:20.312327+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "18fe19f47eb68f4ce3acac873a3e5335b1cb487e161e60e4328b9edf5e92b5a5",
+    "hash": "cd55e97a3c6ac7c5258f95d2686030ca2b175e999f54ece39c06b078b6990632",
     "confirmed": [
       {
         "name": "Cornerstone",
@@ -116,6 +116,36 @@
         },
         "odds": {
           "Kelly Oubre Jr.": -146
+        }
+      },
+      {
+        "name": "Raise the Roof",
+        "legs": [
+          "Herbert Jones"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Herbert Jones": "Pelicans vs Warriors \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Herbert Jones": 200
+        }
+      },
+      {
+        "name": "The Kiln",
+        "legs": [
+          "Buddy Hield"
+        ],
+        "rr": false,
+        "market": "under 3.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Buddy Hield": "Bulls vs Nets \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Buddy Hield": -148
         }
       },
       {
@@ -140,16 +170,24 @@
       ],
       "Top of the Key": [
         "Draymond Green"
+      ],
+      "Raise the Roof": [
+        "Herbert Jones"
+      ],
+      "The Kiln": [
+        "Buddy Hield"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Herbert Jones",
       "downtown|under 1.5 threes|Kelly Oubre Jr.",
+      "downtown|under 3.5 threes|Buddy Hield",
       "|first basket|Draymond Green"
     ],
     "slate": "2026-12-07",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T00:40:19.969934+00:00"
+    "checked_at": "2026-12-08T00:49:22.041742+00:00"
   }
 }
