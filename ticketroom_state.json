@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T21:46:13.478973+00:00"
+    "checked_at": "2026-12-08T23:40:15.820212+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "868e3ef20b8103a3712b0e790ed9bae874a99e73138ec82394d34aaf965697e7",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T21:46:14.433840+00:00"
+    "checked_at": "2026-12-08T23:40:16.986421+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,17 +87,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T21:46:14.643737+00:00"
+    "checked_at": "2026-12-08T23:40:17.254334+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "af35ffeec52f5d309e59ade127e3a9bdd288ad7c3cee7b3bd31db74a985bd735",
+    "confirmed": [
+      {
+        "name": "Off the Tip",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs Celtics \u00b7 Tue Dec 8 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 900
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "Off the Tip": [
+        "Onyeka Okongwu"
+      ]
+    },
+    "abets": [
+      "|first basket|Onyeka Okongwu"
+    ],
     "slate": "2026-12-08",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T21:46:15.176882+00:00"
+    "checked_at": "2026-12-08T23:40:18.915935+00:00"
   }
 }

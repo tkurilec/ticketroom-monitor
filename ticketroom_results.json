@@ -3575,7 +3575,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-08": {}
+      "2026-12-08": {
+        "Off the Tip": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Onyeka Okongwu": 900
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-08",
