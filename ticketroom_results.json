@@ -1,25 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-23": {
-        "Ninety Minutes": {
-          "legs": [
-            "Levante v Elche: Elche under 1.5 goals",
-            "Monza v Fiorentina: Monza under 1.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Monza v Fiorentina: Monza under 1.5 goals": -190,
-            "Levante v Elche: Elche under 1.5 goals": -200
-          },
-          "bkey": "totals||Levante v Elche: Elche under 1.5 goals,Monza v Fiorentina: Monza under 1.5 goals",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 1
-        }
-      },
       "2026-11-24": {
         "The Totals Board": {
           "legs": [
@@ -922,6 +903,25 @@
             "Fiorentina v Cagliari: Cagliari to score": -215
           },
           "bkey": "totals||Fiorentina v Cagliari: Cagliari to score,Venezia v Sassuolo: Sassuolo under 1.5 goals",
+          "result": "won",
+          "pl": 1.197674418604651,
+          "legs_hit": 2
+        }
+      },
+      "2026-12-08": {
+        "Ninety Minutes": {
+          "legs": [
+            "Aston Villa v Paris Saint-Germain: Both teams to score",
+            "Manchester United v RB Leipzig: Manchester United over 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Aston Villa v Paris Saint-Germain: Both teams to score": -203,
+            "Manchester United v RB Leipzig: Manchester United over 1.5 goals": -200
+          },
+          "bkey": "totals||Aston Villa v Paris Saint-Germain: Both teams to score,Manchester United v RB Leipzig: Manchester United over 1.5 goals",
           "result": null,
           "pl": null
         }
