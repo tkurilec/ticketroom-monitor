@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T03:17:12.151598+00:00"
+    "checked_at": "2026-12-08T05:00:22.492595+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "ae7055b224c9a598a7eb41ab5324326e238090cdc0a08047a650c5dd0f893dbd",
@@ -45,40 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T03:17:12.701100+00:00"
+    "checked_at": "2026-12-08T05:00:23.303598+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "8ac6680d55346fdf73ff9237d9ac9f9f5908b60d3423f28ad6053d6650c1f23a",
-    "confirmed": [
-      {
-        "name": "First Blood",
-        "legs": [
-          "Javonte Williams"
-        ],
-        "rr": false,
-        "info": {
-          "Javonte Williams": "Cowboys vs Seahawks \u00b7 Mon Dec 7 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Javonte Williams": 525
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Emanuel Wilson"
-        ],
-        "rr": false,
-        "info": {
-          "Emanuel Wilson": "Seahawks vs Cowboys \u00b7 Mon Dec 7 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Emanuel Wilson": 305
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "First Blood": [
         "Javonte Williams"
@@ -95,72 +66,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T03:17:12.980364+00:00"
+    "checked_at": "2026-12-08T05:00:23.503610+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "cd55e97a3c6ac7c5258f95d2686030ca2b175e999f54ece39c06b078b6990632",
-    "confirmed": [
-      {
-        "name": "Cornerstone",
-        "legs": [
-          "Kelly Oubre Jr."
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Kelly Oubre Jr.": "Pacers vs Heat \u00b7 Mon Dec 7 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Kelly Oubre Jr.": -146
-        }
-      },
-      {
-        "name": "Raise the Roof",
-        "legs": [
-          "Herbert Jones"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Herbert Jones": "Pelicans vs Warriors \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Herbert Jones": 200
-        }
-      },
-      {
-        "name": "The Kiln",
-        "legs": [
-          "Buddy Hield"
-        ],
-        "rr": false,
-        "market": "under 3.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Buddy Hield": "Bulls vs Nets \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Buddy Hield": -148
-        }
-      },
-      {
-        "name": "Top of the Key",
-        "legs": [
-          "Draymond Green"
-        ],
-        "rr": false,
-        "info": {
-          "Draymond Green": "Warriors vs Pelicans \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Draymond Green": 1400
-        },
-        "units": 0.6,
-        "group": "3"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Cornerstone": [
         "Kelly Oubre Jr."
@@ -187,6 +97,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T03:17:14.345679+00:00"
+    "checked_at": "2026-12-08T05:00:23.992884+00:00"
   }
 }
