@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T19:06:15.593416+00:00"
+    "checked_at": "2026-12-08T21:36:22.544670+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "868e3ef20b8103a3712b0e790ed9bae874a99e73138ec82394d34aaf965697e7",
@@ -60,10 +60,12 @@
       "|anytime goalscorer|Raphinha"
     ],
     "slate": "2026-12-08",
-    "hits": [],
+    "hits": [
+      "a:Raphinha"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T19:06:17.878854+00:00"
+    "checked_at": "2026-12-08T21:36:23.371999+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -84,7 +86,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T19:06:18.080022+00:00"
+    "checked_at": "2026-12-08T21:36:23.567782+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,6 +97,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-08T19:06:18.454916+00:00"
+    "checked_at": "2026-12-08T21:36:23.996690+00:00"
   }
 }
