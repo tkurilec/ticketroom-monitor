@@ -3588,6 +3588,20 @@
           "bkey": "downtown|under 1.5 threes|Kelly Oubre Jr.",
           "result": null,
           "pl": null
+        },
+        "Top of the Key": {
+          "legs": [
+            "Draymond Green"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Draymond Green": 1400
+          },
+          "bkey": "|first basket|Draymond Green",
+          "result": null,
+          "pl": null
         }
       }
     }

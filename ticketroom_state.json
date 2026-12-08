@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:55:23.543575+00:00"
+    "checked_at": "2026-12-08T00:40:17.499098+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "9513a81dbdb92be2edbb20147b2d6d19bf87db4f0924192c8c369038da1987a3",
@@ -48,7 +48,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:55:24.029878+00:00"
+    "checked_at": "2026-12-08T00:40:18.143803+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "8ac6680d55346fdf73ff9237d9ac9f9f5908b60d3423f28ad6053d6650c1f23a",
@@ -98,10 +98,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:55:25.849689+00:00"
+    "checked_at": "2026-12-08T00:40:18.393263+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "7407949e5c15eab3b681b4b0e0ff5e49d7a6d188c6214044773a065172c359ae",
+    "hash": "18fe19f47eb68f4ce3acac873a3e5335b1cb487e161e60e4328b9edf5e92b5a5",
     "confirmed": [
       {
         "name": "Cornerstone",
@@ -117,20 +117,39 @@
         "odds": {
           "Kelly Oubre Jr.": -146
         }
+      },
+      {
+        "name": "Top of the Key",
+        "legs": [
+          "Draymond Green"
+        ],
+        "rr": false,
+        "info": {
+          "Draymond Green": "Warriors vs Pelicans \u00b7 Mon Dec 7 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Draymond Green": 1400
+        },
+        "units": 0.6,
+        "group": "3"
       }
     ],
     "announced": {
       "Cornerstone": [
         "Kelly Oubre Jr."
+      ],
+      "Top of the Key": [
+        "Draymond Green"
       ]
     },
     "abets": [
-      "downtown|under 1.5 threes|Kelly Oubre Jr."
+      "downtown|under 1.5 threes|Kelly Oubre Jr.",
+      "|first basket|Draymond Green"
     ],
     "slate": "2026-12-07",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-07T23:55:26.281523+00:00"
+    "checked_at": "2026-12-08T00:40:19.969934+00:00"
   }
 }
