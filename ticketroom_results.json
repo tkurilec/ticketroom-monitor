@@ -924,6 +924,20 @@
           "bkey": "totals||Aston Villa v Paris Saint-Germain: Both teams to score,Manchester United v RB Leipzig: Manchester United over 1.5 goals",
           "result": null,
           "pl": null
+        },
+        "Big Game Player": {
+          "legs": [
+            "Raphinha"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Raphinha": -122
+          },
+          "bkey": "|anytime goalscorer|Raphinha",
+          "result": null,
+          "pl": null
         }
       }
     },
