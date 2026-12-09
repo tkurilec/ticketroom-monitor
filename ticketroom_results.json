@@ -928,113 +928,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-12": {
-        "Bell Cow": {
-          "legs": [
-            "Darnell Mooney"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Darnell Mooney": 750
-          },
-          "bkey": "|anytime touchdown|Darnell Mooney",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Chris Manhertz"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chris Manhertz": 3000
-          },
-          "bkey": "|anytime touchdown|Chris Manhertz",
-          "result": "lost",
-          "pl": -1.0,
-          "void": false,
-          "legs_hit": 0
-        },
-        "King of the End Zone: Malik Nabers": {
-          "legs": [
-            "Malik Nabers"
-          ],
-          "kind": "longtd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Malik Nabers": 163
-          },
-          "bkey": "longtd|longest touchdown scorer|Malik Nabers",
-          "result": "lost",
-          "pl": -1.0
-        },
-        "Out of the Gate": {
-          "legs": [
-            "Isaiah Likely"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Isaiah Likely": 1000
-          },
-          "bkey": "ftd|first touchdown scorer|Isaiah Likely",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Charlie Jones"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Charlie Jones": 1800
-          },
-          "bkey": "|anytime touchdown|Charlie Jones",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Short Yardage": {
-          "legs": [
-            "Jalin Hyatt"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jalin Hyatt": 2084
-          },
-          "bkey": "|anytime touchdown|Jalin Hyatt",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Devin Singletary"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Devin Singletary": 267
-          },
-          "bkey": "|anytime touchdown|Devin Singletary",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-15": {
         "Bell Cow": {
           "legs": [
@@ -2364,7 +2257,8 @@
           "pl": -1.0,
           "legs_hit": 0
         }
-      }
+      },
+      "2026-12-10": {}
     },
     "NBA Board": {
       "2026-11-23": {

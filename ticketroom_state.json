@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T05:00:22.408569+00:00"
+    "checked_at": "2026-12-09T08:12:13.694169+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "da0ecf82801994941b59ccb5105f2148720ed420184fdd64380381a5367023f9",
@@ -45,28 +45,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T05:00:22.991268+00:00"
+    "checked_at": "2026-12-09T08:12:14.079072+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Blood": [
-        "Javonte Williams"
-      ],
-      "The Workhorse": [
-        "Emanuel Wilson"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Javonte Williams",
-      "|anytime touchdown|Emanuel Wilson"
-    ],
-    "slate": "2026-12-07",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T05:00:23.176209+00:00"
+    "checked_at": "2026-12-09T08:12:14.441888+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -85,6 +75,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T05:00:23.421930+00:00"
+    "checked_at": "2026-12-09T08:12:14.757033+00:00"
   }
 }
