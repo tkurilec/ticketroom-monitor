@@ -1,40 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-24": {
-        "The Totals Board": {
-          "legs": [
-            "Manchester City v Napoli: Napoli to score",
-            "RB Leipzig v Lens: Both teams to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "RB Leipzig v Lens: Both teams to score": -190,
-            "Manchester City v Napoli: Napoli to score": -190
-          },
-          "bkey": "totals||Manchester City v Napoli: Napoli to score,RB Leipzig v Lens: Both teams to score",
-          "result": "won",
-          "pl": 1.3296398891966756,
-          "legs_hit": 2
-        },
-        "Target Man": {
-          "legs": [
-            "Erling Haaland"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Erling Haaland": -226
-          },
-          "bkey": "|anytime goalscorer|Erling Haaland",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        }
-      },
       "2026-11-26": {},
       "2026-11-27": {
         "Scoreline Special": {
@@ -922,8 +888,9 @@
             "Manchester United v RB Leipzig: Manchester United over 1.5 goals": -200
           },
           "bkey": "totals||Aston Villa v Paris Saint-Germain: Both teams to score,Manchester United v RB Leipzig: Manchester United over 1.5 goals",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 1
         },
         "Big Game Player": {
           "legs": [
@@ -936,6 +903,25 @@
             "Raphinha": -122
           },
           "bkey": "|anytime goalscorer|Raphinha",
+          "result": "won",
+          "pl": 1.639344262295082,
+          "legs_hit": 1
+        }
+      },
+      "2026-12-09": {
+        "The Score Sheet": {
+          "legs": [
+            "Real Betis v Como: Both teams to score",
+            "VfB Stuttgart v Lille: Both teams to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Real Betis v Como: Both teams to score": -202,
+            "VfB Stuttgart v Lille: Both teams to score": -199
+          },
+          "bkey": "totals||Real Betis v Como: Both teams to score,VfB Stuttgart v Lille: Both teams to score",
           "result": null,
           "pl": null
         }

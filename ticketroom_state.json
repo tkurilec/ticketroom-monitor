@@ -8,65 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T00:14:12.982429+00:00"
+    "checked_at": "2026-12-09T01:17:11.661005+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "868e3ef20b8103a3712b0e790ed9bae874a99e73138ec82394d34aaf965697e7",
+    "hash": "da0ecf82801994941b59ccb5105f2148720ed420184fdd64380381a5367023f9",
     "confirmed": [
       {
-        "name": "Big Game Player",
+        "name": "The Score Sheet",
         "legs": [
-          "Raphinha"
-        ],
-        "rr": false,
-        "info": {
-          "Raphinha": "Barcelona vs Manchester City \u00b7 Tue Dec 8 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Raphinha": -122
-        },
-        "units": 2
-      },
-      {
-        "name": "Ninety Minutes",
-        "legs": [
-          "Aston Villa v Paris Saint-Germain: Both teams to score",
-          "Manchester United v RB Leipzig: Manchester United over 1.5 goals"
+          "Real Betis v Como: Both teams to score",
+          "VfB Stuttgart v Lille: Both teams to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Aston Villa v Paris Saint-Germain: Both teams to score": "Tue Dec 8 \u00b7 3:00 PM ET",
-          "Manchester United v RB Leipzig: Manchester United over 1.5 goals": "Tue Dec 8 \u00b7 3:00 PM ET"
+          "Real Betis v Como: Both teams to score": "Wed Dec 9 \u00b7 12:45 PM ET",
+          "VfB Stuttgart v Lille: Both teams to score": "Wed Dec 9 \u00b7 3:00 PM ET"
         },
         "odds": {
-          "Aston Villa v Paris Saint-Germain: Both teams to score": -203,
-          "Manchester United v RB Leipzig: Manchester United over 1.5 goals": -200
+          "Real Betis v Como: Both teams to score": -202,
+          "VfB Stuttgart v Lille: Both teams to score": -199
         }
       }
     ],
     "announced": {
-      "Ninety Minutes": [
-        "Aston Villa v Paris Saint-Germain: Both teams to score",
-        "Manchester United v RB Leipzig: Manchester United over 1.5 goals"
-      ],
-      "Big Game Player": [
-        "Raphinha"
+      "The Score Sheet": [
+        "Real Betis v Como: Both teams to score",
+        "VfB Stuttgart v Lille: Both teams to score"
       ]
     },
     "abets": [
-      "totals||Aston Villa v Paris Saint-Germain: Both teams to score,Manchester United v RB Leipzig: Manchester United over 1.5 goals",
-      "|anytime goalscorer|Raphinha"
+      "totals||Real Betis v Como: Both teams to score,VfB Stuttgart v Lille: Both teams to score"
     ],
-    "slate": "2026-12-08",
-    "hits": [
-      "a:Raphinha",
-      "t:Aston Villa v Paris Saint-Germain: Both teams to score"
-    ],
+    "slate": "2026-12-09",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T00:14:13.430660+00:00"
+    "checked_at": "2026-12-09T01:17:13.774380+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,7 +66,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T00:14:13.611511+00:00"
+    "checked_at": "2026-12-09T01:17:13.977390+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "af35ffeec52f5d309e59ade127e3a9bdd288ad7c3cee7b3bd31db74a985bd735",
@@ -122,6 +101,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T00:14:14.206467+00:00"
+    "checked_at": "2026-12-09T01:17:14.421234+00:00"
   }
 }
