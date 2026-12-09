@@ -8,11 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T08:12:13.694169+00:00"
+    "checked_at": "2026-12-09T19:14:13.064343+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "da0ecf82801994941b59ccb5105f2148720ed420184fdd64380381a5367023f9",
+    "hash": "e137c13e4e1a7d28d332710eb576f9ca6b99fe14742c2d1854f6fcd704bd4964",
     "confirmed": [
+      {
+        "name": "Danger Man",
+        "legs": [
+          "Kylian Mbappe"
+        ],
+        "rr": false,
+        "info": {
+          "Kylian Mbappe": "Real Madrid vs Arsenal \u00b7 Wed Dec 9 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Kylian Mbappe": 115
+        },
+        "units": 2
+      },
+      {
+        "name": "Target Man",
+        "legs": [
+          "Kylian Mbappe"
+        ],
+        "rr": false,
+        "info": {
+          "Kylian Mbappe": "Real Madrid vs Arsenal \u00b7 Wed Dec 9 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Kylian Mbappe": 115
+        }
+      },
       {
         "name": "The Score Sheet",
         "legs": [
@@ -36,16 +63,23 @@
       "The Score Sheet": [
         "Real Betis v Como: Both teams to score",
         "VfB Stuttgart v Lille: Both teams to score"
+      ],
+      "Danger Man": [
+        "Kylian Mbappe"
+      ],
+      "Target Man": [
+        "Kylian Mbappe"
       ]
     },
     "abets": [
-      "totals||Real Betis v Como: Both teams to score,VfB Stuttgart v Lille: Both teams to score"
+      "totals||Real Betis v Como: Both teams to score,VfB Stuttgart v Lille: Both teams to score",
+      "|anytime goalscorer|Kylian Mbappe"
     ],
     "slate": "2026-12-09",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T08:12:14.079072+00:00"
+    "checked_at": "2026-12-09T19:14:15.320969+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,7 +90,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T08:12:14.441888+00:00"
+    "checked_at": "2026-12-09T19:14:15.996966+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +109,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T08:12:14.757033+00:00"
+    "checked_at": "2026-12-09T19:14:16.628934+00:00"
   }
 }
