@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T19:14:13.064343+00:00"
+    "checked_at": "2026-12-09T20:04:14.323835+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e137c13e4e1a7d28d332710eb576f9ca6b99fe14742c2d1854f6fcd704bd4964",
@@ -76,10 +76,12 @@
       "|anytime goalscorer|Kylian Mbappe"
     ],
     "slate": "2026-12-09",
-    "hits": [],
+    "hits": [
+      "a:Kylian Mbappe"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T19:14:15.320969+00:00"
+    "checked_at": "2026-12-09T20:04:15.454259+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -90,7 +92,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T19:14:15.996966+00:00"
+    "checked_at": "2026-12-09T20:04:15.730512+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -109,6 +111,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-09T19:14:16.628934+00:00"
+    "checked_at": "2026-12-09T20:04:15.988924+00:00"
   }
 }
