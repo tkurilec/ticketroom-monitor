@@ -1,7 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-26": {},
       "2026-11-27": {
         "Scoreline Special": {
           "legs": [
@@ -922,8 +921,9 @@
             "VfB Stuttgart v Lille: Both teams to score": -199
           },
           "bkey": "totals||Real Betis v Como: Both teams to score,VfB Stuttgart v Lille: Both teams to score",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Danger Man": {
           "legs": [
@@ -936,10 +936,12 @@
             "Kylian Mbappe": 115
           },
           "bkey": "|anytime goalscorer|Kylian Mbappe",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.3,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-10": {}
     },
     "NFL Board": {
       "2026-11-15": {
