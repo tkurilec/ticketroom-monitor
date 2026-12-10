@@ -8,18 +8,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T11:08:12.957863+00:00"
+    "checked_at": "2026-12-10T19:14:13.095558+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "c7eae8c66f7f494d35e17221ec441e4b3f1737bf496c9088782978326ad2a1b8",
+    "confirmed": [
+      {
+        "name": "Main Man",
+        "legs": [
+          "Patrik Schick"
+        ],
+        "rr": false,
+        "info": {
+          "Patrik Schick": "Bayer Leverkusen vs Besiktas \u00b7 Thu Dec 10 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Patrik Schick": -150
+        },
+        "units": 2
+      }
+    ],
+    "announced": {
+      "Main Man": [
+        "Patrik Schick"
+      ]
+    },
+    "abets": [
+      "|anytime goalscorer|Patrik Schick"
+    ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T11:08:13.171322+00:00"
+    "checked_at": "2026-12-10T19:14:15.440305+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,7 +51,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T11:08:13.342887+00:00"
+    "checked_at": "2026-12-10T19:14:15.646739+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -41,6 +62,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T11:08:13.733084+00:00"
+    "checked_at": "2026-12-10T19:14:16.066041+00:00"
   }
 }
