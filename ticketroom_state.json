@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T03:16:12.889270+00:00"
+    "checked_at": "2026-12-11T04:26:11.721273+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T03:16:13.555812+00:00"
+    "checked_at": "2026-12-11T04:26:12.312022+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -78,7 +78,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T03:16:14.059241+00:00"
+    "checked_at": "2026-12-11T04:26:12.619172+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "253f5862c30bce5720acf30786e9ed3976f7f7d9c322dec0343fb66ba889b91e",
@@ -208,10 +208,11 @@
     ],
     "slate": "2026-12-10",
     "hits": [
-      "a:De'Andre Hunter"
+      "a:De'Andre Hunter",
+      "dt:Bennett Stirtz"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T03:16:18.268707+00:00"
+    "checked_at": "2026-12-11T04:26:14.760833+00:00"
   }
 }
