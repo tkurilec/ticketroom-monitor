@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:40:17.244938+00:00"
+    "checked_at": "2026-12-11T02:45:17.367665+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:40:17.815747+00:00"
+    "checked_at": "2026-12-11T02:45:18.190754+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -78,10 +78,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:40:18.132302+00:00"
+    "checked_at": "2026-12-11T02:45:18.491395+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "0774955c8d981661e637d9074fe6c7f4902b1bdb1d22b89538becbe0cada5a83",
+    "hash": "4c83f3971116d428b6b5ce8849342e5c5dc845436856e1d472adc1154c025cb4",
     "confirmed": [
       {
         "name": "Brick and Mortar",
@@ -99,6 +99,36 @@
         }
       },
       {
+        "name": "Cornerstone",
+        "legs": [
+          "Ziaire Williams"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Ziaire Williams": "Lakers vs Jazz \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Ziaire Williams": -122
+        }
+      },
+      {
+        "name": "First Touch",
+        "legs": [
+          "De'Andre Hunter"
+        ],
+        "rr": false,
+        "info": {
+          "De'Andre Hunter": "Kings vs Timberwolves \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "De'Andre Hunter": 1300
+        },
+        "units": 0.2,
+        "group": "12"
+      },
+      {
         "name": "Ice Breaker",
         "legs": [
           "Draymond Green"
@@ -114,6 +144,21 @@
         "group": "11"
       },
       {
+        "name": "Lead the Break",
+        "legs": [
+          "Domantas Sabonis"
+        ],
+        "rr": false,
+        "info": {
+          "Domantas Sabonis": "Kings vs Timberwolves \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Domantas Sabonis": 750
+        },
+        "units": 0.4,
+        "group": "12"
+      },
+      {
         "name": "Red Clay",
         "legs": [
           "Jalen Green"
@@ -127,6 +172,21 @@
         "odds": {
           "Jalen Green": -136
         }
+      },
+      {
+        "name": "Wet Cement",
+        "legs": [
+          "Bones Hyland"
+        ],
+        "rr": false,
+        "market": "under 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Bones Hyland": "Timberwolves vs Kings \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Bones Hyland": 104
+        }
       }
     ],
     "announced": {
@@ -138,17 +198,33 @@
       ],
       "Ice Breaker": [
         "Draymond Green"
+      ],
+      "Cornerstone": [
+        "Ziaire Williams"
+      ],
+      "First Touch": [
+        "De'Andre Hunter"
+      ],
+      "Lead the Break": [
+        "Domantas Sabonis"
+      ],
+      "Wet Cement": [
+        "Bones Hyland"
       ]
     },
     "abets": [
       "downtown|over 1.5 threes|Bennett Stirtz",
       "downtown|under 1.5 threes|Jalen Green",
+      "downtown|under 1.5 threes|Ziaire Williams",
+      "downtown|under 2.5 threes|Bones Hyland",
+      "|first basket|De'Andre Hunter",
+      "|first basket|Domantas Sabonis",
       "|first basket|Draymond Green"
     ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:40:21.290154+00:00"
+    "checked_at": "2026-12-11T02:45:21.479798+00:00"
   }
 }
