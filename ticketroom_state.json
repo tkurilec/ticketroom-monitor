@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:45:17.367665+00:00"
+    "checked_at": "2026-12-11T03:12:16.729977+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:45:18.190754+00:00"
+    "checked_at": "2026-12-11T03:12:17.584687+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -78,7 +78,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:45:18.491395+00:00"
+    "checked_at": "2026-12-11T03:12:18.075664+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "4c83f3971116d428b6b5ce8849342e5c5dc845436856e1d472adc1154c025cb4",
@@ -222,9 +222,11 @@
       "|first basket|Draymond Green"
     ],
     "slate": "2026-12-10",
-    "hits": [],
+    "hits": [
+      "a:De'Andre Hunter"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T02:45:21.479798+00:00"
+    "checked_at": "2026-12-11T03:12:21.748424+00:00"
   }
 }
