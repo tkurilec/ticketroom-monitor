@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:24:12.011034+00:00"
+    "checked_at": "2026-12-11T01:58:13.772481+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:24:14.060094+00:00"
+    "checked_at": "2026-12-11T01:58:14.343198+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -78,11 +78,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:24:14.408036+00:00"
+    "checked_at": "2026-12-11T01:58:14.825620+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "1a730d760d78b67bcb2fc67c1b121ec9b5505a4614f6d4d9f5bc111b4c02ee35",
+    "hash": "dff8769cb72dfebb694c788723d6a966ed5a63ab33356304a3d8e05f01381fc6",
     "confirmed": [
+      {
+        "name": "Brick and Mortar",
+        "legs": [
+          "Bennett Stirtz"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Bennett Stirtz": "Thunder vs Suns \u00b7 Thu Dec 10 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Bennett Stirtz": 200
+        }
+      },
       {
         "name": "Red Clay",
         "legs": [
@@ -102,15 +117,19 @@
     "announced": {
       "Red Clay": [
         "Jalen Green"
+      ],
+      "Brick and Mortar": [
+        "Bennett Stirtz"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Bennett Stirtz",
       "downtown|under 1.5 threes|Jalen Green"
     ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:24:16.656966+00:00"
+    "checked_at": "2026-12-11T01:58:18.895637+00:00"
   }
 }

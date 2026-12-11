@@ -3243,6 +3243,20 @@
           "bkey": "downtown|under 1.5 threes|Jalen Green",
           "result": null,
           "pl": null
+        },
+        "Brick and Mortar": {
+          "legs": [
+            "Bennett Stirtz"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bennett Stirtz": 200
+          },
+          "bkey": "downtown|over 1.5 threes|Bennett Stirtz",
+          "result": null,
+          "pl": null
         }
       }
     }
