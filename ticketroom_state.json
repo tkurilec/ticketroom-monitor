@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T04:26:11.721273+00:00"
+    "checked_at": "2026-12-11T05:00:26.269233+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,27 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T04:26:12.312022+00:00"
+    "checked_at": "2026-12-11T05:00:26.727426+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
-    "confirmed": [
-      {
-        "name": "Tone Setter",
-        "legs": [
-          "Rhamondre Stevenson"
-        ],
-        "rr": false,
-        "info": {
-          "Rhamondre Stevenson": "Patriots vs Vikings \u00b7 Thu Dec 10 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Rhamondre Stevenson": 525
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Tone Setter": [
         "Rhamondre Stevenson"
@@ -78,102 +62,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T04:26:12.619172+00:00"
+    "checked_at": "2026-12-11T05:00:26.915208+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "253f5862c30bce5720acf30786e9ed3976f7f7d9c322dec0343fb66ba889b91e",
-    "confirmed": [
-      {
-        "name": "Brick and Mortar",
-        "legs": [
-          "Bennett Stirtz"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Bennett Stirtz": "Thunder vs Suns \u00b7 Thu Dec 10 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Bennett Stirtz": 200
-        }
-      },
-      {
-        "name": "Cornerstone",
-        "legs": [
-          "Ziaire Williams"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Ziaire Williams": "Lakers vs Jazz \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Ziaire Williams": -122
-        }
-      },
-      {
-        "name": "First Touch",
-        "legs": [
-          "De'Andre Hunter"
-        ],
-        "rr": false,
-        "info": {
-          "De'Andre Hunter": "Kings vs Timberwolves \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "De'Andre Hunter": 1300
-        },
-        "units": 0.2,
-        "group": "12"
-      },
-      {
-        "name": "Lead the Break",
-        "legs": [
-          "Domantas Sabonis"
-        ],
-        "rr": false,
-        "info": {
-          "Domantas Sabonis": "Kings vs Timberwolves \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Domantas Sabonis": 750
-        },
-        "units": 0.4,
-        "group": "12"
-      },
-      {
-        "name": "Red Clay",
-        "legs": [
-          "Jalen Green"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Jalen Green": "Pelicans vs Nets \u00b7 Thu Dec 10 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jalen Green": -136
-        }
-      },
-      {
-        "name": "Wet Cement",
-        "legs": [
-          "Bones Hyland"
-        ],
-        "rr": false,
-        "market": "under 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Bones Hyland": "Timberwolves vs Kings \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Bones Hyland": 104
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Red Clay": [
         "Jalen Green"
@@ -213,6 +106,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T04:26:14.760833+00:00"
+    "checked_at": "2026-12-11T05:00:28.059487+00:00"
   }
 }

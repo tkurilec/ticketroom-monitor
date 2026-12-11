@@ -3271,7 +3271,7 @@
           "bkey": "|first basket|Draymond Green",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "Cornerstone": {
           "legs": [
