@@ -2254,8 +2254,9 @@
             "Rhamondre Stevenson": 525
           },
           "bkey": "ftd|first touchdown scorer|Rhamondre Stevenson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
       }
     },
@@ -3241,8 +3242,9 @@
             "Jalen Green": -136
           },
           "bkey": "downtown|under 1.5 threes|Jalen Green",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Brick and Mortar": {
           "legs": [
@@ -3255,8 +3257,9 @@
             "Bennett Stirtz": 200
           },
           "bkey": "downtown|over 1.5 threes|Bennett Stirtz",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.0,
+          "legs_hit": 1
         },
         "Ice Breaker": {
           "legs": [
@@ -3269,9 +3272,10 @@
             "Draymond Green": 1200
           },
           "bkey": "|first basket|Draymond Green",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -0.6,
+          "void": false,
+          "legs_hit": 0
         },
         "Cornerstone": {
           "legs": [
@@ -3284,8 +3288,9 @@
             "Ziaire Williams": -122
           },
           "bkey": "downtown|under 1.5 threes|Ziaire Williams",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.819672131147541,
+          "legs_hit": 1
         },
         "First Touch": {
           "legs": [
@@ -3298,8 +3303,9 @@
             "De'Andre Hunter": 1300
           },
           "bkey": "|first basket|De'Andre Hunter",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.6,
+          "legs_hit": 1
         },
         "Lead the Break": {
           "legs": [
@@ -3312,8 +3318,9 @@
             "Domantas Sabonis": 750
           },
           "bkey": "|first basket|Domantas Sabonis",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         },
         "Wet Cement": {
           "legs": [
@@ -3326,13 +3333,14 @@
             "Bones Hyland": 104
           },
           "bkey": "downtown|under 2.5 threes|Bones Hyland",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
       }
     }
   },
-  "recap_sent": "2026-12-10",
+  "recap_sent": "2026-12-11",
   "daily": {
     "Soccer Board": {
       "2026-11-02": {
@@ -3558,6 +3566,13 @@
         "v": 0,
         "pl": 1.3,
         "unk": 0
+      },
+      "2026-12-10": {
+        "w": 1,
+        "l": 0,
+        "v": 0,
+        "pl": 1.33,
+        "unk": 0
       }
     },
     "NFL Board": {
@@ -3685,6 +3700,13 @@
         "l": 2,
         "v": 0,
         "pl": -2.0,
+        "unk": 0
+      },
+      "2026-12-10": {
+        "w": 0,
+        "l": 1,
+        "v": 0,
+        "pl": -1.0,
         "unk": 0
       }
     },
@@ -4002,6 +4024,13 @@
         "l": 0,
         "v": 0,
         "pl": 5.4,
+        "unk": 0
+      },
+      "2026-12-10": {
+        "w": 3,
+        "l": 4,
+        "v": 0,
+        "pl": 2.42,
         "unk": 0
       }
     }
