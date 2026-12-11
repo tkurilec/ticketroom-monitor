@@ -8,41 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:14:14.010716+00:00"
+    "checked_at": "2026-12-11T01:24:12.011034+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c7eae8c66f7f494d35e17221ec441e4b3f1737bf496c9088782978326ad2a1b8",
+    "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
     "confirmed": [
       {
-        "name": "Main Man",
+        "name": "Final Tally",
         "legs": [
-          "Patrik Schick"
+          "Elche v Sevilla: Elche to score",
+          "Udinese v Frosinone: Both teams to score"
         ],
         "rr": false,
+        "market": "",
+        "kind": "totals",
         "info": {
-          "Patrik Schick": "Bayer Leverkusen vs Besiktas \u00b7 Thu Dec 10 \u00b7 3:00 PM ET"
+          "Udinese v Frosinone: Both teams to score": "Fri Dec 11 \u00b7 2:45 PM ET",
+          "Elche v Sevilla: Elche to score": "Fri Dec 11 \u00b7 3:00 PM ET"
         },
         "odds": {
-          "Patrik Schick": -150
-        },
-        "units": 2
+          "Udinese v Frosinone: Both teams to score": -211,
+          "Elche v Sevilla: Elche to score": -250
+        }
       }
     ],
     "announced": {
-      "Main Man": [
-        "Patrik Schick"
+      "Final Tally": [
+        "Elche v Sevilla: Elche to score",
+        "Udinese v Frosinone: Both teams to score"
       ]
     },
     "abets": [
-      "|anytime goalscorer|Patrik Schick"
+      "totals||Elche v Sevilla: Elche to score,Udinese v Frosinone: Both teams to score"
     ],
-    "slate": "2026-12-10",
-    "hits": [
-      "a:Patrik Schick"
-    ],
+    "slate": "2026-12-11",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:14:14.971638+00:00"
+    "checked_at": "2026-12-11T01:24:14.060094+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -75,7 +78,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:14:15.204205+00:00"
+    "checked_at": "2026-12-11T01:24:14.408036+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "1a730d760d78b67bcb2fc67c1b121ec9b5505a4614f6d4d9f5bc111b4c02ee35",
@@ -108,6 +111,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:14:17.488381+00:00"
+    "checked_at": "2026-12-11T01:24:16.656966+00:00"
   }
 }
