@@ -3276,7 +3276,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-10": {}
+      "2026-12-10": {
+        "Red Clay": {
+          "legs": [
+            "Jalen Green"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jalen Green": -136
+          },
+          "bkey": "downtown|under 1.5 threes|Jalen Green",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-10",

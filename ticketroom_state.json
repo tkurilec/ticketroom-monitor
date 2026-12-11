@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:00:26.704180+00:00"
+    "checked_at": "2026-12-11T00:14:14.010716+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c7eae8c66f7f494d35e17221ec441e4b3f1737bf496c9088782978326ad2a1b8",
@@ -42,7 +42,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:00:28.189143+00:00"
+    "checked_at": "2026-12-11T00:14:14.971638+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -75,17 +75,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:00:29.915156+00:00"
+    "checked_at": "2026-12-11T00:14:15.204205+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "1a730d760d78b67bcb2fc67c1b121ec9b5505a4614f6d4d9f5bc111b4c02ee35",
+    "confirmed": [
+      {
+        "name": "Red Clay",
+        "legs": [
+          "Jalen Green"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Jalen Green": "Pelicans vs Nets \u00b7 Thu Dec 10 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Jalen Green": -136
+        }
+      }
+    ],
+    "announced": {
+      "Red Clay": [
+        "Jalen Green"
+      ]
+    },
+    "abets": [
+      "downtown|under 1.5 threes|Jalen Green"
+    ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T00:00:30.136091+00:00"
+    "checked_at": "2026-12-11T00:14:17.488381+00:00"
   }
 }
