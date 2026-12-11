@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T05:46:12.198968+00:00"
+    "checked_at": "2026-12-11T20:20:17.197011+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -42,10 +42,12 @@
       "totals||Elche v Sevilla: Elche to score,Udinese v Frosinone: Both teams to score"
     ],
     "slate": "2026-12-11",
-    "hits": [],
+    "hits": [
+      "t:Udinese v Frosinone: Both teams to score"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T05:46:17.532314+00:00"
+    "checked_at": "2026-12-11T20:20:17.919405+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -62,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T05:46:17.701513+00:00"
+    "checked_at": "2026-12-11T20:20:18.104596+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -107,6 +109,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T05:46:18.776747+00:00"
+    "checked_at": "2026-12-11T20:20:18.381506+00:00"
   }
 }
