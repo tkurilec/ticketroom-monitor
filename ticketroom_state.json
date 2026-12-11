@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T21:45:17.755964+00:00"
+    "checked_at": "2026-12-11T00:00:26.704180+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c7eae8c66f7f494d35e17221ec441e4b3f1737bf496c9088782978326ad2a1b8",
@@ -42,18 +42,40 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T21:45:19.332224+00:00"
+    "checked_at": "2026-12-11T00:00:28.189143+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
+    "confirmed": [
+      {
+        "name": "Tone Setter",
+        "legs": [
+          "Rhamondre Stevenson"
+        ],
+        "rr": false,
+        "info": {
+          "Rhamondre Stevenson": "Patriots vs Vikings \u00b7 Thu Dec 10 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Rhamondre Stevenson": 525
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      }
+    ],
+    "announced": {
+      "Tone Setter": [
+        "Rhamondre Stevenson"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Rhamondre Stevenson"
+    ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T21:45:19.585106+00:00"
+    "checked_at": "2026-12-11T00:00:29.915156+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,6 +86,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-10T21:45:20.170487+00:00"
+    "checked_at": "2026-12-11T00:00:30.136091+00:00"
   }
 }

@@ -2289,7 +2289,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-10": {}
+      "2026-12-10": {
+        "Tone Setter": {
+          "legs": [
+            "Rhamondre Stevenson"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Rhamondre Stevenson": 525
+          },
+          "bkey": "ftd|first touchdown scorer|Rhamondre Stevenson",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-24": {
