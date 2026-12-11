@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:58:13.772481+00:00"
+    "checked_at": "2026-12-11T02:40:17.244938+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:58:14.343198+00:00"
+    "checked_at": "2026-12-11T02:40:17.815747+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a87f080a473ad47796c1ad0f14d9329098d43f216aff119604f1a675c8ddafb4",
@@ -78,10 +78,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:58:14.825620+00:00"
+    "checked_at": "2026-12-11T02:40:18.132302+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "dff8769cb72dfebb694c788723d6a966ed5a63ab33356304a3d8e05f01381fc6",
+    "hash": "0774955c8d981661e637d9074fe6c7f4902b1bdb1d22b89538becbe0cada5a83",
     "confirmed": [
       {
         "name": "Brick and Mortar",
@@ -97,6 +97,21 @@
         "odds": {
           "Bennett Stirtz": 200
         }
+      },
+      {
+        "name": "Ice Breaker",
+        "legs": [
+          "Draymond Green"
+        ],
+        "rr": false,
+        "info": {
+          "Draymond Green": "Warriors vs Nuggets \u00b7 Thu Dec 10 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Draymond Green": 1200
+        },
+        "units": 0.6,
+        "group": "11"
       },
       {
         "name": "Red Clay",
@@ -120,16 +135,20 @@
       ],
       "Brick and Mortar": [
         "Bennett Stirtz"
+      ],
+      "Ice Breaker": [
+        "Draymond Green"
       ]
     },
     "abets": [
       "downtown|over 1.5 threes|Bennett Stirtz",
-      "downtown|under 1.5 threes|Jalen Green"
+      "downtown|under 1.5 threes|Jalen Green",
+      "|first basket|Draymond Green"
     ],
     "slate": "2026-12-10",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T01:58:18.895637+00:00"
+    "checked_at": "2026-12-11T02:40:21.290154+00:00"
   }
 }
