@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T19:08:11.671642+00:00"
+    "checked_at": "2026-12-12T20:35:13.346394+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "352b3265d7e4e596d2438e306012a2c4bea86f0a1661ab6c03d68d6dbecf598b",
@@ -103,13 +103,14 @@
     "slate": "2026-12-12",
     "hits": [
       "a:Sehrou Guirassy",
+      "a:Yassir Zabiri",
       "t:Borussia Dortmund v FC Augsburg: Both teams to score",
       "t:Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
       "t:SC Paderborn 07 v SV Elversberg: Both teams to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T19:08:14.617354+00:00"
+    "checked_at": "2026-12-12T20:35:16.846053+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -120,7 +121,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T19:08:14.745979+00:00"
+    "checked_at": "2026-12-12T20:35:17.017859+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -131,6 +132,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T19:08:15.078065+00:00"
+    "checked_at": "2026-12-12T20:35:17.172649+00:00"
   }
 }
