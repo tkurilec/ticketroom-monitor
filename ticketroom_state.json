@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T15:26:18.750283+00:00"
+    "checked_at": "2026-12-12T15:38:21.783614+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e4aa48068d96ca02724a1fc24f844b87a1c5dae4405ad0be1882f2847a047509",
@@ -85,11 +85,12 @@
     ],
     "slate": "2026-12-12",
     "hits": [
-      "a:Sehrou Guirassy"
+      "a:Sehrou Guirassy",
+      "t:Borussia Dortmund v FC Augsburg: Both teams to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T15:26:21.436376+00:00"
+    "checked_at": "2026-12-12T15:38:24.947590+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -100,7 +101,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T15:26:21.652748+00:00"
+    "checked_at": "2026-12-12T15:38:25.089467+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -111,6 +112,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T15:26:21.840838+00:00"
+    "checked_at": "2026-12-12T15:38:25.286503+00:00"
   }
 }
