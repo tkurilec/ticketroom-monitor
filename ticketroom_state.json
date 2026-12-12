@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T11:19:13.158635+00:00"
+    "checked_at": "2026-12-12T13:47:11.387322+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "b50c617886540b475f8f04bcd2fe9d25efe57bd1b164f43ac936a18f052cf8c9",
+    "hash": "e4aa48068d96ca02724a1fc24f844b87a1c5dae4405ad0be1882f2847a047509",
     "confirmed": [
+      {
+        "name": "Near Post",
+        "legs": [
+          "Dzenan Pejcinovic"
+        ],
+        "rr": false,
+        "info": {
+          "Dzenan Pejcinovic": "VfB Stuttgart vs 1. FC Union Berlin \u00b7 Sat Dec 12 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Dzenan Pejcinovic": 120
+        }
+      },
       {
         "name": "Scoreline Special",
         "legs": [
@@ -36,6 +49,19 @@
           "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": -230,
           "Borussia Dortmund v FC Augsburg: Both teams to score": -211
         }
+      },
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Sehrou Guirassy"
+        ],
+        "rr": false,
+        "info": {
+          "Sehrou Guirassy": "Borussia Dortmund vs FC Augsburg \u00b7 Sat Dec 12 \u00b7 9:30 AM ET"
+        },
+        "odds": {
+          "Sehrou Guirassy": -118
+        }
       }
     ],
     "announced": {
@@ -44,16 +70,24 @@
         "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
         "Manchester City v Chelsea: Chelsea under 1.5 goals",
         "SC Paderborn 07 v SV Elversberg: Both teams to score"
+      ],
+      "Near Post": [
+        "Dzenan Pejcinovic"
+      ],
+      "The Poacher": [
+        "Sehrou Guirassy"
       ]
     },
     "abets": [
-      "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score"
+      "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score",
+      "|anytime goalscorer|Dzenan Pejcinovic",
+      "|anytime goalscorer|Sehrou Guirassy"
     ],
     "slate": "2026-12-12",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T11:19:13.953128+00:00"
+    "checked_at": "2026-12-12T13:47:14.475419+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +98,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T11:19:14.440430+00:00"
+    "checked_at": "2026-12-12T13:47:14.678915+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +109,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T11:19:14.616439+00:00"
+    "checked_at": "2026-12-12T13:47:14.884964+00:00"
   }
 }

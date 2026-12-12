@@ -743,6 +743,34 @@
           "bkey": "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score",
           "result": null,
           "pl": null
+        },
+        "Near Post": {
+          "legs": [
+            "Dzenan Pejcinovic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Dzenan Pejcinovic": 120
+          },
+          "bkey": "|anytime goalscorer|Dzenan Pejcinovic",
+          "result": null,
+          "pl": null
+        },
+        "The Poacher": {
+          "legs": [
+            "Sehrou Guirassy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sehrou Guirassy": -118
+          },
+          "bkey": "|anytime goalscorer|Sehrou Guirassy",
+          "result": null,
+          "pl": null
         }
       }
     },
