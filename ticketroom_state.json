@@ -8,46 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T20:20:17.197011+00:00"
+    "checked_at": "2026-12-12T01:28:22.006095+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "84f4420e45baf89e1f92a8846753be3d8d08ec757b90edf6ea4f0341b8135d66",
+    "hash": "b50c617886540b475f8f04bcd2fe9d25efe57bd1b164f43ac936a18f052cf8c9",
     "confirmed": [
       {
-        "name": "Final Tally",
+        "name": "Scoreline Special",
         "legs": [
-          "Elche v Sevilla: Elche to score",
-          "Udinese v Frosinone: Both teams to score"
+          "Borussia Dortmund v FC Augsburg: Both teams to score",
+          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
+          "Manchester City v Chelsea: Chelsea under 1.5 goals",
+          "SC Paderborn 07 v SV Elversberg: Both teams to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Udinese v Frosinone: Both teams to score": "Fri Dec 11 \u00b7 2:45 PM ET",
-          "Elche v Sevilla: Elche to score": "Fri Dec 11 \u00b7 3:00 PM ET"
+          "SC Paderborn 07 v SV Elversberg: Both teams to score": "Sat Dec 12 \u00b7 9:30 AM ET",
+          "Manchester City v Chelsea: Chelsea under 1.5 goals": "Sat Dec 12 \u00b7 12:30 PM ET",
+          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": "Sat Dec 12 \u00b7 10:00 AM ET",
+          "Borussia Dortmund v FC Augsburg: Both teams to score": "Sat Dec 12 \u00b7 9:30 AM ET"
         },
         "odds": {
-          "Udinese v Frosinone: Both teams to score": -211,
-          "Elche v Sevilla: Elche to score": -250
+          "SC Paderborn 07 v SV Elversberg: Both teams to score": -225,
+          "Manchester City v Chelsea: Chelsea under 1.5 goals": -235,
+          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": -230,
+          "Borussia Dortmund v FC Augsburg: Both teams to score": -211
         }
       }
     ],
     "announced": {
-      "Final Tally": [
-        "Elche v Sevilla: Elche to score",
-        "Udinese v Frosinone: Both teams to score"
+      "Scoreline Special": [
+        "Borussia Dortmund v FC Augsburg: Both teams to score",
+        "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
+        "Manchester City v Chelsea: Chelsea under 1.5 goals",
+        "SC Paderborn 07 v SV Elversberg: Both teams to score"
       ]
     },
     "abets": [
-      "totals||Elche v Sevilla: Elche to score,Udinese v Frosinone: Both teams to score"
+      "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score"
     ],
-    "slate": "2026-12-11",
-    "hits": [
-      "t:Udinese v Frosinone: Both teams to score"
-    ],
+    "slate": "2026-12-12",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T20:20:17.919405+00:00"
+    "checked_at": "2026-12-12T01:28:24.435806+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +70,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T20:20:18.104596+00:00"
+    "checked_at": "2026-12-12T01:28:24.576667+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -109,6 +115,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-11T20:20:18.381506+00:00"
+    "checked_at": "2026-12-12T01:28:24.774681+00:00"
   }
 }
