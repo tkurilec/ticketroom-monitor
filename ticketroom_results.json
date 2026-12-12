@@ -771,6 +771,20 @@
           "bkey": "|anytime goalscorer|Sehrou Guirassy",
           "result": null,
           "pl": null
+        },
+        "The Nine": {
+          "legs": [
+            "Yassir Zabiri"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Yassir Zabiri": 125
+          },
+          "bkey": "|anytime goalscorer|Yassir Zabiri",
+          "result": null,
+          "pl": null
         }
       }
     },
