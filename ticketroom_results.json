@@ -2096,38 +2096,6 @@
       }
     },
     "NBA Board": {
-      "2026-11-24": {
-        "Win the Tip": {
-          "legs": [
-            "John Collins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "John Collins": 850
-          },
-          "bkey": "|first basket|John Collins",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Brick and Mortar": {
-          "legs": [
-            "Isaiah Joe"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Isaiah Joe": 132
-          },
-          "bkey": "downtown|over 2.5 threes|Isaiah Joe",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-27": {
         "Builder Grade": {
           "legs": [
@@ -3172,7 +3140,8 @@
           "pl": -1.0,
           "legs_hit": 0
         }
-      }
+      },
+      "2026-12-12": {}
     }
   },
   "recap_sent": "2026-12-11",

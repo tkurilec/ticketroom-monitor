@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T01:28:22.006095+00:00"
+    "checked_at": "2026-12-12T11:07:10.871220+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b50c617886540b475f8f04bcd2fe9d25efe57bd1b164f43ac936a18f052cf8c9",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T01:28:24.435806+00:00"
+    "checked_at": "2026-12-12T11:07:11.985829+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -70,51 +70,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T01:28:24.576667+00:00"
+    "checked_at": "2026-12-12T11:07:12.178900+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Red Clay": [
-        "Jalen Green"
-      ],
-      "Brick and Mortar": [
-        "Bennett Stirtz"
-      ],
-      "Ice Breaker": [
-        "Draymond Green"
-      ],
-      "Cornerstone": [
-        "Ziaire Williams"
-      ],
-      "First Touch": [
-        "De'Andre Hunter"
-      ],
-      "Lead the Break": [
-        "Domantas Sabonis"
-      ],
-      "Wet Cement": [
-        "Bones Hyland"
-      ]
-    },
-    "abets": [
-      "downtown|over 1.5 threes|Bennett Stirtz",
-      "downtown|under 1.5 threes|Jalen Green",
-      "downtown|under 1.5 threes|Ziaire Williams",
-      "downtown|under 2.5 threes|Bones Hyland",
-      "|first basket|De'Andre Hunter",
-      "|first basket|Domantas Sabonis",
-      "|first basket|Draymond Green"
-    ],
-    "slate": "2026-12-10",
-    "hits": [
-      "a:De'Andre Hunter",
-      "dt:Bennett Stirtz",
-      "dt:Ziaire Williams"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-12",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T01:28:24.774681+00:00"
+    "checked_at": "2026-12-12T11:07:12.492964+00:00"
   }
 }
