@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T13:47:11.387322+00:00"
+    "checked_at": "2026-12-12T15:26:18.750283+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e4aa48068d96ca02724a1fc24f844b87a1c5dae4405ad0be1882f2847a047509",
@@ -84,10 +84,12 @@
       "|anytime goalscorer|Sehrou Guirassy"
     ],
     "slate": "2026-12-12",
-    "hits": [],
+    "hits": [
+      "a:Sehrou Guirassy"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T13:47:14.475419+00:00"
+    "checked_at": "2026-12-12T15:26:21.436376+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -98,7 +100,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T13:47:14.678915+00:00"
+    "checked_at": "2026-12-12T15:26:21.652748+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -109,6 +111,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T13:47:14.884964+00:00"
+    "checked_at": "2026-12-12T15:26:21.840838+00:00"
   }
 }
