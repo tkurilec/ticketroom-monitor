@@ -2957,7 +2957,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-12": {}
+      "2026-12-12": {
+        "First Touch": {
+          "legs": [
+            "Kel'el Ware"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Kel'el Ware": 950
+          },
+          "bkey": "|first basket|Kel'el Ware",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-12",

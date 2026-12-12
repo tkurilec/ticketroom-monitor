@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T20:35:13.346394+00:00"
+    "checked_at": "2026-12-12T21:40:22.933416+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "352b3265d7e4e596d2438e306012a2c4bea86f0a1661ab6c03d68d6dbecf598b",
@@ -110,7 +110,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T20:35:16.846053+00:00"
+    "checked_at": "2026-12-12T21:40:24.615629+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -121,17 +121,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T20:35:17.017859+00:00"
+    "checked_at": "2026-12-12T21:40:24.776664+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "de753787e8f44e4b70135469d3a5b77574382211de7f96db23b785d4b476bae7",
+    "confirmed": [
+      {
+        "name": "First Touch",
+        "legs": [
+          "Kel'el Ware"
+        ],
+        "rr": false,
+        "info": {
+          "Kel'el Ware": "Bucks vs Grizzlies \u00b7 Sat Dec 12 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Kel'el Ware": 950
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "First Touch": [
+        "Kel'el Ware"
+      ]
+    },
+    "abets": [
+      "|first basket|Kel'el Ware"
+    ],
     "slate": "2026-12-12",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-12T20:35:17.172649+00:00"
+    "checked_at": "2026-12-12T21:40:26.129846+00:00"
   }
 }
