@@ -1852,7 +1852,148 @@
           "legs_hit": 0
         }
       },
-      "2026-12-13": {}
+      "2026-12-13": {
+        "Bell Cow": {
+          "legs": [
+            "D'Andre Swift"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "D'Andre Swift": -120
+          },
+          "bkey": "|anytime touchdown|D'Andre Swift",
+          "result": null,
+          "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Sam LaPorta"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sam LaPorta": 175
+          },
+          "bkey": "|anytime touchdown|Sam LaPorta",
+          "result": null,
+          "pl": null
+        },
+        "Hard Count": {
+          "legs": [
+            "Pat Bryant"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Pat Bryant": 360
+          },
+          "bkey": "|anytime touchdown|Pat Bryant",
+          "result": null,
+          "pl": null
+        },
+        "Hurry Up": {
+          "legs": [
+            "RJ Harvey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "RJ Harvey": 325
+          },
+          "bkey": "|anytime touchdown|RJ Harvey",
+          "result": null,
+          "pl": null
+        },
+        "Inside the Ten": {
+          "legs": [
+            "Samaje Perine"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Samaje Perine": 257
+          },
+          "bkey": "|anytime touchdown|Samaje Perine",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "Chase Brown"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chase Brown": 185
+          },
+          "bkey": "|anytime touchdown|Chase Brown",
+          "result": null,
+          "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Rashee Rice"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Rashee Rice": 220
+          },
+          "bkey": "|anytime touchdown|Rashee Rice",
+          "result": null,
+          "pl": null
+        },
+        "The Opening Act": {
+          "legs": [
+            "Jahmyr Gibbs"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jahmyr Gibbs": 224
+          },
+          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
+          "result": null,
+          "pl": null
+        },
+        "The Sneak": {
+          "legs": [
+            "Tyler Warren"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tyler Warren": 310
+          },
+          "bkey": "|anytime touchdown|Tyler Warren",
+          "result": null,
+          "pl": null
+        },
+        "Two Minute Drill": {
+          "legs": [
+            "Emmett Johnson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Emmett Johnson": 400
+          },
+          "bkey": "|anytime touchdown|Emmett Johnson",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-28": {

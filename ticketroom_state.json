@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T15:32:11.870928+00:00"
+    "checked_at": "2026-12-13T16:45:16.134403+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c2249a531e81d6525214091d8d941018a318665f3fdb4122df18c713375cedbb",
@@ -55,18 +55,193 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T15:32:12.967014+00:00"
+    "checked_at": "2026-12-13T16:45:16.779422+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "de169ed188d44f10e08201796455186d96bb364efabc777b64940655fc73cfd7",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "D'Andre Swift"
+        ],
+        "rr": false,
+        "info": {
+          "D'Andre Swift": "Bears vs Dolphins \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "D'Andre Swift": -120
+        }
+      },
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Sam LaPorta"
+        ],
+        "rr": false,
+        "info": {
+          "Sam LaPorta": "Lions vs Titans \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Sam LaPorta": 175
+        }
+      },
+      {
+        "name": "Hard Count",
+        "legs": [
+          "Pat Bryant"
+        ],
+        "rr": false,
+        "info": {
+          "Pat Bryant": "Broncos vs Jets \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Pat Bryant": 360
+        }
+      },
+      {
+        "name": "Hurry Up",
+        "legs": [
+          "RJ Harvey"
+        ],
+        "rr": false,
+        "info": {
+          "RJ Harvey": "Broncos vs Jets \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "RJ Harvey": 325
+        }
+      },
+      {
+        "name": "Inside the Ten",
+        "legs": [
+          "Samaje Perine"
+        ],
+        "rr": false,
+        "info": {
+          "Samaje Perine": "Bengals vs Chiefs \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Samaje Perine": 257
+        }
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "Chase Brown"
+        ],
+        "rr": false,
+        "info": {
+          "Chase Brown": "Bengals vs Chiefs \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Chase Brown": 185
+        }
+      },
+      {
+        "name": "The Checkdown",
+        "legs": [
+          "Rashee Rice"
+        ],
+        "rr": false,
+        "info": {
+          "Rashee Rice": "Chiefs vs Bengals \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Rashee Rice": 220
+        }
+      },
+      {
+        "name": "The Opening Act",
+        "legs": [
+          "Jahmyr Gibbs"
+        ],
+        "rr": false,
+        "info": {
+          "Jahmyr Gibbs": "Lions vs Titans \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jahmyr Gibbs": 224
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "The Sneak",
+        "legs": [
+          "Tyler Warren"
+        ],
+        "rr": false,
+        "info": {
+          "Tyler Warren": "Colts vs Eagles \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Tyler Warren": 310
+        }
+      },
+      {
+        "name": "Two Minute Drill",
+        "legs": [
+          "Emmett Johnson"
+        ],
+        "rr": false,
+        "info": {
+          "Emmett Johnson": "Chiefs vs Bengals \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Emmett Johnson": 400
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "D'Andre Swift"
+      ],
+      "Goal Line Back": [
+        "Sam LaPorta"
+      ],
+      "Hard Count": [
+        "Pat Bryant"
+      ],
+      "Hurry Up": [
+        "RJ Harvey"
+      ],
+      "Inside the Ten": [
+        "Samaje Perine"
+      ],
+      "Red Zone Target": [
+        "Chase Brown"
+      ],
+      "The Checkdown": [
+        "Rashee Rice"
+      ],
+      "The Opening Act": [
+        "Jahmyr Gibbs"
+      ],
+      "The Sneak": [
+        "Tyler Warren"
+      ],
+      "Two Minute Drill": [
+        "Emmett Johnson"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Jahmyr Gibbs",
+      "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|D'Andre Swift",
+      "|anytime touchdown|Emmett Johnson",
+      "|anytime touchdown|Pat Bryant",
+      "|anytime touchdown|RJ Harvey",
+      "|anytime touchdown|Rashee Rice",
+      "|anytime touchdown|Sam LaPorta",
+      "|anytime touchdown|Samaje Perine",
+      "|anytime touchdown|Tyler Warren"
+    ],
     "slate": "2026-12-13",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T15:32:13.124190+00:00"
+    "checked_at": "2026-12-13T16:45:18.576458+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -77,6 +252,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T15:32:13.315959+00:00"
+    "checked_at": "2026-12-13T16:45:19.271946+00:00"
   }
 }
