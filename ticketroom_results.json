@@ -1968,18 +1968,18 @@
         },
         "The Opening Act": {
           "legs": [
-            "Jahmyr Gibbs"
+            "Chuba Hubbard"
           ],
           "kind": "ftd",
           "rr": false,
           "units": null,
           "odds": {
-            "Jahmyr Gibbs": 224
+            "Chuba Hubbard": 350
           },
-          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
+          "bkey": "ftd|first touchdown scorer|Chuba Hubbard",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "The Sneak": {
           "legs": [
