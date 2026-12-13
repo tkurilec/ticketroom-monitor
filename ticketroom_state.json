@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:26:12.931496+00:00"
+    "checked_at": "2026-12-13T18:37:09.731566+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -90,7 +90,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:26:14.753171+00:00"
+    "checked_at": "2026-12-13T18:37:11.537335+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "cd5544b26ab2856f45217c5e9af1504107b69b64fa0b4a3fa65ec0c183593a31",
@@ -261,10 +261,12 @@
       "|anytime touchdown|Tyler Warren"
     ],
     "slate": "2026-12-13",
-    "hits": [],
+    "hits": [
+      "a:Pat Bryant"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:26:15.399580+00:00"
+    "checked_at": "2026-12-13T18:37:12.487694+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -275,6 +277,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:26:15.722707+00:00"
+    "checked_at": "2026-12-13T18:37:13.082440+00:00"
   }
 }
