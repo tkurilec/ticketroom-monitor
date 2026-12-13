@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T19:50:15.585703+00:00"
+    "checked_at": "2026-12-13T20:06:22.000910+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -90,7 +90,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T19:50:17.909346+00:00"
+    "checked_at": "2026-12-13T20:06:25.762063+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e4053f6bb5e49b1584f58be8fc68e35b4e9b8c7f72251d6c510e1cca7ee07ba0",
@@ -279,11 +279,12 @@
     ],
     "slate": "2026-12-13",
     "hits": [
+      "a:Chase Brown",
       "a:Pat Bryant"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T19:50:20.682004+00:00"
+    "checked_at": "2026-12-13T20:06:27.445596+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "5f9e0976ad72c3f8020e119a9420f50367ff615edcfbb371aec543f679404269",
@@ -316,6 +317,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T19:50:20.950277+00:00"
+    "checked_at": "2026-12-13T20:06:27.602602+00:00"
   }
 }
