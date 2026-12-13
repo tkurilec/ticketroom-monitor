@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:40:21.065244+00:00"
+    "checked_at": "2026-12-13T00:56:11.913680+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "352b3265d7e4e596d2438e306012a2c4bea86f0a1661ab6c03d68d6dbecf598b",
@@ -110,7 +110,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:40:24.713394+00:00"
+    "checked_at": "2026-12-13T00:56:14.798536+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -121,10 +121,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:40:25.076968+00:00"
+    "checked_at": "2026-12-13T00:56:15.083485+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "6a9a8962eb3bbeeda1868311f6728a0a79b607ec2a52d1803c74c78c99c6d1e8",
+    "hash": "7b875155d3994ff7f266be7b2e158063884ce5a2c4f7b5d01bedf2b5a388eae2",
     "confirmed": [
       {
         "name": "First Touch",
@@ -142,7 +142,22 @@
         "group": "1"
       },
       {
-        "name": "Two Points",
+        "name": "Skyline",
+        "legs": [
+          "Meleek Thomas"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Meleek Thomas": "Cavaliers vs Warriors \u00b7 Sat Dec 12 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Meleek Thomas": 164
+        }
+      },
+      {
+        "name": "The Starter",
         "legs": [
           "Meleek Thomas"
         ],
@@ -153,7 +168,22 @@
         "odds": {
           "Meleek Thomas": 950
         },
-        "units": 0.6,
+        "units": 0.3,
+        "group": "4"
+      },
+      {
+        "name": "Two Points",
+        "legs": [
+          "Charles Bassey"
+        ],
+        "rr": false,
+        "info": {
+          "Charles Bassey": "Warriors vs Cavaliers \u00b7 Sat Dec 12 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Charles Bassey": 1100
+        },
+        "units": 0.3,
         "group": "4"
       }
     ],
@@ -162,10 +192,18 @@
         "Kel'el Ware"
       ],
       "Two Points": [
+        "Charles Bassey"
+      ],
+      "Skyline": [
+        "Meleek Thomas"
+      ],
+      "The Starter": [
         "Meleek Thomas"
       ]
     },
     "abets": [
+      "downtown|over 2.5 threes|Meleek Thomas",
+      "|first basket|Charles Bassey",
       "|first basket|Kel'el Ware",
       "|first basket|Meleek Thomas"
     ],
@@ -173,6 +211,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:40:27.049180+00:00"
+    "checked_at": "2026-12-13T00:56:17.548342+00:00"
   }
 }
