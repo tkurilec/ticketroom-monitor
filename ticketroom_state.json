@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T01:31:13.796670+00:00"
+    "checked_at": "2026-12-13T02:23:12.328990+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "af695948a8948c09dd3537880dafd8d58d8f063ecfcb13e7b1b296dacfdb4aea",
@@ -136,6 +136,7 @@
     ],
     "slate": "2026-12-12",
     "hits": [
+      "a:Brian White",
       "a:Sehrou Guirassy",
       "a:Yassir Zabiri",
       "t:Borussia Dortmund v FC Augsburg: Both teams to score",
@@ -144,7 +145,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T01:31:19.214393+00:00"
+    "checked_at": "2026-12-13T02:23:17.408188+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -155,7 +156,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T01:31:19.385811+00:00"
+    "checked_at": "2026-12-13T02:23:17.574477+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7b875155d3994ff7f266be7b2e158063884ce5a2c4f7b5d01bedf2b5a388eae2",
@@ -245,6 +246,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T01:31:20.767374+00:00"
+    "checked_at": "2026-12-13T02:23:19.627029+00:00"
   }
 }
