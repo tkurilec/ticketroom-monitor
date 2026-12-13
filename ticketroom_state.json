@@ -8,11 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:45:16.134403+00:00"
+    "checked_at": "2026-12-13T16:46:12.381025+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c2249a531e81d6525214091d8d941018a318665f3fdb4122df18c713375cedbb",
+    "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
     "confirmed": [
+      {
+        "name": "Heavy Boot",
+        "legs": [
+          "Orri Oskarsson"
+        ],
+        "rr": false,
+        "info": {
+          "Orri Oskarsson": "Real Sociedad vs Getafe \u00b7 Sun Dec 13 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Orri Oskarsson": 125
+        },
+        "units": 2
+      },
+      {
+        "name": "Six-Yard Box",
+        "legs": [
+          "Orri Oskarsson"
+        ],
+        "rr": false,
+        "info": {
+          "Orri Oskarsson": "Real Sociedad vs Getafe \u00b7 Sun Dec 13 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Orri Oskarsson": 125
+        }
+      },
       {
         "name": "The Ninety",
         "legs": [
@@ -44,10 +71,17 @@
         "Coventry City v Aston Villa: Coventry City under 1.5 goals",
         "Crystal Palace v Manchester United: Both teams to score",
         "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
+      ],
+      "Heavy Boot": [
+        "Orri Oskarsson"
+      ],
+      "Six-Yard Box": [
+        "Orri Oskarsson"
       ]
     },
     "abets": [
-      "totals||Brighton & Hove Albion v Everton: Everton to score,Coventry City v Aston Villa: Coventry City under 1.5 goals,Crystal Palace v Manchester United: Both teams to score,Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
+      "totals||Brighton & Hove Albion v Everton: Everton to score,Coventry City v Aston Villa: Coventry City under 1.5 goals,Crystal Palace v Manchester United: Both teams to score,Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals",
+      "|anytime goalscorer|Orri Oskarsson"
     ],
     "slate": "2026-12-13",
     "hits": [
@@ -55,7 +89,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:45:16.779422+00:00"
+    "checked_at": "2026-12-13T16:46:15.486371+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "de169ed188d44f10e08201796455186d96bb364efabc777b64940655fc73cfd7",
@@ -241,7 +275,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:45:18.576458+00:00"
+    "checked_at": "2026-12-13T16:46:15.770291+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -252,6 +286,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:45:19.271946+00:00"
+    "checked_at": "2026-12-13T16:46:15.959058+00:00"
   }
 }
