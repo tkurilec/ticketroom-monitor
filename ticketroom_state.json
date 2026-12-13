@@ -8,144 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T02:40:15.759191+00:00"
+    "checked_at": "2026-12-13T04:45:16.277711+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "af695948a8948c09dd3537880dafd8d58d8f063ecfcb13e7b1b296dacfdb4aea",
+    "hash": "c2249a531e81d6525214091d8d941018a318665f3fdb4122df18c713375cedbb",
     "confirmed": [
       {
-        "name": "Back Post",
+        "name": "The Ninety",
         "legs": [
-          "Brian White"
-        ],
-        "rr": false,
-        "info": {
-          "Brian White": "Vancouver Whitecaps vs St. Louis CITY SC \u00b7 Sat Dec 12 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Brian White": 110
-        }
-      },
-      {
-        "name": "Go-To Man",
-        "legs": [
-          "Brian White"
-        ],
-        "rr": false,
-        "info": {
-          "Brian White": "Vancouver Whitecaps vs St. Louis CITY SC \u00b7 Sat Dec 12 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Brian White": 110
-        },
-        "units": 2
-      },
-      {
-        "name": "Near Post",
-        "legs": [
-          "Dzenan Pejcinovic"
-        ],
-        "rr": false,
-        "info": {
-          "Dzenan Pejcinovic": "VfB Stuttgart vs 1. FC Union Berlin \u00b7 Sat Dec 12 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Dzenan Pejcinovic": 120
-        }
-      },
-      {
-        "name": "Scoreline Special",
-        "legs": [
-          "Borussia Dortmund v FC Augsburg: Both teams to score",
-          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
-          "Manchester City v Chelsea: Chelsea under 1.5 goals",
-          "SC Paderborn 07 v SV Elversberg: Both teams to score"
+          "Brighton & Hove Albion v Everton: Everton to score",
+          "Coventry City v Aston Villa: Coventry City under 1.5 goals",
+          "Crystal Palace v Manchester United: Both teams to score",
+          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "SC Paderborn 07 v SV Elversberg: Both teams to score": "Sat Dec 12 \u00b7 9:30 AM ET",
-          "Manchester City v Chelsea: Chelsea under 1.5 goals": "Sat Dec 12 \u00b7 12:30 PM ET",
-          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": "Sat Dec 12 \u00b7 10:00 AM ET",
-          "Borussia Dortmund v FC Augsburg: Both teams to score": "Sat Dec 12 \u00b7 9:30 AM ET"
+          "Brighton & Hove Albion v Everton: Everton to score": "Sun Dec 13 \u00b7 9:00 AM ET",
+          "Crystal Palace v Manchester United: Both teams to score": "Sun Dec 13 \u00b7 2:00 PM ET",
+          "Coventry City v Aston Villa: Coventry City under 1.5 goals": "Sun Dec 13 \u00b7 11:30 AM ET",
+          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals": "Sun Dec 13 \u00b7 1:30 PM ET"
         },
         "odds": {
-          "SC Paderborn 07 v SV Elversberg: Both teams to score": -225,
-          "Manchester City v Chelsea: Chelsea under 1.5 goals": -235,
-          "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": -230,
-          "Borussia Dortmund v FC Augsburg: Both teams to score": -211
-        }
-      },
-      {
-        "name": "The Nine",
-        "legs": [
-          "Yassir Zabiri"
-        ],
-        "rr": false,
-        "info": {
-          "Yassir Zabiri": "Racing Santander vs Real Betis \u00b7 Sat Dec 12 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Yassir Zabiri": 125
-        }
-      },
-      {
-        "name": "The Poacher",
-        "legs": [
-          "Sehrou Guirassy"
-        ],
-        "rr": false,
-        "info": {
-          "Sehrou Guirassy": "Borussia Dortmund vs FC Augsburg \u00b7 Sat Dec 12 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Sehrou Guirassy": -118
+          "Brighton & Hove Albion v Everton: Everton to score": -226,
+          "Crystal Palace v Manchester United: Both teams to score": -214,
+          "Coventry City v Aston Villa: Coventry City under 1.5 goals": -220,
+          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals": -205
         }
       }
     ],
     "announced": {
-      "Scoreline Special": [
-        "Borussia Dortmund v FC Augsburg: Both teams to score",
-        "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
-        "Manchester City v Chelsea: Chelsea under 1.5 goals",
-        "SC Paderborn 07 v SV Elversberg: Both teams to score"
-      ],
-      "Near Post": [
-        "Dzenan Pejcinovic"
-      ],
-      "The Poacher": [
-        "Sehrou Guirassy"
-      ],
-      "The Nine": [
-        "Yassir Zabiri"
-      ],
-      "Back Post": [
-        "Brian White"
-      ],
-      "Go-To Man": [
-        "Brian White"
+      "The Ninety": [
+        "Brighton & Hove Albion v Everton: Everton to score",
+        "Coventry City v Aston Villa: Coventry City under 1.5 goals",
+        "Crystal Palace v Manchester United: Both teams to score",
+        "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
       ]
     },
     "abets": [
-      "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score",
-      "|anytime goalscorer|Brian White",
-      "|anytime goalscorer|Dzenan Pejcinovic",
-      "|anytime goalscorer|Sehrou Guirassy",
-      "|anytime goalscorer|Yassir Zabiri"
+      "totals||Brighton & Hove Albion v Everton: Everton to score,Coventry City v Aston Villa: Coventry City under 1.5 goals,Crystal Palace v Manchester United: Both teams to score,Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
     ],
-    "slate": "2026-12-12",
-    "hits": [
-      "a:Brian White",
-      "a:Sehrou Guirassy",
-      "a:Yassir Zabiri",
-      "t:Borussia Dortmund v FC Augsburg: Both teams to score",
-      "t:Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
-      "t:SC Paderborn 07 v SV Elversberg: Both teams to score"
-    ],
+    "slate": "2026-12-13",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T02:40:17.855476+00:00"
+    "checked_at": "2026-12-13T04:45:18.587607+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -156,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T02:40:18.035578+00:00"
+    "checked_at": "2026-12-13T04:45:18.766775+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "2bdaf1d82a46bb0064815cab83d76e5dc34095f734c69e6577a5f7f027d2dddc",
@@ -265,6 +173,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T02:40:20.431107+00:00"
+    "checked_at": "2026-12-13T04:45:20.207743+00:00"
   }
 }
