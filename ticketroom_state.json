@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:37:09.731566+00:00"
+    "checked_at": "2026-12-13T19:46:14.276380+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -90,7 +90,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:37:11.537335+00:00"
+    "checked_at": "2026-12-13T19:46:17.397814+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "cd5544b26ab2856f45217c5e9af1504107b69b64fa0b4a3fa65ec0c183593a31",
@@ -266,17 +266,39 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:37:12.487694+00:00"
+    "checked_at": "2026-12-13T19:46:18.327323+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "5f9e0976ad72c3f8020e119a9420f50367ff615edcfbb371aec543f679404269",
+    "confirmed": [
+      {
+        "name": "Two Points",
+        "legs": [
+          "Ron Harper Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Ron Harper Jr.": "Celtics vs Nets \u00b7 Sun Dec 13 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Ron Harper Jr.": 1000
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "Two Points": [
+        "Ron Harper Jr."
+      ]
+    },
+    "abets": [
+      "|first basket|Ron Harper Jr."
+    ],
     "slate": "2026-12-13",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T18:37:13.082440+00:00"
+    "checked_at": "2026-12-13T19:46:19.992682+00:00"
   }
 }
