@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:46:12.381025+00:00"
+    "checked_at": "2026-12-13T16:56:12.020604+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -89,24 +89,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:46:15.486371+00:00"
+    "checked_at": "2026-12-13T16:56:13.045508+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "de169ed188d44f10e08201796455186d96bb364efabc777b64940655fc73cfd7",
+    "hash": "cd5544b26ab2856f45217c5e9af1504107b69b64fa0b4a3fa65ec0c183593a31",
     "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "D'Andre Swift"
-        ],
-        "rr": false,
-        "info": {
-          "D'Andre Swift": "Bears vs Dolphins \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "D'Andre Swift": -120
-        }
-      },
       {
         "name": "Goal Line Back",
         "legs": [
@@ -188,14 +175,14 @@
       {
         "name": "The Opening Act",
         "legs": [
-          "Jahmyr Gibbs"
+          "Chuba Hubbard"
         ],
         "rr": false,
         "info": {
-          "Jahmyr Gibbs": "Lions vs Titans \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
+          "Chuba Hubbard": "Panthers vs Saints \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
         },
         "odds": {
-          "Jahmyr Gibbs": 224
+          "Chuba Hubbard": 350
         },
         "market": "first touchdown scorer",
         "kind": "ftd"
@@ -250,7 +237,7 @@
         "Rashee Rice"
       ],
       "The Opening Act": [
-        "Jahmyr Gibbs"
+        "Chuba Hubbard"
       ],
       "The Sneak": [
         "Tyler Warren"
@@ -260,6 +247,7 @@
       ]
     },
     "abets": [
+      "ftd|first touchdown scorer|Chuba Hubbard",
       "ftd|first touchdown scorer|Jahmyr Gibbs",
       "|anytime touchdown|Chase Brown",
       "|anytime touchdown|D'Andre Swift",
@@ -275,7 +263,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:46:15.770291+00:00"
+    "checked_at": "2026-12-13T16:56:14.546320+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -286,6 +274,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T16:46:15.959058+00:00"
+    "checked_at": "2026-12-13T16:56:14.766085+00:00"
   }
 }

@@ -1879,7 +1879,8 @@
           },
           "bkey": "|anytime touchdown|D'Andre Swift",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         },
         "Goal Line Back": {
           "legs": [
@@ -1977,7 +1978,8 @@
           },
           "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         },
         "The Sneak": {
           "legs": [
