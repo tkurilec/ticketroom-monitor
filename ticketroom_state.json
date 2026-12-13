@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T05:00:21.460664+00:00"
+    "checked_at": "2026-12-13T11:10:24.528366+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c2249a531e81d6525214091d8d941018a318665f3fdb4122df18c713375cedbb",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T05:00:22.018983+00:00"
+    "checked_at": "2026-12-13T11:10:25.705116+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,39 +64,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T05:00:22.185201+00:00"
+    "checked_at": "2026-12-13T11:10:25.829127+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Touch": [
-        "Kel'el Ware"
-      ],
-      "Two Points": [
-        "Charles Bassey"
-      ],
-      "Skyline": [
-        "Meleek Thomas"
-      ],
-      "The Starter": [
-        "Meleek Thomas"
-      ],
-      "Opening Set": [
-        "Onyeka Okongwu"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Meleek Thomas",
-      "|first basket|Charles Bassey",
-      "|first basket|Kel'el Ware",
-      "|first basket|Meleek Thomas",
-      "|first basket|Onyeka Okongwu"
-    ],
-    "slate": "2026-12-12",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-13",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T05:00:23.052907+00:00"
+    "checked_at": "2026-12-13T11:10:26.106154+00:00"
   }
 }

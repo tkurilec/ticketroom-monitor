@@ -1855,188 +1855,6 @@
       "2026-12-13": {}
     },
     "NBA Board": {
-      "2026-11-27": {
-        "Builder Grade": {
-          "legs": [
-            "Bobby Portis Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bobby Portis Jr.": 200
-          },
-          "bkey": "downtown|over 1.5 threes|Bobby Portis Jr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Under Construction": {
-          "legs": [
-            "Mikal Bridges"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Mikal Bridges": -104
-          },
-          "bkey": "downtown|under 1.5 threes|Mikal Bridges",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Break the Seal": {
-          "legs": [
-            "Day'Ron Sharpe"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "Day'Ron Sharpe": 1200
-          },
-          "bkey": "|first basket|Day'Ron Sharpe",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        },
-        "First Points": {
-          "legs": [
-            "Jakob Poeltl"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.4,
-          "odds": {
-            "Jakob Poeltl": 750
-          },
-          "bkey": "|first basket|Jakob Poeltl",
-          "result": "lost",
-          "pl": -0.4,
-          "legs_hit": 0
-        },
-        "The Opener": {
-          "legs": [
-            "Myles Turner"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Myles Turner": 1000
-          },
-          "bkey": "|first basket|Myles Turner",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Tip Drill": {
-          "legs": [
-            "Kyle Kuzma"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Kyle Kuzma": 1200
-          },
-          "bkey": "|first basket|Kyle Kuzma",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Cinder Block": {
-          "legs": [
-            "Egor Demin"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Egor Demin": 124
-          },
-          "bkey": "downtown|under 1.5 threes|Egor Demin",
-          "result": "won",
-          "pl": 1.2400000000000002,
-          "legs_hit": 1
-        },
-        "Load-Bearing Wall": {
-          "legs": [
-            "Luguentz Dort"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Luguentz Dort": 124
-          },
-          "bkey": "downtown|under 1.5 threes|Luguentz Dort",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Clay": {
-          "legs": [
-            "LaMelo Ball"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "LaMelo Ball": -160
-          },
-          "bkey": "downtown|under 3.5 threes|LaMelo Ball",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Front Rim": {
-          "legs": [
-            "Cooper Flagg"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Cooper Flagg": 102
-          },
-          "bkey": "downtown|under 1.5 threes|Cooper Flagg",
-          "result": "won",
-          "pl": 1.02,
-          "legs_hit": 1
-        },
-        "Mortar Mix": {
-          "legs": [
-            "Kyrie Irving"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kyrie Irving": 140
-          },
-          "bkey": "downtown|under 2.5 threes|Kyrie Irving",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Open Floor": {
-          "legs": [
-            "Matisse Thybulle"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Matisse Thybulle": 2200
-          },
-          "bkey": "|first basket|Matisse Thybulle",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-11-28": {
         "Brick by Brick": {
           "legs": [
@@ -2912,8 +2730,9 @@
             "Kel'el Ware": 950
           },
           "bkey": "|first basket|Kel'el Ware",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Two Points": {
           "legs": [
@@ -2926,8 +2745,9 @@
             "Meleek Thomas": 950
           },
           "bkey": "|first basket|Meleek Thomas",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Skyline": {
           "legs": [
@@ -2940,8 +2760,9 @@
             "Meleek Thomas": 164
           },
           "bkey": "downtown|over 2.5 threes|Meleek Thomas",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Opening Set": {
           "legs": [
@@ -2954,10 +2775,12 @@
             "Onyeka Okongwu": 1000
           },
           "bkey": "|first basket|Onyeka Okongwu",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-13": {}
     }
   },
   "recap_sent": "2026-12-12",
