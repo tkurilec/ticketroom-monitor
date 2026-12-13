@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:11:02.311291+00:00"
+    "checked_at": "2026-12-13T20:13:21.277774+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -90,7 +90,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:11:04.092479+00:00"
+    "checked_at": "2026-12-13T20:13:23.076170+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "7250258caa297c2c68571846760d914e93c4da487097b97521d40b152c12509f",
@@ -301,7 +301,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:11:06.243524+00:00"
+    "checked_at": "2026-12-13T20:13:23.865493+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "316abdc27119e13c4bdc57ae86f4865ed967342635dffb32e24cad2aab0d8dd4",
@@ -350,9 +350,11 @@
       "|first basket|Ron Harper Jr."
     ],
     "slate": "2026-12-13",
-    "hits": [],
+    "hits": [
+      "a:Ron Harper Jr."
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:11:07.749483+00:00"
+    "checked_at": "2026-12-13T20:13:24.563723+00:00"
   }
 }
