@@ -3013,6 +3013,20 @@
           "bkey": "downtown|over 2.5 threes|Meleek Thomas",
           "result": null,
           "pl": null
+        },
+        "Opening Set": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Onyeka Okongwu": 1000
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
         }
       }
     }
