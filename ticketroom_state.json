@@ -8,11 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:56:11.913680+00:00"
+    "checked_at": "2026-12-13T01:31:13.796670+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "352b3265d7e4e596d2438e306012a2c4bea86f0a1661ab6c03d68d6dbecf598b",
+    "hash": "af695948a8948c09dd3537880dafd8d58d8f063ecfcb13e7b1b296dacfdb4aea",
     "confirmed": [
+      {
+        "name": "Back Post",
+        "legs": [
+          "Brian White"
+        ],
+        "rr": false,
+        "info": {
+          "Brian White": "Vancouver Whitecaps vs St. Louis CITY SC \u00b7 Sat Dec 12 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Brian White": 110
+        }
+      },
+      {
+        "name": "Go-To Man",
+        "legs": [
+          "Brian White"
+        ],
+        "rr": false,
+        "info": {
+          "Brian White": "Vancouver Whitecaps vs St. Louis CITY SC \u00b7 Sat Dec 12 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Brian White": 110
+        },
+        "units": 2
+      },
       {
         "name": "Near Post",
         "legs": [
@@ -92,10 +119,17 @@
       ],
       "The Nine": [
         "Yassir Zabiri"
+      ],
+      "Back Post": [
+        "Brian White"
+      ],
+      "Go-To Man": [
+        "Brian White"
       ]
     },
     "abets": [
       "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score",
+      "|anytime goalscorer|Brian White",
       "|anytime goalscorer|Dzenan Pejcinovic",
       "|anytime goalscorer|Sehrou Guirassy",
       "|anytime goalscorer|Yassir Zabiri"
@@ -110,7 +144,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:56:14.798536+00:00"
+    "checked_at": "2026-12-13T01:31:19.214393+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -121,7 +155,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:56:15.083485+00:00"
+    "checked_at": "2026-12-13T01:31:19.385811+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7b875155d3994ff7f266be7b2e158063884ce5a2c4f7b5d01bedf2b5a388eae2",
@@ -211,6 +245,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T00:56:17.548342+00:00"
+    "checked_at": "2026-12-13T01:31:20.767374+00:00"
   }
 }
