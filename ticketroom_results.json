@@ -2008,6 +2008,20 @@
           "bkey": "|anytime touchdown|Emmett Johnson",
           "result": null,
           "pl": null
+        },
+        "Move the Chains": {
+          "legs": [
+            "Mike Washington Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Mike Washington Jr.": 320
+          },
+          "bkey": "|anytime touchdown|Mike Washington Jr.",
+          "result": null,
+          "pl": null
         }
       }
     },
