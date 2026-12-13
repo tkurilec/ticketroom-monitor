@@ -2022,6 +2022,20 @@
           "bkey": "|anytime touchdown|Mike Washington Jr.",
           "result": null,
           "pl": null
+        },
+        "Short Yardage": {
+          "legs": [
+            "Kyren Williams"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kyren Williams": 186
+          },
+          "bkey": "|anytime touchdown|Kyren Williams",
+          "result": null,
+          "pl": null
         }
       }
     },
@@ -2963,6 +2977,20 @@
             "Ron Harper Jr.": 1000
           },
           "bkey": "|first basket|Ron Harper Jr.",
+          "result": null,
+          "pl": null
+        },
+        "The Starter": {
+          "legs": [
+            "Aday Mara"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Aday Mara": 900
+          },
+          "bkey": "|first basket|Aday Mara",
           "result": null,
           "pl": null
         }

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:06:22.000910+00:00"
+    "checked_at": "2026-12-13T20:11:02.311291+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -90,10 +90,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:06:25.762063+00:00"
+    "checked_at": "2026-12-13T20:11:04.092479+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e4053f6bb5e49b1584f58be8fc68e35b4e9b8c7f72251d6c510e1cca7ee07ba0",
+    "hash": "7250258caa297c2c68571846760d914e93c4da487097b97521d40b152c12509f",
     "confirmed": [
       {
         "name": "Goal Line Back",
@@ -171,6 +171,19 @@
         },
         "odds": {
           "Chase Brown": 185
+        }
+      },
+      {
+        "name": "Short Yardage",
+        "legs": [
+          "Kyren Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Kyren Williams": "Rams vs 49ers \u00b7 Sun Dec 13 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Kyren Williams": 186
         }
       },
       {
@@ -261,6 +274,9 @@
       ],
       "Move the Chains": [
         "Mike Washington Jr."
+      ],
+      "Short Yardage": [
+        "Kyren Williams"
       ]
     },
     "abets": [
@@ -269,6 +285,7 @@
       "|anytime touchdown|Chase Brown",
       "|anytime touchdown|D'Andre Swift",
       "|anytime touchdown|Emmett Johnson",
+      "|anytime touchdown|Kyren Williams",
       "|anytime touchdown|Mike Washington Jr.",
       "|anytime touchdown|Pat Bryant",
       "|anytime touchdown|RJ Harvey",
@@ -284,11 +301,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:06:27.445596+00:00"
+    "checked_at": "2026-12-13T20:11:06.243524+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "5f9e0976ad72c3f8020e119a9420f50367ff615edcfbb371aec543f679404269",
+    "hash": "316abdc27119e13c4bdc57ae86f4865ed967342635dffb32e24cad2aab0d8dd4",
     "confirmed": [
+      {
+        "name": "The Starter",
+        "legs": [
+          "Aday Mara"
+        ],
+        "rr": false,
+        "info": {
+          "Aday Mara": "Thunder vs Raptors \u00b7 Sun Dec 13 \u00b7 3:30 PM ET"
+        },
+        "odds": {
+          "Aday Mara": 900
+        },
+        "units": 0.6,
+        "group": "2"
+      },
       {
         "name": "Two Points",
         "legs": [
@@ -308,15 +340,19 @@
     "announced": {
       "Two Points": [
         "Ron Harper Jr."
+      ],
+      "The Starter": [
+        "Aday Mara"
       ]
     },
     "abets": [
+      "|first basket|Aday Mara",
       "|first basket|Ron Harper Jr."
     ],
     "slate": "2026-12-13",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:06:27.602602+00:00"
+    "checked_at": "2026-12-13T20:11:07.749483+00:00"
   }
 }
