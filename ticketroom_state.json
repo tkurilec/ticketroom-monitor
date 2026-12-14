@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:27:11.087245+00:00"
+    "checked_at": "2026-12-14T11:04:12.058518+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:27:11.433701+00:00"
+    "checked_at": "2026-12-14T11:04:12.640677+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,38 +56,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:27:11.775863+00:00"
+    "checked_at": "2026-12-14T11:04:12.774325+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Two Points": [
-        "Ron Harper Jr."
-      ],
-      "The Starter": [
-        "Aday Mara"
-      ],
-      "New Construction": [
-        "Zach LaVine"
-      ],
-      "Opening Set": [
-        "Zach LaVine"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Zach LaVine",
-      "|first basket|Aday Mara",
-      "|first basket|Ron Harper Jr.",
-      "|first basket|Zach LaVine"
-    ],
-    "slate": "2026-12-13",
-    "hits": [
-      "a:Ron Harper Jr.",
-      "dt:Zach LaVine"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-14",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:27:12.314741+00:00"
+    "checked_at": "2026-12-14T11:04:13.075227+00:00"
   }
 }

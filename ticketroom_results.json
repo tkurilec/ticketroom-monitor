@@ -2008,83 +2008,6 @@
       "2026-12-14": {}
     },
     "NBA Board": {
-      "2026-11-28": {
-        "Brick by Brick": {
-          "legs": [
-            "Desmond Bane"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Desmond Bane": -122
-          },
-          "bkey": "downtown|under 3.5 threes|Desmond Bane",
-          "result": "won",
-          "pl": 0.819672131147541,
-          "legs_hit": 1
-        },
-        "Front Rim": {
-          "legs": [
-            "Tristan da Silva"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tristan da Silva": -106
-          },
-          "bkey": "downtown|under 2.5 threes|Tristan da Silva",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Skyline": {
-          "legs": [
-            "Mikel Brown Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Mikel Brown Jr.": 172
-          },
-          "bkey": "downtown|over 2.5 threes|Mikel Brown Jr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Cornerstone": {
-          "legs": [
-            "Jared McCain"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jared McCain": -115
-          },
-          "bkey": "downtown|under 2.5 threes|Jared McCain",
-          "result": "won",
-          "pl": 0.8695652173913042,
-          "legs_hit": 1
-        },
-        "Rebar": {
-          "legs": [
-            "Anfernee Simons"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Anfernee Simons": 100
-          },
-          "bkey": "downtown|under 2.5 threes|Anfernee Simons",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-29": {
         "First Points": {
           "legs": [
@@ -2945,8 +2868,9 @@
             "Ron Harper Jr.": 1000
           },
           "bkey": "|first basket|Ron Harper Jr.",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 6.0,
+          "legs_hit": 1
         },
         "The Starter": {
           "legs": [
@@ -2959,8 +2883,9 @@
             "Aday Mara": 900
           },
           "bkey": "|first basket|Aday Mara",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "New Construction": {
           "legs": [
@@ -2973,8 +2898,9 @@
             "Zach LaVine": 164
           },
           "bkey": "downtown|over 2.5 threes|Zach LaVine",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.6399999999999997,
+          "legs_hit": 1
         },
         "Opening Set": {
           "legs": [
@@ -2987,10 +2913,12 @@
             "Zach LaVine": 1200
           },
           "bkey": "|first basket|Zach LaVine",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-14": {}
     }
   },
   "recap_sent": "2026-12-13",
