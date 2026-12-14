@@ -2019,7 +2019,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-14": {}
+      "2026-12-14": {
+        "Lead Off Man": {
+          "legs": [
+            "Bhayshul Tuten"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bhayshul Tuten": 549
+          },
+          "bkey": "ftd|first touchdown scorer|Bhayshul Tuten",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-11-29": {

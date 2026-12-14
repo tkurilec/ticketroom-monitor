@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:54:12.762161+00:00"
+    "checked_at": "2026-12-14T23:56:12.642047+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -66,18 +66,40 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:54:13.834406+00:00"
+    "checked_at": "2026-12-14T23:56:13.308422+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
+    "confirmed": [
+      {
+        "name": "Lead Off Man",
+        "legs": [
+          "Bhayshul Tuten"
+        ],
+        "rr": false,
+        "info": {
+          "Bhayshul Tuten": "Jaguars vs Steelers \u00b7 Mon Dec 14 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Bhayshul Tuten": 549
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      }
+    ],
+    "announced": {
+      "Lead Off Man": [
+        "Bhayshul Tuten"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Bhayshul Tuten"
+    ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:54:14.010017+00:00"
+    "checked_at": "2026-12-14T23:56:15.159493+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "088888617d595fe5020be58aa6d4685445256415d37d7612858ba7892ae56787",
@@ -129,6 +151,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:54:15.824927+00:00"
+    "checked_at": "2026-12-14T23:56:15.487607+00:00"
   }
 }
