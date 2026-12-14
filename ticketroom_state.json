@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T02:42:12.569301+00:00"
+    "checked_at": "2026-12-14T03:00:22.137206+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T02:42:13.018047+00:00"
+    "checked_at": "2026-12-14T03:00:22.722685+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "c7bb5bf06bb7d63ff474eadbe704df65e4c0637adab0a19f585bb9b22ea0528b",
@@ -287,11 +287,12 @@
     "hits": [
       "a:Chase Brown",
       "a:James Cook",
+      "a:Khalil Shakir",
       "a:Pat Bryant"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T02:42:15.420119+00:00"
+    "checked_at": "2026-12-14T03:00:23.924243+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "94ed1dcc7d2bd61f91ee7f6e55dd5ff240a7963602cc12d644ccf3850ec82733",
@@ -384,6 +385,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T02:42:17.153285+00:00"
+    "checked_at": "2026-12-14T03:00:25.220659+00:00"
   }
 }
