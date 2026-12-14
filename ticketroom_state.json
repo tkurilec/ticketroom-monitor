@@ -8,10 +8,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T11:04:12.058518+00:00"
+    "checked_at": "2026-12-14T16:55:14.471303+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
+    "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
     "confirmed": [
       {
         "name": "Full-Time Whistle",
@@ -30,22 +30,40 @@
           "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals": -250,
           "Juventus v Monza: Juventus over 1.5 goals": -197
         }
+      },
+      {
+        "name": "The Banker",
+        "legs": [
+          "Nikola Krstovic"
+        ],
+        "rr": false,
+        "info": {
+          "Nikola Krstovic": "Atalanta vs Genoa \u00b7 Mon Dec 14 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Nikola Krstovic": 122
+        },
+        "units": 2
       }
     ],
     "announced": {
       "Full-Time Whistle": [
         "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals",
         "Juventus v Monza: Juventus over 1.5 goals"
+      ],
+      "The Banker": [
+        "Nikola Krstovic"
       ]
     },
     "abets": [
-      "totals||Espanyol v Celta Vigo: Celta Vigo under 1.5 goals,Juventus v Monza: Juventus over 1.5 goals"
+      "totals||Espanyol v Celta Vigo: Celta Vigo under 1.5 goals,Juventus v Monza: Juventus over 1.5 goals",
+      "|anytime goalscorer|Nikola Krstovic"
     ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T11:04:12.640677+00:00"
+    "checked_at": "2026-12-14T16:55:16.382137+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,7 +74,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T11:04:12.774325+00:00"
+    "checked_at": "2026-12-14T16:55:16.679764+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -67,6 +85,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T11:04:13.075227+00:00"
+    "checked_at": "2026-12-14T16:55:17.258999+00:00"
   }
 }
