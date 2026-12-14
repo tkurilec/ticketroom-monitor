@@ -8,90 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T00:05:14.217060+00:00"
+    "checked_at": "2026-12-14T01:31:12.588552+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
+    "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
     "confirmed": [
       {
-        "name": "Heavy Boot",
+        "name": "Full-Time Whistle",
         "legs": [
-          "Orri Oskarsson"
-        ],
-        "rr": false,
-        "info": {
-          "Orri Oskarsson": "Real Sociedad vs Getafe \u00b7 Sun Dec 13 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Orri Oskarsson": 125
-        },
-        "units": 2
-      },
-      {
-        "name": "Six-Yard Box",
-        "legs": [
-          "Orri Oskarsson"
-        ],
-        "rr": false,
-        "info": {
-          "Orri Oskarsson": "Real Sociedad vs Getafe \u00b7 Sun Dec 13 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Orri Oskarsson": 125
-        }
-      },
-      {
-        "name": "The Ninety",
-        "legs": [
-          "Brighton & Hove Albion v Everton: Everton to score",
-          "Coventry City v Aston Villa: Coventry City under 1.5 goals",
-          "Crystal Palace v Manchester United: Both teams to score",
-          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
+          "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals",
+          "Juventus v Monza: Juventus over 1.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Brighton & Hove Albion v Everton: Everton to score": "Sun Dec 13 \u00b7 9:00 AM ET",
-          "Crystal Palace v Manchester United: Both teams to score": "Sun Dec 13 \u00b7 2:00 PM ET",
-          "Coventry City v Aston Villa: Coventry City under 1.5 goals": "Sun Dec 13 \u00b7 11:30 AM ET",
-          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals": "Sun Dec 13 \u00b7 1:30 PM ET"
+          "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals": "Mon Dec 14 \u00b7 3:00 PM ET",
+          "Juventus v Monza: Juventus over 1.5 goals": "Mon Dec 14 \u00b7 2:45 PM ET"
         },
         "odds": {
-          "Brighton & Hove Albion v Everton: Everton to score": -226,
-          "Crystal Palace v Manchester United: Both teams to score": -214,
-          "Coventry City v Aston Villa: Coventry City under 1.5 goals": -220,
-          "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals": -205
+          "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals": -250,
+          "Juventus v Monza: Juventus over 1.5 goals": -197
         }
       }
     ],
     "announced": {
-      "The Ninety": [
-        "Brighton & Hove Albion v Everton: Everton to score",
-        "Coventry City v Aston Villa: Coventry City under 1.5 goals",
-        "Crystal Palace v Manchester United: Both teams to score",
-        "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals"
-      ],
-      "Heavy Boot": [
-        "Orri Oskarsson"
-      ],
-      "Six-Yard Box": [
-        "Orri Oskarsson"
+      "Full-Time Whistle": [
+        "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals",
+        "Juventus v Monza: Juventus over 1.5 goals"
       ]
     },
     "abets": [
-      "totals||Brighton & Hove Albion v Everton: Everton to score,Coventry City v Aston Villa: Coventry City under 1.5 goals,Crystal Palace v Manchester United: Both teams to score,Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals",
-      "|anytime goalscorer|Orri Oskarsson"
+      "totals||Espanyol v Celta Vigo: Celta Vigo under 1.5 goals,Juventus v Monza: Juventus over 1.5 goals"
     ],
-    "slate": "2026-12-13",
-    "hits": [
-      "t:Brighton & Hove Albion v Everton: Everton to score",
-      "t:Coventry City v Aston Villa: Coventry City under 1.5 goals",
-      "t:Crystal Palace v Manchester United: Both teams to score"
-    ],
+    "slate": "2026-12-14",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T00:05:16.440933+00:00"
+    "checked_at": "2026-12-14T01:31:14.430610+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "c7bb5bf06bb7d63ff474eadbe704df65e4c0637adab0a19f585bb9b22ea0528b",
@@ -336,7 +290,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T00:05:18.350934+00:00"
+    "checked_at": "2026-12-14T01:31:15.309253+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "316abdc27119e13c4bdc57ae86f4865ed967342635dffb32e24cad2aab0d8dd4",
@@ -390,6 +344,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T00:05:19.007056+00:00"
+    "checked_at": "2026-12-14T01:31:15.746525+00:00"
   }
 }

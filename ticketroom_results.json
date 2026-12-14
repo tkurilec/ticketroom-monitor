@@ -1,40 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-11-30": {
-        "Full-Time Whistle": {
-          "legs": [
-            "Cagliari v AC Milan: Cagliari to score",
-            "Lecce v Atalanta: Lecce under 1.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Lecce v Atalanta: Lecce under 1.5 goals": -235,
-            "Cagliari v AC Milan: Cagliari to score": -190
-          },
-          "bkey": "totals||Cagliari v AC Milan: Cagliari to score,Lecce v Atalanta: Lecce under 1.5 goals",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 1
-        },
-        "Heavy Boot": {
-          "legs": [
-            "Nikola Krstovic"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Nikola Krstovic": 121
-          },
-          "bkey": "|anytime goalscorer|Nikola Krstovic",
-          "result": "won",
-          "pl": 2.42,
-          "legs_hit": 1
-        }
-      },
       "2026-12-01": {
         "The Net Count": {
           "legs": [
@@ -726,8 +692,9 @@
             "Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals": -205
           },
           "bkey": "totals||Brighton & Hove Albion v Everton: Everton to score,Coventry City v Aston Villa: Coventry City under 1.5 goals,Crystal Palace v Manchester United: Both teams to score,Werder Bremen v Bayer Leverkusen: Bayer Leverkusen under 2.5 goals",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 3
         },
         "Heavy Boot": {
           "legs": [
@@ -740,6 +707,25 @@
             "Orri Oskarsson": 125
           },
           "bkey": "|anytime goalscorer|Orri Oskarsson",
+          "result": "lost",
+          "pl": -2,
+          "legs_hit": 0
+        }
+      },
+      "2026-12-14": {
+        "Full-Time Whistle": {
+          "legs": [
+            "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals",
+            "Juventus v Monza: Juventus over 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Espanyol v Celta Vigo: Celta Vigo under 1.5 goals": -250,
+            "Juventus v Monza: Juventus over 1.5 goals": -197
+          },
+          "bkey": "totals||Espanyol v Celta Vigo: Celta Vigo under 1.5 goals,Juventus v Monza: Juventus over 1.5 goals",
           "result": null,
           "pl": null
         }
