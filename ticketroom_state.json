@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:00:22.233078+00:00"
+    "checked_at": "2026-12-14T05:27:11.087245+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
@@ -45,82 +45,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:00:22.662952+00:00"
+    "checked_at": "2026-12-14T05:27:11.433701+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "D'Andre Swift"
-      ],
-      "Goal Line Back": [
-        "Sam LaPorta"
-      ],
-      "Hard Count": [
-        "Pat Bryant"
-      ],
-      "Hurry Up": [
-        "RJ Harvey"
-      ],
-      "Inside the Ten": [
-        "Samaje Perine"
-      ],
-      "Red Zone Target": [
-        "Chase Brown"
-      ],
-      "The Checkdown": [
-        "Rashee Rice"
-      ],
-      "The Opening Act": [
-        "Chuba Hubbard"
-      ],
-      "The Sneak": [
-        "Tyler Warren"
-      ],
-      "Two Minute Drill": [
-        "Emmett Johnson"
-      ],
-      "Move the Chains": [
-        "Mike Washington Jr."
-      ],
-      "Short Yardage": [
-        "Kyren Williams"
-      ],
-      "First Read": [
-        "Khalil Shakir"
-      ],
-      "The Workhorse": [
-        "James Cook"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Chuba Hubbard",
-      "ftd|first touchdown scorer|Jahmyr Gibbs",
-      "|anytime touchdown|Chase Brown",
-      "|anytime touchdown|D'Andre Swift",
-      "|anytime touchdown|Emmett Johnson",
-      "|anytime touchdown|James Cook",
-      "|anytime touchdown|Khalil Shakir",
-      "|anytime touchdown|Kyren Williams",
-      "|anytime touchdown|Mike Washington Jr.",
-      "|anytime touchdown|Pat Bryant",
-      "|anytime touchdown|RJ Harvey",
-      "|anytime touchdown|Rashee Rice",
-      "|anytime touchdown|Sam LaPorta",
-      "|anytime touchdown|Samaje Perine",
-      "|anytime touchdown|Tyler Warren"
-    ],
-    "slate": "2026-12-13",
-    "hits": [
-      "a:Chase Brown",
-      "a:James Cook",
-      "a:Khalil Shakir",
-      "a:Pat Bryant"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-14",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:00:22.868083+00:00"
+    "checked_at": "2026-12-14T05:27:11.775863+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -152,6 +88,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T05:00:23.390114+00:00"
+    "checked_at": "2026-12-14T05:27:12.314741+00:00"
   }
 }

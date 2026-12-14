@@ -732,67 +732,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-16": {
-        "Bell Cow": {
-          "legs": [
-            "LaJohntay Wester"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "LaJohntay Wester": 1850
-          },
-          "bkey": "|anytime touchdown|LaJohntay Wester",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Kickoff Call": {
-          "legs": [
-            "Derrick Henry"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Derrick Henry": 332
-          },
-          "bkey": "ftd|first touchdown scorer|Derrick Henry",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "King of the End Zone: Zay Flowers": {
-          "legs": [
-            "Zay Flowers"
-          ],
-          "kind": "longtd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Zay Flowers": 160
-          },
-          "bkey": "longtd|longest touchdown scorer|Zay Flowers",
-          "result": "lost",
-          "pl": -1.0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Omarion Hampton"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Omarion Hampton": 300
-          },
-          "bkey": "|anytime touchdown|Omarion Hampton",
-          "result": "won",
-          "pl": 3.0,
-          "legs_hit": 1
-        }
-      },
       "2026-11-19": {
         "Bell Cow": {
           "legs": [
@@ -1864,9 +1803,10 @@
             "D'Andre Swift": -120
           },
           "bkey": "|anytime touchdown|D'Andre Swift",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         },
         "Goal Line Back": {
           "legs": [
@@ -1879,8 +1819,9 @@
             "Sam LaPorta": 175
           },
           "bkey": "|anytime touchdown|Sam LaPorta",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Hard Count": {
           "legs": [
@@ -1893,8 +1834,9 @@
             "Pat Bryant": 360
           },
           "bkey": "|anytime touchdown|Pat Bryant",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.5999999999999996,
+          "legs_hit": 1
         },
         "Hurry Up": {
           "legs": [
@@ -1907,8 +1849,9 @@
             "RJ Harvey": 325
           },
           "bkey": "|anytime touchdown|RJ Harvey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Inside the Ten": {
           "legs": [
@@ -1921,8 +1864,9 @@
             "Samaje Perine": 257
           },
           "bkey": "|anytime touchdown|Samaje Perine",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Red Zone Target": {
           "legs": [
@@ -1935,8 +1879,9 @@
             "Chase Brown": 185
           },
           "bkey": "|anytime touchdown|Chase Brown",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.85,
+          "legs_hit": 1
         },
         "The Checkdown": {
           "legs": [
@@ -1949,8 +1894,9 @@
             "Rashee Rice": 220
           },
           "bkey": "|anytime touchdown|Rashee Rice",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Opening Act": {
           "legs": [
@@ -1963,9 +1909,10 @@
             "Chuba Hubbard": 350
           },
           "bkey": "ftd|first touchdown scorer|Chuba Hubbard",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         },
         "The Sneak": {
           "legs": [
@@ -1978,8 +1925,9 @@
             "Tyler Warren": 310
           },
           "bkey": "|anytime touchdown|Tyler Warren",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Two Minute Drill": {
           "legs": [
@@ -1992,8 +1940,9 @@
             "Emmett Johnson": 400
           },
           "bkey": "|anytime touchdown|Emmett Johnson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Move the Chains": {
           "legs": [
@@ -2006,8 +1955,9 @@
             "Mike Washington Jr.": 320
           },
           "bkey": "|anytime touchdown|Mike Washington Jr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Short Yardage": {
           "legs": [
@@ -2020,8 +1970,9 @@
             "Kyren Williams": 186
           },
           "bkey": "|anytime touchdown|Kyren Williams",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Read": {
           "legs": [
@@ -2034,8 +1985,9 @@
             "Khalil Shakir": 317
           },
           "bkey": "|anytime touchdown|Khalil Shakir",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.17,
+          "legs_hit": 1
         },
         "The Workhorse": {
           "legs": [
@@ -2048,10 +2000,12 @@
             "James Cook": -152
           },
           "bkey": "|anytime touchdown|James Cook",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.6578947368421053,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-14": {}
     },
     "NBA Board": {
       "2026-11-28": {
