@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:38:14.999573+00:00"
+    "checked_at": "2026-12-14T00:05:14.217060+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "8c7eee5770c27e8efc68d8b5bc824cc27b4524b1b4c07b30c64dd59d932e8a35",
@@ -91,11 +91,24 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:38:17.225835+00:00"
+    "checked_at": "2026-12-14T00:05:16.440933+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "7250258caa297c2c68571846760d914e93c4da487097b97521d40b152c12509f",
+    "hash": "c7bb5bf06bb7d63ff474eadbe704df65e4c0637adab0a19f585bb9b22ea0528b",
     "confirmed": [
+      {
+        "name": "First Read",
+        "legs": [
+          "Khalil Shakir"
+        ],
+        "rr": false,
+        "info": {
+          "Khalil Shakir": "Bills vs Packers \u00b7 Sun Dec 13 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Khalil Shakir": 317
+        }
+      },
       {
         "name": "Goal Line Back",
         "legs": [
@@ -229,6 +242,19 @@
         }
       },
       {
+        "name": "The Workhorse",
+        "legs": [
+          "James Cook"
+        ],
+        "rr": false,
+        "info": {
+          "James Cook": "Bills vs Packers \u00b7 Sun Dec 13 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "James Cook": -152
+        }
+      },
+      {
         "name": "Two Minute Drill",
         "legs": [
           "Emmett Johnson"
@@ -278,6 +304,12 @@
       ],
       "Short Yardage": [
         "Kyren Williams"
+      ],
+      "First Read": [
+        "Khalil Shakir"
+      ],
+      "The Workhorse": [
+        "James Cook"
       ]
     },
     "abets": [
@@ -286,6 +318,8 @@
       "|anytime touchdown|Chase Brown",
       "|anytime touchdown|D'Andre Swift",
       "|anytime touchdown|Emmett Johnson",
+      "|anytime touchdown|James Cook",
+      "|anytime touchdown|Khalil Shakir",
       "|anytime touchdown|Kyren Williams",
       "|anytime touchdown|Mike Washington Jr.",
       "|anytime touchdown|Pat Bryant",
@@ -302,7 +336,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:38:18.028419+00:00"
+    "checked_at": "2026-12-14T00:05:18.350934+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "316abdc27119e13c4bdc57ae86f4865ed967342635dffb32e24cad2aab0d8dd4",
@@ -356,6 +390,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-13T20:38:18.477655+00:00"
+    "checked_at": "2026-12-14T00:05:19.007056+00:00"
   }
 }

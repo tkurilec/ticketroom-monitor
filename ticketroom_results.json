@@ -2036,6 +2036,34 @@
           "bkey": "|anytime touchdown|Kyren Williams",
           "result": null,
           "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Khalil Shakir"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Khalil Shakir": 317
+          },
+          "bkey": "|anytime touchdown|Khalil Shakir",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "James Cook"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "James Cook": -152
+          },
+          "bkey": "|anytime touchdown|James Cook",
+          "result": null,
+          "pl": null
         }
       }
     },
