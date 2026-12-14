@@ -1866,7 +1866,7 @@
           "bkey": "|anytime touchdown|D'Andre Swift",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "Goal Line Back": {
           "legs": [

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T03:00:22.137206+00:00"
+    "checked_at": "2026-12-14T05:00:22.233078+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e871e055fd7165b4d2ef2f747e2a35ada3c2478343c6fe687d89129ac18e5c60",
@@ -45,183 +45,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T03:00:22.722685+00:00"
+    "checked_at": "2026-12-14T05:00:22.662952+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "c7bb5bf06bb7d63ff474eadbe704df65e4c0637adab0a19f585bb9b22ea0528b",
-    "confirmed": [
-      {
-        "name": "First Read",
-        "legs": [
-          "Khalil Shakir"
-        ],
-        "rr": false,
-        "info": {
-          "Khalil Shakir": "Bills vs Packers \u00b7 Sun Dec 13 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Khalil Shakir": 317
-        }
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Sam LaPorta"
-        ],
-        "rr": false,
-        "info": {
-          "Sam LaPorta": "Lions vs Titans \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Sam LaPorta": 175
-        }
-      },
-      {
-        "name": "Hard Count",
-        "legs": [
-          "Pat Bryant"
-        ],
-        "rr": false,
-        "info": {
-          "Pat Bryant": "Broncos vs Jets \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Pat Bryant": 360
-        }
-      },
-      {
-        "name": "Hurry Up",
-        "legs": [
-          "RJ Harvey"
-        ],
-        "rr": false,
-        "info": {
-          "RJ Harvey": "Broncos vs Jets \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "RJ Harvey": 325
-        }
-      },
-      {
-        "name": "Inside the Ten",
-        "legs": [
-          "Samaje Perine"
-        ],
-        "rr": false,
-        "info": {
-          "Samaje Perine": "Bengals vs Chiefs \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Samaje Perine": 257
-        }
-      },
-      {
-        "name": "Move the Chains",
-        "legs": [
-          "Mike Washington Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Mike Washington Jr.": "Raiders vs Chargers \u00b7 Sun Dec 13 \u00b7 4:05 PM ET"
-        },
-        "odds": {
-          "Mike Washington Jr.": 320
-        }
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "Chase Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Chase Brown": "Bengals vs Chiefs \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Chase Brown": 185
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Kyren Williams"
-        ],
-        "rr": false,
-        "info": {
-          "Kyren Williams": "Rams vs 49ers \u00b7 Sun Dec 13 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Kyren Williams": 186
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Rashee Rice"
-        ],
-        "rr": false,
-        "info": {
-          "Rashee Rice": "Chiefs vs Bengals \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Rashee Rice": 220
-        }
-      },
-      {
-        "name": "The Opening Act",
-        "legs": [
-          "Chuba Hubbard"
-        ],
-        "rr": false,
-        "info": {
-          "Chuba Hubbard": "Panthers vs Saints \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Chuba Hubbard": 350
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "The Sneak",
-        "legs": [
-          "Tyler Warren"
-        ],
-        "rr": false,
-        "info": {
-          "Tyler Warren": "Colts vs Eagles \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Tyler Warren": 310
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "James Cook"
-        ],
-        "rr": false,
-        "info": {
-          "James Cook": "Bills vs Packers \u00b7 Sun Dec 13 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "James Cook": -152
-        }
-      },
-      {
-        "name": "Two Minute Drill",
-        "legs": [
-          "Emmett Johnson"
-        ],
-        "rr": false,
-        "info": {
-          "Emmett Johnson": "Chiefs vs Bengals \u00b7 Sun Dec 13 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Emmett Johnson": 400
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bell Cow": [
         "D'Andre Swift"
@@ -292,72 +120,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T03:00:23.924243+00:00"
+    "checked_at": "2026-12-14T05:00:22.868083+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "94ed1dcc7d2bd61f91ee7f6e55dd5ff240a7963602cc12d644ccf3850ec82733",
-    "confirmed": [
-      {
-        "name": "New Construction",
-        "legs": [
-          "Zach LaVine"
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Zach LaVine": "Kings vs Pelicans \u00b7 Sun Dec 13 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Zach LaVine": 164
-        }
-      },
-      {
-        "name": "Opening Set",
-        "legs": [
-          "Zach LaVine"
-        ],
-        "rr": false,
-        "info": {
-          "Zach LaVine": "Kings vs Pelicans \u00b7 Sun Dec 13 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Zach LaVine": 1200
-        },
-        "units": 0.6,
-        "group": "6"
-      },
-      {
-        "name": "The Starter",
-        "legs": [
-          "Aday Mara"
-        ],
-        "rr": false,
-        "info": {
-          "Aday Mara": "Thunder vs Raptors \u00b7 Sun Dec 13 \u00b7 3:30 PM ET"
-        },
-        "odds": {
-          "Aday Mara": 850
-        },
-        "units": 0.6,
-        "group": "2"
-      },
-      {
-        "name": "Two Points",
-        "legs": [
-          "Ron Harper Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Ron Harper Jr.": "Celtics vs Nets \u00b7 Sun Dec 13 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Ron Harper Jr.": 1000
-        },
-        "units": 0.6,
-        "group": "1"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Two Points": [
         "Ron Harper Jr."
@@ -385,6 +152,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T03:00:25.220659+00:00"
+    "checked_at": "2026-12-14T05:00:23.390114+00:00"
   }
 }
