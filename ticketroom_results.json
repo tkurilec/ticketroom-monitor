@@ -2932,7 +2932,36 @@
           "legs_hit": 0
         }
       },
-      "2026-12-14": {}
+      "2026-12-14": {
+        "Final Inspection": {
+          "legs": [
+            "Jamison Battle"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jamison Battle": 168
+          },
+          "bkey": "downtown|over 2.5 threes|Jamison Battle",
+          "result": null,
+          "pl": null
+        },
+        "The Starter": {
+          "legs": [
+            "Jamison Battle"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jamison Battle": 1100
+          },
+          "bkey": "|first basket|Jamison Battle",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-14",

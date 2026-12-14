@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T22:00:19.951986+00:00"
+    "checked_at": "2026-12-14T23:54:12.762161+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T22:00:21.058588+00:00"
+    "checked_at": "2026-12-14T23:54:13.834406+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -77,17 +77,58 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T22:00:21.481021+00:00"
+    "checked_at": "2026-12-14T23:54:14.010017+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "088888617d595fe5020be58aa6d4685445256415d37d7612858ba7892ae56787",
+    "confirmed": [
+      {
+        "name": "Final Inspection",
+        "legs": [
+          "Jamison Battle"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Jamison Battle": "Raptors vs Hornets \u00b7 Mon Dec 14 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Jamison Battle": 168
+        }
+      },
+      {
+        "name": "The Starter",
+        "legs": [
+          "Jamison Battle"
+        ],
+        "rr": false,
+        "info": {
+          "Jamison Battle": "Raptors vs Hornets \u00b7 Mon Dec 14 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Jamison Battle": 1100
+        },
+        "units": 0.6,
+        "group": "3"
+      }
+    ],
+    "announced": {
+      "Final Inspection": [
+        "Jamison Battle"
+      ],
+      "The Starter": [
+        "Jamison Battle"
+      ]
+    },
+    "abets": [
+      "downtown|over 2.5 threes|Jamison Battle",
+      "|first basket|Jamison Battle"
+    ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T22:00:21.636851+00:00"
+    "checked_at": "2026-12-14T23:54:15.824927+00:00"
   }
 }
