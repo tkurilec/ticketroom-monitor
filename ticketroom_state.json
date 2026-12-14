@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T18:45:18.897045+00:00"
+    "checked_at": "2026-12-14T22:00:19.951986+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -61,11 +61,12 @@
     ],
     "slate": "2026-12-14",
     "hits": [
-      "a:Nikola Krstovic"
+      "a:Nikola Krstovic",
+      "t:Espanyol v Celta Vigo: Celta Vigo under 1.5 goals"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T18:45:20.051236+00:00"
+    "checked_at": "2026-12-14T22:00:21.058588+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -76,7 +77,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T18:45:20.334472+00:00"
+    "checked_at": "2026-12-14T22:00:21.481021+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,6 +88,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T18:45:20.803663+00:00"
+    "checked_at": "2026-12-14T22:00:21.636851+00:00"
   }
 }
