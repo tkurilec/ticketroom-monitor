@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:29:21.841224+00:00"
+    "checked_at": "2026-12-15T01:40:23.651160+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:29:22.328711+00:00"
+    "checked_at": "2026-12-15T01:40:23.966985+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
@@ -52,11 +52,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:29:22.589094+00:00"
+    "checked_at": "2026-12-15T01:40:24.671662+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "598f529112bd00ba1c11b9b6baa2824738e54c4b3b820a1cab45c0932814b636",
+    "hash": "a3f4bf265ae82a913e4f623ed65572d5f5bc4d65a4436ad3678c1f84c1142c8a",
     "confirmed": [
+      {
+        "name": "Center Circle",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs Suns \u00b7 Mon Dec 14 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 900
+        },
+        "units": 0.6,
+        "group": "10"
+      },
       {
         "name": "Final Inspection",
         "legs": [
@@ -148,6 +163,9 @@
       ],
       "Jump Ball": [
         "Karl-Anthony Towns"
+      ],
+      "Center Circle": [
+        "Onyeka Okongwu"
       ]
     },
     "abets": [
@@ -155,12 +173,13 @@
       "downtown|over 2.5 threes|Jamison Battle",
       "|first basket|Draymond Green",
       "|first basket|Jamison Battle",
-      "|first basket|Karl-Anthony Towns"
+      "|first basket|Karl-Anthony Towns",
+      "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:29:23.939317+00:00"
+    "checked_at": "2026-12-15T01:40:28.341695+00:00"
   }
 }

@@ -2973,6 +2973,20 @@
           "bkey": "|first basket|Karl-Anthony Towns",
           "result": null,
           "pl": null
+        },
+        "Center Circle": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Onyeka Okongwu": 900
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
         }
       }
     }
