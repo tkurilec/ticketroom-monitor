@@ -3003,6 +3003,20 @@
           "bkey": "downtown|over 1.5 threes|Caleb Martin",
           "result": null,
           "pl": null
+        },
+        "Jump Ball": {
+          "legs": [
+            "Karl-Anthony Towns"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Karl-Anthony Towns": 800
+          },
+          "bkey": "|first basket|Karl-Anthony Towns",
+          "result": null,
+          "pl": null
         }
       }
     }

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:58:12.351113+00:00"
+    "checked_at": "2026-12-15T01:10:16.721362+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:58:13.541434+00:00"
+    "checked_at": "2026-12-15T01:10:17.588450+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
@@ -99,10 +99,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:58:13.814075+00:00"
+    "checked_at": "2026-12-15T01:10:17.883995+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e80d140235e4026ddbd3c7fb7563f33d77966914c519d635de5b9fb79fdc25a8",
+    "hash": "598f529112bd00ba1c11b9b6baa2824738e54c4b3b820a1cab45c0932814b636",
     "confirmed": [
       {
         "name": "Final Inspection",
@@ -118,6 +118,21 @@
         "odds": {
           "Jamison Battle": 168
         }
+      },
+      {
+        "name": "Jump Ball",
+        "legs": [
+          "Karl-Anthony Towns"
+        ],
+        "rr": false,
+        "info": {
+          "Karl-Anthony Towns": "Knicks vs Rockets \u00b7 Mon Dec 14 \u00b7 8:30 PM ET"
+        },
+        "odds": {
+          "Karl-Anthony Towns": 800
+        },
+        "units": 0.6,
+        "group": "8"
       },
       {
         "name": "Master Builder",
@@ -177,18 +192,22 @@
       ],
       "Master Builder": [
         "Caleb Martin"
+      ],
+      "Jump Ball": [
+        "Karl-Anthony Towns"
       ]
     },
     "abets": [
       "downtown|over 1.5 threes|Caleb Martin",
       "downtown|over 2.5 threes|Jamison Battle",
       "|first basket|Draymond Green",
-      "|first basket|Jamison Battle"
+      "|first basket|Jamison Battle",
+      "|first basket|Karl-Anthony Towns"
     ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:58:16.024871+00:00"
+    "checked_at": "2026-12-15T01:10:20.547203+00:00"
   }
 }
