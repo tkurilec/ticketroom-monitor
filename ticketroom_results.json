@@ -1993,98 +1993,6 @@
       }
     },
     "NBA Board": {
-      "2026-11-29": {
-        "First Points": {
-          "legs": [
-            "Kris Murray"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Kris Murray": 1600
-          },
-          "bkey": "|first basket|Kris Murray",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Break the Seal": {
-          "legs": [
-            "Jakob Poeltl"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.4,
-          "odds": {
-            "Jakob Poeltl": 800
-          },
-          "bkey": "|first basket|Jakob Poeltl",
-          "result": "lost",
-          "pl": -0.4,
-          "legs_hit": 0
-        },
-        "Open Floor": {
-          "legs": [
-            "Christian Braun"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "Christian Braun": 1700
-          },
-          "bkey": "|first basket|Christian Braun",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        },
-        "Get on the Board": {
-          "legs": [
-            "De'Andre Hunter"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "De'Andre Hunter": 1100
-          },
-          "bkey": "|first basket|De'Andre Hunter",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        },
-        "Tip-Off Call": {
-          "legs": [
-            "Domantas Sabonis"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.4,
-          "odds": {
-            "Domantas Sabonis": 750
-          },
-          "bkey": "|first basket|Domantas Sabonis",
-          "result": "lost",
-          "pl": -0.4,
-          "legs_hit": 0
-        },
-        "Rim Rattler": {
-          "legs": [
-            "Jaden McDaniels"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jaden McDaniels": 106
-          },
-          "bkey": "downtown|under 1.5 threes|Jaden McDaniels",
-          "result": "won",
-          "pl": 1.06,
-          "legs_hit": 1
-        }
-      },
       "2026-11-30": {
         "Final Inspection": {
           "legs": [
@@ -2915,8 +2823,9 @@
             "Jamison Battle": 168
           },
           "bkey": "downtown|over 2.5 threes|Jamison Battle",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Starter": {
           "legs": [
@@ -2929,8 +2838,9 @@
             "Jamison Battle": 1100
           },
           "bkey": "|first basket|Jamison Battle",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Opening Set": {
           "legs": [
@@ -2943,8 +2853,9 @@
             "Draymond Green": 1200
           },
           "bkey": "|first basket|Draymond Green",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Master Builder": {
           "legs": [
@@ -2957,8 +2868,9 @@
             "Caleb Martin": 215
           },
           "bkey": "downtown|over 1.5 threes|Caleb Martin",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Jump Ball": {
           "legs": [
@@ -2971,8 +2883,9 @@
             "Karl-Anthony Towns": 800
           },
           "bkey": "|first basket|Karl-Anthony Towns",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 4.8,
+          "legs_hit": 1
         },
         "Center Circle": {
           "legs": [
@@ -2985,10 +2898,12 @@
             "Onyeka Okongwu": 900
           },
           "bkey": "|first basket|Onyeka Okongwu",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-15": {}
     }
   },
   "recap_sent": "2026-12-14",
