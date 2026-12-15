@@ -2975,6 +2975,20 @@
           "bkey": "|first basket|Jamison Battle",
           "result": null,
           "pl": null
+        },
+        "Opening Set": {
+          "legs": [
+            "Draymond Green"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Draymond Green": 1200
+          },
+          "bkey": "|first basket|Draymond Green",
+          "result": null,
+          "pl": null
         }
       }
     }

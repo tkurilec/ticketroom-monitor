@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:56:12.642047+00:00"
+    "checked_at": "2026-12-15T00:49:10.841295+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:56:13.308422+00:00"
+    "checked_at": "2026-12-15T00:49:12.094551+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
@@ -99,10 +99,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:56:15.159493+00:00"
+    "checked_at": "2026-12-15T00:49:12.464637+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "088888617d595fe5020be58aa6d4685445256415d37d7612858ba7892ae56787",
+    "hash": "836ac9ec50721e1506b5d9d252d28a295da64b61bf55335f331ef3d48c5b49e6",
     "confirmed": [
       {
         "name": "Final Inspection",
@@ -118,6 +118,21 @@
         "odds": {
           "Jamison Battle": 168
         }
+      },
+      {
+        "name": "Opening Set",
+        "legs": [
+          "Draymond Green"
+        ],
+        "rr": false,
+        "info": {
+          "Draymond Green": "Warriors vs Grizzlies \u00b7 Mon Dec 14 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Draymond Green": 1200
+        },
+        "units": 0.6,
+        "group": "6"
       },
       {
         "name": "The Starter",
@@ -141,16 +156,20 @@
       ],
       "The Starter": [
         "Jamison Battle"
+      ],
+      "Opening Set": [
+        "Draymond Green"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Jamison Battle",
+      "|first basket|Draymond Green",
       "|first basket|Jamison Battle"
     ],
     "slate": "2026-12-14",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-14T23:56:15.487607+00:00"
+    "checked_at": "2026-12-15T00:49:15.583014+00:00"
   }
 }
