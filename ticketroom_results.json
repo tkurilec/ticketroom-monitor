@@ -1,53 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-01": {
-        "The Net Count": {
-          "legs": [
-            "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Coventry City v Ipswich Town: Ipswich Town under 1.5 goals": -162
-          },
-          "bkey": "totals||Coventry City v Ipswich Town: Ipswich Town under 1.5 goals",
-          "result": "won",
-          "pl": 0.617283950617284,
-          "legs_hit": 1
-        },
-        "Both Barrels": {
-          "legs": [
-            "Lautaro Martinez"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Lautaro Martinez": -115
-          },
-          "bkey": "|anytime goalscorer|Lautaro Martinez",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        },
-        "The Poacher": {
-          "legs": [
-            "Francesco Pio Esposito"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Francesco Pio Esposito": -115
-          },
-          "bkey": "|anytime goalscorer|Francesco Pio Esposito",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-12-02": {
         "The Totals Board": {
           "legs": [
@@ -726,8 +679,9 @@
             "Juventus v Monza: Juventus over 1.5 goals": -197
           },
           "bkey": "totals||Espanyol v Celta Vigo: Celta Vigo under 1.5 goals,Juventus v Monza: Juventus over 1.5 goals",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 1
         },
         "The Banker": {
           "legs": [
@@ -740,10 +694,12 @@
             "Nikola Krstovic": 122
           },
           "bkey": "|anytime goalscorer|Nikola Krstovic",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.4399999999999995,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-15": {}
     },
     "NFL Board": {
       "2026-11-19": {
