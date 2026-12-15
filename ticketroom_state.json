@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:49:10.841295+00:00"
+    "checked_at": "2026-12-15T00:58:12.351113+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "325c31944335962f8ca015f826e1df9e518a902c026114124ac2ea8f0ee78842",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:49:12.094551+00:00"
+    "checked_at": "2026-12-15T00:58:13.541434+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
@@ -99,10 +99,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:49:12.464637+00:00"
+    "checked_at": "2026-12-15T00:58:13.814075+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "836ac9ec50721e1506b5d9d252d28a295da64b61bf55335f331ef3d48c5b49e6",
+    "hash": "e80d140235e4026ddbd3c7fb7563f33d77966914c519d635de5b9fb79fdc25a8",
     "confirmed": [
       {
         "name": "Final Inspection",
@@ -117,6 +117,21 @@
         },
         "odds": {
           "Jamison Battle": 168
+        }
+      },
+      {
+        "name": "Master Builder",
+        "legs": [
+          "Caleb Martin"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Caleb Martin": "Mavericks vs Bucks \u00b7 Mon Dec 14 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Caleb Martin": 215
         }
       },
       {
@@ -159,9 +174,13 @@
       ],
       "Opening Set": [
         "Draymond Green"
+      ],
+      "Master Builder": [
+        "Caleb Martin"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Caleb Martin",
       "downtown|over 2.5 threes|Jamison Battle",
       "|first basket|Draymond Green",
       "|first basket|Jamison Battle"
@@ -170,6 +189,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T00:49:15.583014+00:00"
+    "checked_at": "2026-12-15T00:58:16.024871+00:00"
   }
 }
