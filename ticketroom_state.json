@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:40:23.651160+00:00"
+    "checked_at": "2026-12-15T01:43:11.205485+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:40:23.966985+00:00"
+    "checked_at": "2026-12-15T01:43:11.395927+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "b3a6e3928253098b19a1272602f071172173833d8a6bb2da1bc721aa3467f2cf",
@@ -52,7 +52,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:40:24.671662+00:00"
+    "checked_at": "2026-12-15T01:43:11.641230+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "a3f4bf265ae82a913e4f623ed65572d5f5bc4d65a4436ad3678c1f84c1142c8a",
@@ -177,9 +177,11 @@
       "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-14",
-    "hits": [],
+    "hits": [
+      "a:Karl-Anthony Towns"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T01:40:28.341695+00:00"
+    "checked_at": "2026-12-15T01:43:12.935698+00:00"
   }
 }
