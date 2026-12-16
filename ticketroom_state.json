@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T01:27:10.780668+00:00"
+    "checked_at": "2026-12-16T03:53:17.988335+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T01:27:11.302036+00:00"
+    "checked_at": "2026-12-16T03:53:18.282647+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -36,17 +36,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T01:27:11.536168+00:00"
+    "checked_at": "2026-12-16T03:53:18.396884+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "8467087250aa61bdfa72f1345e928121a0ffeaeef04baf6c99ad1a5145f4d898",
+    "confirmed": [
+      {
+        "name": "Front Rim",
+        "legs": [
+          "Nikola Jokic"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Nikola Jokic": "Nuggets vs Trail Blazers \u00b7 Tue Dec 15 \u00b7 11:00 PM ET"
+        },
+        "odds": {
+          "Nikola Jokic": 104
+        }
+      }
+    ],
+    "announced": {
+      "Front Rim": [
+        "Nikola Jokic"
+      ]
+    },
+    "abets": [
+      "downtown|under 1.5 threes|Nikola Jokic"
+    ],
     "slate": "2026-12-15",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T01:27:11.845002+00:00"
+    "checked_at": "2026-12-16T03:53:20.068824+00:00"
   }
 }

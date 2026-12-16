@@ -2702,7 +2702,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-15": {}
+      "2026-12-15": {
+        "Front Rim": {
+          "legs": [
+            "Nikola Jokic"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Nikola Jokic": 104
+          },
+          "bkey": "downtown|under 1.5 threes|Nikola Jokic",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-15",
