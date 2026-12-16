@@ -2491,7 +2491,36 @@
           "legs_hit": 1
         }
       },
-      "2026-12-16": {}
+      "2026-12-16": {
+        "Center Circle": {
+          "legs": [
+            "Anthony Davis"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Anthony Davis": 600
+          },
+          "bkey": "|first basket|Anthony Davis",
+          "result": null,
+          "pl": null
+        },
+        "Jump Ball": {
+          "legs": [
+            "Jalen Duren"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jalen Duren": 700
+          },
+          "bkey": "|first basket|Jalen Duren",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-16",

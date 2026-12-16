@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T11:08:16.469125+00:00"
+    "checked_at": "2026-12-16T23:40:22.319871+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T11:08:16.702046+00:00"
+    "checked_at": "2026-12-16T23:40:22.571851+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,17 +30,58 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T11:08:16.902086+00:00"
+    "checked_at": "2026-12-16T23:40:22.744355+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "990e4b5fdcaac4cd5263355be0bf42bd9b23b40fbb2bda49b5698f16d07baa1b",
+    "confirmed": [
+      {
+        "name": "Center Circle",
+        "legs": [
+          "Anthony Davis"
+        ],
+        "rr": false,
+        "info": {
+          "Anthony Davis": "Wizards vs Celtics \u00b7 Wed Dec 16 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Anthony Davis": 600
+        },
+        "units": 0.6,
+        "group": "5"
+      },
+      {
+        "name": "Jump Ball",
+        "legs": [
+          "Jalen Duren"
+        ],
+        "rr": false,
+        "info": {
+          "Jalen Duren": "Pistons vs Suns \u00b7 Wed Dec 16 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Jalen Duren": 700
+        },
+        "units": 0.6,
+        "group": "2"
+      }
+    ],
+    "announced": {
+      "Center Circle": [
+        "Anthony Davis"
+      ],
+      "Jump Ball": [
+        "Jalen Duren"
+      ]
+    },
+    "abets": [
+      "|first basket|Anthony Davis",
+      "|first basket|Jalen Duren"
+    ],
     "slate": "2026-12-16",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T11:08:17.245356+00:00"
+    "checked_at": "2026-12-16T23:40:24.346635+00:00"
   }
 }
