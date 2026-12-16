@@ -1731,173 +1731,6 @@
       "2026-12-17": {}
     },
     "NBA Board": {
-      "2026-11-30": {
-        "Final Inspection": {
-          "legs": [
-            "Grayson Allen"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Grayson Allen": 114
-          },
-          "bkey": "downtown|over 2.5 threes|Grayson Allen",
-          "result": "won",
-          "pl": 1.1399999999999997,
-          "legs_hit": 1
-        },
-        "Brick Wall": {
-          "legs": [
-            "Kenrich Williams"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kenrich Williams": -146
-          },
-          "bkey": "downtown|under 1.5 threes|Kenrich Williams",
-          "result": "won",
-          "pl": 0.6849315068493151,
-          "legs_hit": 1
-        },
-        "Bricklayer": {
-          "legs": [
-            "Stephon Castle"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Stephon Castle": -146
-          },
-          "bkey": "downtown|under 2.5 threes|Stephon Castle",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Clank": {
-          "legs": [
-            "Devin Vassell"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Devin Vassell": -130
-          },
-          "bkey": "downtown|under 2.5 threes|Devin Vassell",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Crane Operator": {
-          "legs": [
-            "Zaccharie Risacher"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Zaccharie Risacher": 210
-          },
-          "bkey": "downtown|over 1.5 threes|Zaccharie Risacher",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Grout Line": {
-          "legs": [
-            "Paul George"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Paul George": -110
-          },
-          "bkey": "downtown|under 2.5 threes|Paul George",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Iron Out": {
-          "legs": [
-            "Cooper Flagg"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Cooper Flagg": 102
-          },
-          "bkey": "downtown|under 1.5 threes|Cooper Flagg",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Pallet of Bricks": {
-          "legs": [
-            "P.J. Washington Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "P.J. Washington Jr.": 110
-          },
-          "bkey": "downtown|under 1.5 threes|P.J. Washington Jr.",
-          "result": "won",
-          "pl": 1.1,
-          "legs_hit": 1
-        },
-        "Under Construction": {
-          "legs": [
-            "Julian Champagnie"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Julian Champagnie": -148
-          },
-          "bkey": "downtown|under 3.5 threes|Julian Champagnie",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Building Code": {
-          "legs": [
-            "Trey Murphy III"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Trey Murphy III": -122
-          },
-          "bkey": "downtown|under 2.5 threes|Trey Murphy III",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Cinder Block": {
-          "legs": [
-            "Herbert Jones"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Herbert Jones": -154
-          },
-          "bkey": "downtown|under 1.5 threes|Herbert Jones",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-12-01": {
         "Bricklayer": {
           "legs": [
@@ -2653,10 +2486,12 @@
             "Nikola Jokic": 104
           },
           "bkey": "downtown|under 1.5 threes|Nikola Jokic",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.04,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-16": {}
     }
   },
   "recap_sent": "2026-12-15",
