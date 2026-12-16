@@ -8,18 +8,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T11:07:11.145754+00:00"
+    "checked_at": "2026-12-16T01:27:10.780668+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
     "announced": {},
     "abets": [],
-    "slate": "2026-12-15",
+    "slate": "2026-12-16",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T11:07:11.409687+00:00"
+    "checked_at": "2026-12-16T01:27:11.302036+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -36,7 +36,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T11:07:11.563706+00:00"
+    "checked_at": "2026-12-16T01:27:11.536168+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -47,6 +47,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-15T11:07:12.003059+00:00"
+    "checked_at": "2026-12-16T01:27:11.845002+00:00"
   }
 }
