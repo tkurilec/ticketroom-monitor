@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T06:55:13.584378+00:00"
+    "checked_at": "2026-12-16T10:28:21.260594+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,24 +19,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T06:55:13.844784+00:00"
+    "checked_at": "2026-12-16T10:28:21.510558+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Lead Off Man": [
-        "Bhayshul Tuten"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Bhayshul Tuten"
-    ],
-    "slate": "2026-12-14",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-17",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T06:55:14.007003+00:00"
+    "checked_at": "2026-12-16T10:28:21.946134+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -55,6 +49,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T06:55:15.100052+00:00"
+    "checked_at": "2026-12-16T10:28:22.367447+00:00"
   }
 }
