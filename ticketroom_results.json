@@ -1731,113 +1731,6 @@
       "2026-12-17": {}
     },
     "NBA Board": {
-      "2026-12-01": {
-        "Bricklayer": {
-          "legs": [
-            "LeBron James"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "LeBron James": -132
-          },
-          "bkey": "downtown|under 1.5 threes|LeBron James",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Open Floor": {
-          "legs": [
-            "Onyeka Okongwu"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Onyeka Okongwu": 950
-          },
-          "bkey": "|first basket|Onyeka Okongwu",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Under Construction": {
-          "legs": [
-            "Nickeil Alexander-Walker"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Nickeil Alexander-Walker": -140
-          },
-          "bkey": "downtown|under 3.5 threes|Nickeil Alexander-Walker",
-          "result": "won",
-          "pl": 0.7142857142857144,
-          "legs_hit": 1
-        },
-        "Tip-Off Call": {
-          "legs": [
-            "Oso Ighodaro"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Oso Ighodaro": 1300
-          },
-          "bkey": "|first basket|Oso Ighodaro",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Back Iron": {
-          "legs": [
-            "Reed Sheppard"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Reed Sheppard": -138
-          },
-          "bkey": "downtown|under 2.5 threes|Reed Sheppard",
-          "result": "won",
-          "pl": 0.7246376811594204,
-          "legs_hit": 1
-        },
-        "Cinder Block": {
-          "legs": [
-            "Kevin Durant"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kevin Durant": 114
-          },
-          "bkey": "downtown|under 1.5 threes|Kevin Durant",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Look": {
-          "legs": [
-            "Charles Bassey"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Charles Bassey": 800
-          },
-          "bkey": "|first basket|Charles Bassey",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-12-02": {
         "New Construction": {
           "legs": [
@@ -2503,8 +2396,9 @@
             "Anthony Davis": 600
           },
           "bkey": "|first basket|Anthony Davis",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Jump Ball": {
           "legs": [
@@ -2517,8 +2411,9 @@
             "Jalen Duren": 700
           },
           "bkey": "|first basket|Jalen Duren",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "First Bucket": {
           "legs": [
@@ -2531,8 +2426,9 @@
             "Jakob Poeltl": 1100
           },
           "bkey": "|first basket|Jakob Poeltl",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Win the Tip": {
           "legs": [
@@ -2545,10 +2441,12 @@
             "Aday Mara": 750
           },
           "bkey": "|first basket|Aday Mara",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 4.5,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-17": {}
     }
   },
   "recap_sent": "2026-12-16",

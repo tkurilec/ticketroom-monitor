@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T05:00:28.748486+00:00"
+    "checked_at": "2026-12-17T11:08:20.546242+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T05:00:28.969342+00:00"
+    "checked_at": "2026-12-17T11:08:20.730036+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,38 +30,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T05:00:29.216329+00:00"
+    "checked_at": "2026-12-17T11:08:20.887234+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Center Circle": [
-        "Charles Bassey"
-      ],
-      "Jump Ball": [
-        "Jalen Duren"
-      ],
-      "First Bucket": [
-        "Jakob Poeltl"
-      ],
-      "Win the Tip": [
-        "Aday Mara"
-      ]
-    },
-    "abets": [
-      "|first basket|Aday Mara",
-      "|first basket|Anthony Davis",
-      "|first basket|Charles Bassey",
-      "|first basket|Jakob Poeltl",
-      "|first basket|Jalen Duren"
-    ],
-    "slate": "2026-12-16",
-    "hits": [
-      "a:Aday Mara"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-17",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T05:00:29.540485+00:00"
+    "checked_at": "2026-12-17T11:08:21.226069+00:00"
   }
 }
