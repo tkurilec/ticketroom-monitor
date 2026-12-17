@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:40:19.753636+00:00"
+    "checked_at": "2026-12-17T23:43:16.333162+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:40:19.912104+00:00"
+    "checked_at": "2026-12-17T23:43:16.521094+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,13 +30,28 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:40:20.057627+00:00"
+    "checked_at": "2026-12-17T23:43:16.670782+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "bf4a409e3404d071d6c405100222725324b913b282f558aede9487bcd3e4b32f",
+    "hash": "76dc1f522ccd59e664425e69195b71b63d2efc5532e152e6b53fca95f647d23a",
     "confirmed": [
       {
         "name": "Center Circle",
+        "legs": [
+          "Ivica Zubac"
+        ],
+        "rr": false,
+        "info": {
+          "Ivica Zubac": "Pacers vs Trail Blazers \u00b7 Thu Dec 17 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Ivica Zubac": 700
+        },
+        "units": 0.6,
+        "group": "1"
+      },
+      {
+        "name": "First Bucket",
         "legs": [
           "Morez Johnson Jr."
         ],
@@ -53,16 +68,20 @@
     ],
     "announced": {
       "Center Circle": [
+        "Ivica Zubac"
+      ],
+      "First Bucket": [
         "Morez Johnson Jr."
       ]
     },
     "abets": [
+      "|first basket|Ivica Zubac",
       "|first basket|Morez Johnson Jr."
     ],
     "slate": "2026-12-17",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:40:21.476176+00:00"
+    "checked_at": "2026-12-17T23:43:18.653083+00:00"
   }
 }
