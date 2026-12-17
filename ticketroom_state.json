@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T11:08:20.546242+00:00"
+    "checked_at": "2026-12-17T23:40:19.753636+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T11:08:20.730036+00:00"
+    "checked_at": "2026-12-17T23:40:19.912104+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,17 +30,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T11:08:20.887234+00:00"
+    "checked_at": "2026-12-17T23:40:20.057627+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "bf4a409e3404d071d6c405100222725324b913b282f558aede9487bcd3e4b32f",
+    "confirmed": [
+      {
+        "name": "Center Circle",
+        "legs": [
+          "Morez Johnson Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Morez Johnson Jr.": "Mavericks vs 76ers \u00b7 Thu Dec 17 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Morez Johnson Jr.": 1200
+        },
+        "units": 0.6,
+        "group": "2"
+      }
+    ],
+    "announced": {
+      "Center Circle": [
+        "Morez Johnson Jr."
+      ]
+    },
+    "abets": [
+      "|first basket|Morez Johnson Jr."
+    ],
     "slate": "2026-12-17",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T11:08:21.226069+00:00"
+    "checked_at": "2026-12-17T23:40:21.476176+00:00"
   }
 }

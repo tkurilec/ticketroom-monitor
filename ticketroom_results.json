@@ -2446,7 +2446,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-17": {}
+      "2026-12-17": {
+        "Center Circle": {
+          "legs": [
+            "Morez Johnson Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Morez Johnson Jr.": 1200
+          },
+          "bkey": "|first basket|Morez Johnson Jr.",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-17",
