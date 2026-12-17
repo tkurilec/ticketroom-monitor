@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T23:44:18.397348+00:00"
+    "checked_at": "2026-12-17T00:15:16.153476+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T23:44:18.657366+00:00"
+    "checked_at": "2026-12-17T00:15:16.363401+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,10 +30,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T23:44:18.800432+00:00"
+    "checked_at": "2026-12-17T00:15:16.550878+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "0178d46beebf976e0604ebb42f0f75b0014786a745c203569a4f9d90956300ce",
+    "hash": "f7e6758b85a06abeb275e06633540612a986668477125aa3c520ba9679c642da",
     "confirmed": [
       {
         "name": "Center Circle",
@@ -49,6 +49,21 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "First Bucket",
+        "legs": [
+          "Jakob Poeltl"
+        ],
+        "rr": false,
+        "info": {
+          "Jakob Poeltl": "Raptors vs Spurs \u00b7 Wed Dec 16 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Jakob Poeltl": 1100
+        },
+        "units": 0.6,
+        "group": "7"
       },
       {
         "name": "Jump Ball",
@@ -72,17 +87,21 @@
       ],
       "Jump Ball": [
         "Jalen Duren"
+      ],
+      "First Bucket": [
+        "Jakob Poeltl"
       ]
     },
     "abets": [
       "|first basket|Anthony Davis",
       "|first basket|Charles Bassey",
+      "|first basket|Jakob Poeltl",
       "|first basket|Jalen Duren"
     ],
     "slate": "2026-12-16",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-16T23:44:20.825600+00:00"
+    "checked_at": "2026-12-17T00:15:19.133019+00:00"
   }
 }

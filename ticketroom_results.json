@@ -2519,6 +2519,20 @@
           "bkey": "|first basket|Jalen Duren",
           "result": null,
           "pl": null
+        },
+        "First Bucket": {
+          "legs": [
+            "Jakob Poeltl"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jakob Poeltl": 1100
+          },
+          "bkey": "|first basket|Jakob Poeltl",
+          "result": null,
+          "pl": null
         }
       }
     }
