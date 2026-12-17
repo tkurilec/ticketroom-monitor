@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T00:15:16.153476+00:00"
+    "checked_at": "2026-12-17T00:40:15.181924+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T00:15:16.363401+00:00"
+    "checked_at": "2026-12-17T00:40:15.405662+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,10 +30,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T00:15:16.550878+00:00"
+    "checked_at": "2026-12-17T00:40:15.551297+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "f7e6758b85a06abeb275e06633540612a986668477125aa3c520ba9679c642da",
+    "hash": "29f09305a14978aa74479b0661a38f7fb9ff32a291a1158b4e94d500025e5015",
     "confirmed": [
       {
         "name": "Center Circle",
@@ -79,6 +79,21 @@
         },
         "units": 0.6,
         "group": "2"
+      },
+      {
+        "name": "Win the Tip",
+        "legs": [
+          "Aday Mara"
+        ],
+        "rr": false,
+        "info": {
+          "Aday Mara": "Thunder vs Kings \u00b7 Wed Dec 16 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Aday Mara": 750
+        },
+        "units": 0.6,
+        "group": "10"
       }
     ],
     "announced": {
@@ -90,9 +105,13 @@
       ],
       "First Bucket": [
         "Jakob Poeltl"
+      ],
+      "Win the Tip": [
+        "Aday Mara"
       ]
     },
     "abets": [
+      "|first basket|Aday Mara",
       "|first basket|Anthony Davis",
       "|first basket|Charles Bassey",
       "|first basket|Jakob Poeltl",
@@ -102,6 +121,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T00:15:19.133019+00:00"
+    "checked_at": "2026-12-17T00:40:17.794693+00:00"
   }
 }

@@ -2533,6 +2533,20 @@
           "bkey": "|first basket|Jakob Poeltl",
           "result": null,
           "pl": null
+        },
+        "Win the Tip": {
+          "legs": [
+            "Aday Mara"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Aday Mara": 750
+          },
+          "bkey": "|first basket|Aday Mara",
+          "result": null,
+          "pl": null
         }
       }
     }
