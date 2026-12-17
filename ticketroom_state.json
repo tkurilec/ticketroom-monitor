@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T01:12:13.750397+00:00"
+    "checked_at": "2026-12-17T05:00:28.748486+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T01:12:14.138168+00:00"
+    "checked_at": "2026-12-17T05:00:28.969342+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,72 +30,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T01:12:14.463606+00:00"
+    "checked_at": "2026-12-17T05:00:29.216329+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "29f09305a14978aa74479b0661a38f7fb9ff32a291a1158b4e94d500025e5015",
-    "confirmed": [
-      {
-        "name": "Center Circle",
-        "legs": [
-          "Charles Bassey"
-        ],
-        "rr": false,
-        "info": {
-          "Charles Bassey": "Warriors vs Pacers \u00b7 Wed Dec 16 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Charles Bassey": 1000
-        },
-        "units": 0.6,
-        "group": "4"
-      },
-      {
-        "name": "First Bucket",
-        "legs": [
-          "Jakob Poeltl"
-        ],
-        "rr": false,
-        "info": {
-          "Jakob Poeltl": "Raptors vs Spurs \u00b7 Wed Dec 16 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jakob Poeltl": 1100
-        },
-        "units": 0.6,
-        "group": "7"
-      },
-      {
-        "name": "Jump Ball",
-        "legs": [
-          "Jalen Duren"
-        ],
-        "rr": false,
-        "info": {
-          "Jalen Duren": "Pistons vs Suns \u00b7 Wed Dec 16 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Jalen Duren": 700
-        },
-        "units": 0.6,
-        "group": "2"
-      },
-      {
-        "name": "Win the Tip",
-        "legs": [
-          "Aday Mara"
-        ],
-        "rr": false,
-        "info": {
-          "Aday Mara": "Thunder vs Kings \u00b7 Wed Dec 16 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Aday Mara": 750
-        },
-        "units": 0.6,
-        "group": "10"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Center Circle": [
         "Charles Bassey"
@@ -123,6 +62,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T01:12:15.587706+00:00"
+    "checked_at": "2026-12-17T05:00:29.540485+00:00"
   }
 }
