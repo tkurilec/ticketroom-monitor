@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T00:00:43.648501+00:00"
+    "checked_at": "2026-12-18T01:29:15.940731+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T00:00:43.812784+00:00"
+    "checked_at": "2026-12-18T01:29:16.151047+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "9c4b2b729ab12619b951c14b7dbe479d17c54bcc711dc8380ac9beaec08558e5",
@@ -66,10 +66,12 @@
       "|anytime touchdown|Deebo Samuel Sr."
     ],
     "slate": "2026-12-17",
-    "hits": [],
+    "hits": [
+      "ftd:Christian McCaffrey"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T00:00:45.388471+00:00"
+    "checked_at": "2026-12-18T01:29:16.597212+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "bf4a409e3404d071d6c405100222725324b913b282f558aede9487bcd3e4b32f",
@@ -106,6 +108,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T00:00:45.632505+00:00"
+    "checked_at": "2026-12-18T01:29:16.941843+00:00"
   }
 }
