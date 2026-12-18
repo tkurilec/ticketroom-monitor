@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T01:29:15.940731+00:00"
+    "checked_at": "2026-12-18T01:40:21.355151+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T01:29:16.151047+00:00"
+    "checked_at": "2026-12-18T01:40:21.561531+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "9c4b2b729ab12619b951c14b7dbe479d17c54bcc711dc8380ac9beaec08558e5",
@@ -71,10 +71,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T01:29:16.597212+00:00"
+    "checked_at": "2026-12-18T01:40:22.056011+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "bf4a409e3404d071d6c405100222725324b913b282f558aede9487bcd3e4b32f",
+    "hash": "a9d0e4625ae50311628fb2b69feeaf976a99d326d493c91db1dfffadc14024d9",
     "confirmed": [
       {
         "name": "Center Circle",
@@ -90,6 +90,21 @@
         },
         "units": 0.6,
         "group": "2"
+      },
+      {
+        "name": "First Bucket",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs Nuggets \u00b7 Thu Dec 17 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 850
+        },
+        "units": 0.6,
+        "group": "3"
       }
     ],
     "announced": {
@@ -97,17 +112,18 @@
         "Morez Johnson Jr."
       ],
       "First Bucket": [
-        "Morez Johnson Jr."
+        "Onyeka Okongwu"
       ]
     },
     "abets": [
       "|first basket|Ivica Zubac",
-      "|first basket|Morez Johnson Jr."
+      "|first basket|Morez Johnson Jr.",
+      "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-17",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T01:29:16.941843+00:00"
+    "checked_at": "2026-12-18T01:40:23.967345+00:00"
   }
 }
