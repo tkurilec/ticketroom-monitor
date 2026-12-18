@@ -1728,7 +1728,36 @@
           "legs_hit": 0
         }
       },
-      "2026-12-17": {}
+      "2026-12-17": {
+        "First Dance": {
+          "legs": [
+            "Christian McCaffrey"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Christian McCaffrey": 300
+          },
+          "bkey": "ftd|first touchdown scorer|Christian McCaffrey",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Deebo Samuel Sr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Deebo Samuel Sr.": 198
+          },
+          "bkey": "|anytime touchdown|Deebo Samuel Sr.",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-02": {

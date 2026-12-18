@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:53:17.067943+00:00"
+    "checked_at": "2026-12-18T00:00:43.648501+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,18 +19,57 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:53:17.304088+00:00"
+    "checked_at": "2026-12-18T00:00:43.812784+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "9c4b2b729ab12619b951c14b7dbe479d17c54bcc711dc8380ac9beaec08558e5",
+    "confirmed": [
+      {
+        "name": "First Dance",
+        "legs": [
+          "Christian McCaffrey"
+        ],
+        "rr": false,
+        "info": {
+          "Christian McCaffrey": "49ers vs Chargers \u00b7 Thu Dec 17 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Christian McCaffrey": 300
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Deebo Samuel Sr."
+        ],
+        "rr": false,
+        "info": {
+          "Deebo Samuel Sr.": "49ers vs Chargers \u00b7 Thu Dec 17 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Deebo Samuel Sr.": 198
+        }
+      }
+    ],
+    "announced": {
+      "First Dance": [
+        "Christian McCaffrey"
+      ],
+      "The Workhorse": [
+        "Deebo Samuel Sr."
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Christian McCaffrey",
+      "|anytime touchdown|Deebo Samuel Sr."
+    ],
     "slate": "2026-12-17",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:53:17.524570+00:00"
+    "checked_at": "2026-12-18T00:00:45.388471+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "bf4a409e3404d071d6c405100222725324b913b282f558aede9487bcd3e4b32f",
@@ -67,6 +106,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-17T23:53:17.997760+00:00"
+    "checked_at": "2026-12-18T00:00:45.632505+00:00"
   }
 }
