@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T05:00:30.260574+00:00"
+    "checked_at": "2026-12-18T11:06:21.093174+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T05:00:30.496580+00:00"
+    "checked_at": "2026-12-18T11:06:21.268989+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -42,28 +42,17 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T05:00:30.762757+00:00"
+    "checked_at": "2026-12-18T11:06:21.413274+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Center Circle": [
-        "Morez Johnson Jr."
-      ],
-      "First Bucket": [
-        "Onyeka Okongwu"
-      ]
-    },
-    "abets": [
-      "|first basket|Ivica Zubac",
-      "|first basket|Morez Johnson Jr.",
-      "|first basket|Onyeka Okongwu"
-    ],
-    "slate": "2026-12-17",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-18",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T05:00:31.036124+00:00"
+    "checked_at": "2026-12-18T11:06:21.902267+00:00"
   }
 }
