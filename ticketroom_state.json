@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:06:21.093174+00:00"
+    "checked_at": "2026-12-18T11:18:39.655962+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,30 +19,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:06:21.268989+00:00"
+    "checked_at": "2026-12-18T11:18:39.800274+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Dance": [
-        "Christian McCaffrey"
-      ],
-      "The Workhorse": [
-        "Deebo Samuel Sr."
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Christian McCaffrey",
-      "|anytime touchdown|Deebo Samuel Sr."
-    ],
-    "slate": "2026-12-17",
-    "hits": [
-      "ftd:Christian McCaffrey"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-19",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:06:21.413274+00:00"
+    "checked_at": "2026-12-18T11:18:40.226172+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -53,6 +41,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:06:21.902267+00:00"
+    "checked_at": "2026-12-18T11:18:40.427456+00:00"
   }
 }

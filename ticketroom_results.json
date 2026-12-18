@@ -500,233 +500,6 @@
       "2026-12-16": {}
     },
     "NFL Board": {
-      "2026-11-22": {
-        "Audible": {
-          "legs": [
-            "Travis Hunter"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Travis Hunter": 650
-          },
-          "bkey": "|anytime touchdown|Travis Hunter",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Bell Cow": {
-          "legs": [
-            "D'Andre Swift"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "D'Andre Swift": -150
-          },
-          "bkey": "|anytime touchdown|D'Andre Swift",
-          "result": "won",
-          "pl": 0.6666666666666665,
-          "legs_hit": 1
-        },
-        "First Read": {
-          "legs": [
-            "Sam LaPorta"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Sam LaPorta": 225
-          },
-          "bkey": "|anytime touchdown|Sam LaPorta",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Bhayshul Tuten"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bhayshul Tuten": -111
-          },
-          "bkey": "|anytime touchdown|Bhayshul Tuten",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Hard Count": {
-          "legs": [
-            "Greg Dortch"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Greg Dortch": 1500
-          },
-          "bkey": "|anytime touchdown|Greg Dortch",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Hurry Up": {
-          "legs": [
-            "Isaac TeSlaa"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Isaac TeSlaa": 475
-          },
-          "bkey": "|anytime touchdown|Isaac TeSlaa",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Inside the Ten": {
-          "legs": [
-            "Kenny Gainwell"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kenny Gainwell": 375
-          },
-          "bkey": "|anytime touchdown|Kenny Gainwell",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Move the Chains": {
-          "legs": [
-            "Xavier Worthy"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Xavier Worthy": 360
-          },
-          "bkey": "|anytime touchdown|Xavier Worthy",
-          "result": "won",
-          "pl": 3.5999999999999996,
-          "legs_hit": 1
-        },
-        "Short Yardage": {
-          "legs": [
-            "Chris Rodriguez Jr."
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chris Rodriguez Jr.": 250
-          },
-          "bkey": "|anytime touchdown|Chris Rodriguez Jr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Strike First": {
-          "legs": [
-            "Jahmyr Gibbs"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jahmyr Gibbs": 270
-          },
-          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Checkdown": {
-          "legs": [
-            "Jameson Williams"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jameson Williams": 228
-          },
-          "bkey": "|anytime touchdown|Jameson Williams",
-          "result": "won",
-          "pl": 2.28,
-          "legs_hit": 1
-        },
-        "The Workhorse": {
-          "legs": [
-            "James Cook"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "James Cook": -186
-          },
-          "bkey": "|anytime touchdown|James Cook",
-          "result": "won",
-          "pl": 0.5376344086021505,
-          "legs_hit": 1
-        },
-        "Two Minute Drill": {
-          "legs": [
-            "Brian Thomas Jr."
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Brian Thomas Jr.": 575
-          },
-          "bkey": "|anytime touchdown|Brian Thomas Jr.",
-          "result": "won",
-          "pl": 5.75,
-          "legs_hit": 1
-        },
-        "Red Zone Target": {
-          "legs": [
-            "J.K. Dobbins"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "J.K. Dobbins": 250
-          },
-          "bkey": "|anytime touchdown|J.K. Dobbins",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Sneak": {
-          "legs": [
-            "Deebo Samuel Sr."
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Deebo Samuel Sr.": 350
-          },
-          "bkey": "|anytime touchdown|Deebo Samuel Sr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-23": {
         "Bell Cow": {
           "legs": [
@@ -1740,8 +1513,9 @@
             "Christian McCaffrey": 300
           },
           "bkey": "ftd|first touchdown scorer|Christian McCaffrey",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.0,
+          "legs_hit": 1
         },
         "The Workhorse": {
           "legs": [
@@ -1754,10 +1528,12 @@
             "Deebo Samuel Sr.": 198
           },
           "bkey": "|anytime touchdown|Deebo Samuel Sr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-19": {}
     },
     "NBA Board": {
       "2026-12-03": {},
