@@ -1539,7 +1539,6 @@
       "2026-12-19": {}
     },
     "NBA Board": {
-      "2026-12-03": {},
       "2026-12-04": {
         "First Look": {
           "legs": [
@@ -2176,8 +2175,9 @@
             "Jalen Duren": 800
           },
           "bkey": "|first basket|Jalen Duren",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Win the Tip": {
           "legs": [
@@ -2190,8 +2190,9 @@
             "Jordan Walsh": 1500
           },
           "bkey": "|first basket|Jordan Walsh",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Bucket One": {
           "legs": [
@@ -2204,8 +2205,9 @@
             "Ousmane Dieng": 1300
           },
           "bkey": "|first basket|Ousmane Dieng",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Opening Tip": {
           "legs": [
@@ -2218,10 +2220,12 @@
             "Klay Thompson": 950
           },
           "bkey": "|first basket|Klay Thompson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-19": {}
     }
   },
   "recap_sent": "2026-12-18",

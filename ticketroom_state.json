@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T05:00:22.250384+00:00"
+    "checked_at": "2026-12-19T11:06:15.151821+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "988f8a63ed07882ac4a6bde3695c09d54a3950d6ffeb303bc092608331d8369f",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T05:00:22.879449+00:00"
+    "checked_at": "2026-12-19T11:06:16.127318+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,37 +64,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T05:00:23.029512+00:00"
+    "checked_at": "2026-12-19T11:06:16.259815+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Bucket": [
-        "Mikel Brown Jr."
-      ],
-      "Opening Tip": [
-        "Klay Thompson"
-      ],
-      "Win the Tip": [
-        "Jaxson Hayes"
-      ],
-      "Bucket One": [
-        "Ousmane Dieng"
-      ]
-    },
-    "abets": [
-      "|first basket|Jalen Duren",
-      "|first basket|Jaxson Hayes",
-      "|first basket|Jordan Walsh",
-      "|first basket|Klay Thompson",
-      "|first basket|Mikel Brown Jr.",
-      "|first basket|Ousmane Dieng"
-    ],
-    "slate": "2026-12-18",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-19",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T05:00:23.190913+00:00"
+    "checked_at": "2026-12-19T11:06:16.757993+00:00"
   }
 }
