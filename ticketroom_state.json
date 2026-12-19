@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T15:28:34.217173+00:00"
+    "checked_at": "2026-12-19T15:51:13.482913+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "711c35bbbfd3cac95faff182fc0b40798b36e3e18b7f4608436c571b32f65120",
@@ -69,11 +69,12 @@
     ],
     "slate": "2026-12-19",
     "hits": [
+      "t:FC Augsburg v SC Paderborn 07: Both teams to score",
       "t:Valencia v Espanyol: Espanyol to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T15:28:37.900603+00:00"
+    "checked_at": "2026-12-19T15:51:16.568338+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -84,7 +85,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T15:28:38.032528+00:00"
+    "checked_at": "2026-12-19T15:51:16.733776+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,6 +96,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T15:28:38.229908+00:00"
+    "checked_at": "2026-12-19T15:51:16.940792+00:00"
   }
 }
