@@ -8,58 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:23:36.578719+00:00"
+    "checked_at": "2026-12-19T04:45:22.020879+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c5aa8667add7126e78bc15a935e658c763ef2763a8024077ed2b42d28c2d2410",
+    "hash": "988f8a63ed07882ac4a6bde3695c09d54a3950d6ffeb303bc092608331d8369f",
     "confirmed": [
       {
-        "name": "Main Man",
+        "name": "Ninety Minutes",
         "legs": [
-          "Brian White"
+          "FC Augsburg v SC Paderborn 07: Both teams to score",
+          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
+          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
+          "Valencia v Espanyol: Espanyol to score"
         ],
         "rr": false,
+        "market": "",
+        "kind": "totals",
         "info": {
-          "Brian White": "Vancouver Whitecaps vs New England Revolution \u00b7 Fri Dec 18 \u00b7 9:00 PM ET"
+          "FC Augsburg v SC Paderborn 07: Both teams to score": "Sat Dec 19 \u00b7 9:30 AM ET",
+          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals": "Sat Dec 19 \u00b7 9:30 AM ET",
+          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals": "Sat Dec 19 \u00b7 12:30 PM ET",
+          "Valencia v Espanyol: Espanyol to score": "Sat Dec 19 \u00b7 10:15 AM ET"
         },
         "odds": {
-          "Brian White": -100
-        },
-        "units": 2
-      },
-      {
-        "name": "Target Man",
-        "legs": [
-          "Elye Wahi"
-        ],
-        "rr": false,
-        "info": {
-          "Elye Wahi": "Nice vs Toulouse \u00b7 Fri Dec 18 \u00b7 12:00 PM ET"
-        },
-        "odds": {
-          "Elye Wahi": 130
+          "FC Augsburg v SC Paderborn 07: Both teams to score": -225,
+          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals": -230,
+          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals": -220,
+          "Valencia v Espanyol: Espanyol to score": -230
         }
       }
     ],
     "announced": {
-      "Target Man": [
-        "Elye Wahi"
-      ],
-      "Main Man": [
-        "Brian White"
+      "Ninety Minutes": [
+        "FC Augsburg v SC Paderborn 07: Both teams to score",
+        "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
+        "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
+        "Valencia v Espanyol: Espanyol to score"
       ]
     },
     "abets": [
-      "|anytime goalscorer|Brian White",
-      "|anytime goalscorer|Elye Wahi"
+      "totals||FC Augsburg v SC Paderborn 07: Both teams to score,Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals,SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals,Valencia v Espanyol: Espanyol to score"
     ],
-    "slate": "2026-12-18",
-    "hits": [
-      "a:Elye Wahi"
-    ],
+    "slate": "2026-12-19",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:23:39.328659+00:00"
+    "checked_at": "2026-12-19T04:45:24.075543+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -70,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:23:39.503788+00:00"
+    "checked_at": "2026-12-19T04:45:24.192015+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "f7a0e214b557db37e84941255f9bf1f8c19c5ae9be6222e6090687f27d0db68c",
@@ -162,6 +156,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:23:40.649544+00:00"
+    "checked_at": "2026-12-19T04:45:25.307046+00:00"
   }
 }
