@@ -2188,6 +2188,34 @@
           "bkey": "|first basket|Jordan Walsh",
           "result": null,
           "pl": null
+        },
+        "Bucket One": {
+          "legs": [
+            "Ousmane Dieng"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Ousmane Dieng": 1300
+          },
+          "bkey": "|first basket|Ousmane Dieng",
+          "result": null,
+          "pl": null
+        },
+        "Opening Tip": {
+          "legs": [
+            "Klay Thompson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Klay Thompson": 950
+          },
+          "bkey": "|first basket|Klay Thompson",
+          "result": null,
+          "pl": null
         }
       }
     }

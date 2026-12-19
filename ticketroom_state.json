@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:23:13.222599+00:00"
+    "checked_at": "2026-12-19T00:59:29.060101+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "31cdd7d560f944e0386989c99368a8ef23c23ee863df393070e8bf5119dcca37",
@@ -39,7 +39,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:23:14.228120+00:00"
+    "checked_at": "2026-12-19T00:59:29.704428+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -50,11 +50,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:23:14.376051+00:00"
+    "checked_at": "2026-12-19T00:59:29.839693+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "7cf30e45b59bf7b245ed3ba6963431f3cdef845460ec8541e8f8799ba84fb772",
+    "hash": "f7a0e214b557db37e84941255f9bf1f8c19c5ae9be6222e6090687f27d0db68c",
     "confirmed": [
+      {
+        "name": "Bucket One",
+        "legs": [
+          "Ousmane Dieng"
+        ],
+        "rr": false,
+        "info": {
+          "Ousmane Dieng": "Bucks vs Suns \u00b7 Fri Dec 18 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Ousmane Dieng": 1300
+        },
+        "units": 0.6,
+        "group": "11"
+      },
       {
         "name": "First Bucket",
         "legs": [
@@ -69,6 +84,21 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "Opening Tip",
+        "legs": [
+          "Klay Thompson"
+        ],
+        "rr": false,
+        "info": {
+          "Klay Thompson": "Heat vs Clippers \u00b7 Fri Dec 18 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Klay Thompson": 950
+        },
+        "units": 0.6,
+        "group": "7"
       },
       {
         "name": "Win the Tip",
@@ -91,22 +121,27 @@
         "Mikel Brown Jr."
       ],
       "Opening Tip": [
-        "Jalen Duren"
+        "Klay Thompson"
       ],
       "Win the Tip": [
         "Jaxson Hayes"
+      ],
+      "Bucket One": [
+        "Ousmane Dieng"
       ]
     },
     "abets": [
       "|first basket|Jalen Duren",
       "|first basket|Jaxson Hayes",
       "|first basket|Jordan Walsh",
-      "|first basket|Mikel Brown Jr."
+      "|first basket|Klay Thompson",
+      "|first basket|Mikel Brown Jr.",
+      "|first basket|Ousmane Dieng"
     ],
     "slate": "2026-12-18",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:23:16.195821+00:00"
+    "checked_at": "2026-12-19T00:59:31.883356+00:00"
   }
 }
