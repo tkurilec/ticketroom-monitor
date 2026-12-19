@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T04:45:22.020879+00:00"
+    "checked_at": "2026-12-19T05:00:22.250384+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "988f8a63ed07882ac4a6bde3695c09d54a3950d6ffeb303bc092608331d8369f",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T04:45:24.075543+00:00"
+    "checked_at": "2026-12-19T05:00:22.879449+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,72 +64,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T04:45:24.192015+00:00"
+    "checked_at": "2026-12-19T05:00:23.029512+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "f7a0e214b557db37e84941255f9bf1f8c19c5ae9be6222e6090687f27d0db68c",
-    "confirmed": [
-      {
-        "name": "Bucket One",
-        "legs": [
-          "Ousmane Dieng"
-        ],
-        "rr": false,
-        "info": {
-          "Ousmane Dieng": "Bucks vs Suns \u00b7 Fri Dec 18 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Ousmane Dieng": 1300
-        },
-        "units": 0.6,
-        "group": "11"
-      },
-      {
-        "name": "First Bucket",
-        "legs": [
-          "Mikel Brown Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Mikel Brown Jr.": "Nets vs Magic \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Mikel Brown Jr.": 900
-        },
-        "units": 0.6,
-        "group": "4"
-      },
-      {
-        "name": "Opening Tip",
-        "legs": [
-          "Klay Thompson"
-        ],
-        "rr": false,
-        "info": {
-          "Klay Thompson": "Heat vs Clippers \u00b7 Fri Dec 18 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Klay Thompson": 950
-        },
-        "units": 0.6,
-        "group": "7"
-      },
-      {
-        "name": "Win the Tip",
-        "legs": [
-          "Jaxson Hayes"
-        ],
-        "rr": false,
-        "info": {
-          "Jaxson Hayes": "Jazz vs Celtics \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jaxson Hayes": 1000
-        },
-        "units": 0.6,
-        "group": "5"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "First Bucket": [
         "Mikel Brown Jr."
@@ -156,6 +95,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T04:45:25.307046+00:00"
+    "checked_at": "2026-12-19T05:00:23.190913+00:00"
   }
 }
