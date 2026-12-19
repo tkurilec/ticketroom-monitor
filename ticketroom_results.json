@@ -1,23 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-03": {
-        "Ninety Minutes": {
-          "legs": [
-            "Tottenham Hotspur v Fulham: Fulham to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tottenham Hotspur v Fulham: Fulham to score": -190
-          },
-          "bkey": "totals||Tottenham Hotspur v Fulham: Fulham to score",
-          "result": "won",
-          "pl": 0.5263157894736841,
-          "legs_hit": 1
-        }
-      },
       "2026-12-04": {
         "Back of the Net": {
           "legs": [
@@ -497,7 +480,23 @@
         }
       },
       "2026-12-15": {},
-      "2026-12-16": {}
+      "2026-12-16": {},
+      "2026-12-18": {
+        "Target Man": {
+          "legs": [
+            "Elye Wahi"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Elye Wahi": 130
+          },
+          "bkey": "|anytime goalscorer|Elye Wahi",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NFL Board": {
       "2026-11-23": {
@@ -2173,6 +2172,20 @@
             "Jalen Duren": 800
           },
           "bkey": "|first basket|Jalen Duren",
+          "result": null,
+          "pl": null
+        },
+        "Win the Tip": {
+          "legs": [
+            "Jordan Walsh"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jordan Walsh": 1500
+          },
+          "bkey": "|first basket|Jordan Walsh",
           "result": null,
           "pl": null
         }

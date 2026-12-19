@@ -8,18 +8,38 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:10:19.276860+00:00"
+    "checked_at": "2026-12-19T00:18:31.114299+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
-    "slate": "2026-12-16",
+    "hash": "31cdd7d560f944e0386989c99368a8ef23c23ee863df393070e8bf5119dcca37",
+    "confirmed": [
+      {
+        "name": "Target Man",
+        "legs": [
+          "Elye Wahi"
+        ],
+        "rr": false,
+        "info": {
+          "Elye Wahi": "Nice vs Toulouse \u00b7 Fri Dec 18 \u00b7 12:00 PM ET"
+        },
+        "odds": {
+          "Elye Wahi": 130
+        }
+      }
+    ],
+    "announced": {
+      "Target Man": [
+        "Elye Wahi"
+      ]
+    },
+    "abets": [
+      "|anytime goalscorer|Elye Wahi"
+    ],
+    "slate": "2026-12-18",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:10:19.500439+00:00"
+    "checked_at": "2026-12-19T00:18:33.652269+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,13 +50,28 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:10:19.686183+00:00"
+    "checked_at": "2026-12-19T00:18:33.988390+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "265310cc646f97dfafef55f12ac1243f304b4f111d3d44c8708f23e33875a5e5",
+    "hash": "396403be82800210b925f60ebd73b62b73db010796c84917553db0962db76735",
     "confirmed": [
       {
         "name": "First Bucket",
+        "legs": [
+          "Mikel Brown Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Mikel Brown Jr.": "Nets vs Magic \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Mikel Brown Jr.": 900
+        },
+        "units": 0.6,
+        "group": "4"
+      },
+      {
+        "name": "Opening Tip",
         "legs": [
           "Jalen Duren"
         ],
@@ -49,20 +84,43 @@
         },
         "units": 0.6,
         "group": "6"
+      },
+      {
+        "name": "Win the Tip",
+        "legs": [
+          "Jordan Walsh"
+        ],
+        "rr": false,
+        "info": {
+          "Jordan Walsh": "Celtics vs Jazz \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Jordan Walsh": 1500
+        },
+        "units": 0.6,
+        "group": "5"
       }
     ],
     "announced": {
       "First Bucket": [
+        "Mikel Brown Jr."
+      ],
+      "Opening Tip": [
         "Jalen Duren"
+      ],
+      "Win the Tip": [
+        "Jordan Walsh"
       ]
     },
     "abets": [
-      "|first basket|Jalen Duren"
+      "|first basket|Jalen Duren",
+      "|first basket|Jordan Walsh",
+      "|first basket|Mikel Brown Jr."
     ],
     "slate": "2026-12-18",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:10:21.418665+00:00"
+    "checked_at": "2026-12-19T00:18:36.407031+00:00"
   }
 }
