@@ -2161,7 +2161,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-18": {}
+      "2026-12-18": {
+        "First Bucket": {
+          "legs": [
+            "Jalen Duren"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jalen Duren": 800
+          },
+          "bkey": "|first basket|Jalen Duren",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-18",

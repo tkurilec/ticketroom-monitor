@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:18:39.655962+00:00"
+    "checked_at": "2026-12-19T00:10:19.276860+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -19,7 +19,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:18:39.800274+00:00"
+    "checked_at": "2026-12-19T00:10:19.500439+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -30,17 +30,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:18:40.226172+00:00"
+    "checked_at": "2026-12-19T00:10:19.686183+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "265310cc646f97dfafef55f12ac1243f304b4f111d3d44c8708f23e33875a5e5",
+    "confirmed": [
+      {
+        "name": "First Bucket",
+        "legs": [
+          "Jalen Duren"
+        ],
+        "rr": false,
+        "info": {
+          "Jalen Duren": "Pistons vs Cavaliers \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Jalen Duren": 800
+        },
+        "units": 0.6,
+        "group": "6"
+      }
+    ],
+    "announced": {
+      "First Bucket": [
+        "Jalen Duren"
+      ]
+    },
+    "abets": [
+      "|first basket|Jalen Duren"
+    ],
     "slate": "2026-12-18",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-18T11:18:40.427456+00:00"
+    "checked_at": "2026-12-19T00:10:21.418665+00:00"
   }
 }
