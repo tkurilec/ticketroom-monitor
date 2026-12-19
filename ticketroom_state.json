@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:05:17.681979+00:00"
+    "checked_at": "2026-12-19T01:23:36.578719+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "31cdd7d560f944e0386989c99368a8ef23c23ee863df393070e8bf5119dcca37",
+    "hash": "c5aa8667add7126e78bc15a935e658c763ef2763a8024077ed2b42d28c2d2410",
     "confirmed": [
+      {
+        "name": "Main Man",
+        "legs": [
+          "Brian White"
+        ],
+        "rr": false,
+        "info": {
+          "Brian White": "Vancouver Whitecaps vs New England Revolution \u00b7 Fri Dec 18 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Brian White": -100
+        },
+        "units": 2
+      },
       {
         "name": "Target Man",
         "legs": [
@@ -30,9 +44,13 @@
     "announced": {
       "Target Man": [
         "Elye Wahi"
+      ],
+      "Main Man": [
+        "Brian White"
       ]
     },
     "abets": [
+      "|anytime goalscorer|Brian White",
       "|anytime goalscorer|Elye Wahi"
     ],
     "slate": "2026-12-18",
@@ -41,7 +59,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:05:19.305034+00:00"
+    "checked_at": "2026-12-19T01:23:39.328659+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -52,7 +70,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:05:19.464426+00:00"
+    "checked_at": "2026-12-19T01:23:39.503788+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "f7a0e214b557db37e84941255f9bf1f8c19c5ae9be6222e6090687f27d0db68c",
@@ -144,6 +162,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T01:05:20.435126+00:00"
+    "checked_at": "2026-12-19T01:23:40.649544+00:00"
   }
 }

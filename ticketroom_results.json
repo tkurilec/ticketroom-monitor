@@ -495,6 +495,20 @@
           "bkey": "|anytime goalscorer|Elye Wahi",
           "result": null,
           "pl": null
+        },
+        "Main Man": {
+          "legs": [
+            "Brian White"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Brian White": -100
+          },
+          "bkey": "|anytime goalscorer|Brian White",
+          "result": null,
+          "pl": null
         }
       }
     },
