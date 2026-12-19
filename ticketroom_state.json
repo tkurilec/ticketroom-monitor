@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T16:26:15.721077+00:00"
+    "checked_at": "2026-12-19T19:24:15.975255+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "711c35bbbfd3cac95faff182fc0b40798b36e3e18b7f4608436c571b32f65120",
@@ -71,12 +71,13 @@
     "hits": [
       "a:Patrik Schick",
       "t:FC Augsburg v SC Paderborn 07: Both teams to score",
+      "t:Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
       "t:SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
       "t:Valencia v Espanyol: Espanyol to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T16:26:19.620887+00:00"
+    "checked_at": "2026-12-19T19:24:18.981561+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,7 +88,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T16:26:19.806617+00:00"
+    "checked_at": "2026-12-19T19:24:19.195804+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -98,6 +99,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T16:26:19.995682+00:00"
+    "checked_at": "2026-12-19T19:24:19.371291+00:00"
   }
 }
