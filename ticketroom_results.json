@@ -499,6 +499,20 @@
           "bkey": "totals||FC Augsburg v SC Paderborn 07: Both teams to score,Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals,SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals,Valencia v Espanyol: Espanyol to score",
           "result": null,
           "pl": null
+        },
+        "Double Up": {
+          "legs": [
+            "Patrik Schick"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Patrik Schick": -190
+          },
+          "bkey": "|anytime goalscorer|Patrik Schick",
+          "result": null,
+          "pl": null
         }
       }
     },
