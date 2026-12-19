@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:18:31.114299+00:00"
+    "checked_at": "2026-12-19T00:23:13.222599+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "31cdd7d560f944e0386989c99368a8ef23c23ee863df393070e8bf5119dcca37",
@@ -39,7 +39,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:18:33.652269+00:00"
+    "checked_at": "2026-12-19T00:23:14.228120+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -50,10 +50,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:18:33.988390+00:00"
+    "checked_at": "2026-12-19T00:23:14.376051+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "396403be82800210b925f60ebd73b62b73db010796c84917553db0962db76735",
+    "hash": "7cf30e45b59bf7b245ed3ba6963431f3cdef845460ec8541e8f8799ba84fb772",
     "confirmed": [
       {
         "name": "First Bucket",
@@ -71,31 +71,16 @@
         "group": "4"
       },
       {
-        "name": "Opening Tip",
-        "legs": [
-          "Jalen Duren"
-        ],
-        "rr": false,
-        "info": {
-          "Jalen Duren": "Pistons vs Cavaliers \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jalen Duren": 800
-        },
-        "units": 0.6,
-        "group": "6"
-      },
-      {
         "name": "Win the Tip",
         "legs": [
-          "Jordan Walsh"
+          "Jaxson Hayes"
         ],
         "rr": false,
         "info": {
-          "Jordan Walsh": "Celtics vs Jazz \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
+          "Jaxson Hayes": "Jazz vs Celtics \u00b7 Fri Dec 18 \u00b7 7:30 PM ET"
         },
         "odds": {
-          "Jordan Walsh": 1500
+          "Jaxson Hayes": 1000
         },
         "units": 0.6,
         "group": "5"
@@ -109,11 +94,12 @@
         "Jalen Duren"
       ],
       "Win the Tip": [
-        "Jordan Walsh"
+        "Jaxson Hayes"
       ]
     },
     "abets": [
       "|first basket|Jalen Duren",
+      "|first basket|Jaxson Hayes",
       "|first basket|Jordan Walsh",
       "|first basket|Mikel Brown Jr."
     ],
@@ -121,6 +107,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T00:18:36.407031+00:00"
+    "checked_at": "2026-12-19T00:23:16.195821+00:00"
   }
 }
