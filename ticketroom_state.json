@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:28:18.623210+00:00"
+    "checked_at": "2026-12-20T11:09:15.428967+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:28:19.470361+00:00"
+    "checked_at": "2026-12-20T11:09:16.125582+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,27 +64,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:28:19.920204+00:00"
+    "checked_at": "2026-12-20T11:09:16.297771+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Win the Tip": [
-        "Morez Johnson Jr."
-      ],
-      "New Construction": [
-        "Sandro Mamukelashvili"
-      ]
-    },
-    "abets": [
-      "downtown|over 0.5 threes|Sandro Mamukelashvili",
-      "|first basket|Morez Johnson Jr."
-    ],
-    "slate": "2026-12-19",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-20",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:28:20.366219+00:00"
+    "checked_at": "2026-12-20T11:09:16.605654+00:00"
   }
 }
