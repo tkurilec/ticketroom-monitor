@@ -1550,7 +1550,50 @@
           "legs_hit": 0
         }
       },
-      "2026-12-19": {}
+      "2026-12-19": {
+        "Bell Cow": {
+          "legs": [
+            "Khalil Shakir"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Khalil Shakir": 260
+          },
+          "bkey": "|anytime touchdown|Khalil Shakir",
+          "result": null,
+          "pl": null
+        },
+        "Opening Statement": {
+          "legs": [
+            "James Cook"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "James Cook": 400
+          },
+          "bkey": "ftd|first touchdown scorer|James Cook",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "D'Andre Swift"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "D'Andre Swift": -118
+          },
+          "bkey": "|anytime touchdown|D'Andre Swift",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-04": {

@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T19:24:15.975255+00:00"
+    "checked_at": "2026-12-20T00:05:20.459000+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "711c35bbbfd3cac95faff182fc0b40798b36e3e18b7f4608436c571b32f65120",
@@ -77,18 +77,74 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T19:24:18.981561+00:00"
+    "checked_at": "2026-12-20T00:05:23.678691+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Khalil Shakir"
+        ],
+        "rr": false,
+        "info": {
+          "Khalil Shakir": "Bills vs Bears \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Khalil Shakir": 260
+        }
+      },
+      {
+        "name": "Opening Statement",
+        "legs": [
+          "James Cook"
+        ],
+        "rr": false,
+        "info": {
+          "James Cook": "Bills vs Bears \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "James Cook": 400
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "D'Andre Swift"
+        ],
+        "rr": false,
+        "info": {
+          "D'Andre Swift": "Bears vs Bills \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "D'Andre Swift": -118
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Khalil Shakir"
+      ],
+      "Opening Statement": [
+        "James Cook"
+      ],
+      "The Workhorse": [
+        "D'Andre Swift"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|James Cook",
+      "|anytime touchdown|D'Andre Swift",
+      "|anytime touchdown|Khalil Shakir"
+    ],
     "slate": "2026-12-19",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T19:24:19.195804+00:00"
+    "checked_at": "2026-12-20T00:05:25.283819+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -99,6 +155,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-19T19:24:19.371291+00:00"
+    "checked_at": "2026-12-20T00:05:25.483622+00:00"
   }
 }
