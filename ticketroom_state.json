@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:46:17.620681+00:00"
+    "checked_at": "2026-12-20T22:54:17.567748+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -73,7 +73,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:46:19.641622+00:00"
+    "checked_at": "2026-12-20T22:54:19.384192+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "24aa4f411f8a3f3bdc1a22821099bc97e11fefc89f4a7842597953adb6acb775",
@@ -242,11 +242,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:46:20.325172+00:00"
+    "checked_at": "2026-12-20T22:54:19.928224+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "0918adda9a0869d5436bc535e20ed72bac5b4c76f31049d9511be19af16b8198",
+    "hash": "28dd22866c2f4e80fcf56de7094d156f85a8d6c59f0270b56e71a5bf39937afd",
     "confirmed": [
+      {
+        "name": "Opening Tip",
+        "legs": [
+          "Jusuf Nurkic"
+        ],
+        "rr": false,
+        "info": {
+          "Jusuf Nurkic": "Jazz vs Cavaliers \u00b7 Sun Dec 20 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Jusuf Nurkic": 1200
+        },
+        "units": 0.6,
+        "group": "4"
+      },
       {
         "name": "The Kiln",
         "legs": [
@@ -266,15 +281,19 @@
     "announced": {
       "The Kiln": [
         "Miles Bridges"
+      ],
+      "Opening Tip": [
+        "Jusuf Nurkic"
       ]
     },
     "abets": [
-      "downtown|under 1.5 threes|Miles Bridges"
+      "downtown|under 1.5 threes|Miles Bridges",
+      "|first basket|Jusuf Nurkic"
     ],
     "slate": "2026-12-20",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:46:23.074162+00:00"
+    "checked_at": "2026-12-20T22:54:21.916828+00:00"
   }
 }

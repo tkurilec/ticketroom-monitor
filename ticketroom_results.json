@@ -2290,6 +2290,20 @@
           "bkey": "downtown|under 1.5 threes|Miles Bridges",
           "result": null,
           "pl": null
+        },
+        "Opening Tip": {
+          "legs": [
+            "Jusuf Nurkic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jusuf Nurkic": 1200
+          },
+          "bkey": "|first basket|Jusuf Nurkic",
+          "result": null,
+          "pl": null
         }
       }
     }
