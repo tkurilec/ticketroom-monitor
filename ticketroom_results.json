@@ -428,68 +428,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-23": {
-        "Bell Cow": {
-          "legs": [
-            "Mitchell Tinsley"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Mitchell Tinsley": 1400
-          },
-          "bkey": "|anytime touchdown|Mitchell Tinsley",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Opening Act": {
-          "legs": [
-            "Chase Brown"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chase Brown": 558
-          },
-          "bkey": "ftd|first touchdown scorer|Chase Brown",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Chase Brown"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chase Brown": -125
-          },
-          "bkey": "|anytime touchdown|Chase Brown",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Van Jefferson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Van Jefferson": 900
-          },
-          "bkey": "|anytime touchdown|Van Jefferson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-11-25": {},
       "2026-11-26": {
         "Goal Line Back": {
@@ -1473,8 +1411,9 @@
             "Khalil Shakir": 260
           },
           "bkey": "|anytime touchdown|Khalil Shakir",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.6,
+          "legs_hit": 1
         },
         "Opening Statement": {
           "legs": [
@@ -1487,8 +1426,9 @@
             "James Cook": 400
           },
           "bkey": "ftd|first touchdown scorer|James Cook",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -1501,10 +1441,12 @@
             "D'Andre Swift": -118
           },
           "bkey": "|anytime touchdown|D'Andre Swift",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.847457627118644,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-20": {}
     },
     "NBA Board": {
       "2026-12-04": {

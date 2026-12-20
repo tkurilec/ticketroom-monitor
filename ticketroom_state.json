@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:00:26.561496+00:00"
+    "checked_at": "2026-12-20T05:28:18.623210+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
@@ -53,35 +53,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:00:27.127030+00:00"
+    "checked_at": "2026-12-20T05:28:19.470361+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Khalil Shakir"
-      ],
-      "Opening Statement": [
-        "James Cook"
-      ],
-      "The Workhorse": [
-        "D'Andre Swift"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|James Cook",
-      "|anytime touchdown|D'Andre Swift",
-      "|anytime touchdown|Khalil Shakir"
-    ],
-    "slate": "2026-12-19",
-    "hits": [
-      "a:D'Andre Swift",
-      "a:Khalil Shakir"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-20",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:00:27.253295+00:00"
+    "checked_at": "2026-12-20T05:28:19.920204+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -102,6 +85,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T05:00:27.700397+00:00"
+    "checked_at": "2026-12-20T05:28:20.366219+00:00"
   }
 }
