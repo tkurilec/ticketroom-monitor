@@ -2207,6 +2207,20 @@
           "bkey": "|first basket|Morez Johnson Jr.",
           "result": null,
           "pl": null
+        },
+        "New Construction": {
+          "legs": [
+            "Sandro Mamukelashvili"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sandro Mamukelashvili": -178
+          },
+          "bkey": "downtown|over 0.5 threes|Sandro Mamukelashvili",
+          "result": null,
+          "pl": null
         }
       }
     }

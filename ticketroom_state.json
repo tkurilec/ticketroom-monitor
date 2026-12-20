@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T01:29:15.868784+00:00"
+    "checked_at": "2026-12-20T01:59:14.105390+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T01:29:17.956064+00:00"
+    "checked_at": "2026-12-20T01:59:20.054611+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
@@ -120,11 +120,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T01:29:18.315122+00:00"
+    "checked_at": "2026-12-20T01:59:20.344253+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "5004b315d23140f2fca75daa53f286afa4f3c000fc76246a86ba3b4f4f0e51d5",
+    "hash": "ed70b034cdfa819850dec40f5bac820537b3005da49745f10e2bc3004f158f24",
     "confirmed": [
+      {
+        "name": "New Construction",
+        "legs": [
+          "Sandro Mamukelashvili"
+        ],
+        "rr": false,
+        "market": "over 0.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Sandro Mamukelashvili": "Lakers vs Nuggets \u00b7 Sat Dec 19 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Sandro Mamukelashvili": -178
+        }
+      },
       {
         "name": "Win the Tip",
         "legs": [
@@ -144,15 +159,19 @@
     "announced": {
       "Win the Tip": [
         "Morez Johnson Jr."
+      ],
+      "New Construction": [
+        "Sandro Mamukelashvili"
       ]
     },
     "abets": [
+      "downtown|over 0.5 threes|Sandro Mamukelashvili",
       "|first basket|Morez Johnson Jr."
     ],
     "slate": "2026-12-19",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T01:29:18.732277+00:00"
+    "checked_at": "2026-12-20T01:59:22.433118+00:00"
   }
 }
