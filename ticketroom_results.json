@@ -1460,7 +1460,78 @@
           "legs_hit": 1
         }
       },
-      "2026-12-20": {}
+      "2026-12-20": {
+        "Bell Cow": {
+          "legs": [
+            "Tyler Warren"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tyler Warren": 220
+          },
+          "bkey": "|anytime touchdown|Tyler Warren",
+          "result": null,
+          "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Jakobi Meyers"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jakobi Meyers": 375
+          },
+          "bkey": "|anytime touchdown|Jakobi Meyers",
+          "result": null,
+          "pl": null
+        },
+        "Plant the Flag": {
+          "legs": [
+            "Tony Pollard"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tony Pollard": 395
+          },
+          "bkey": "ftd|first touchdown scorer|Tony Pollard",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "Samaje Perine"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Samaje Perine": 242
+          },
+          "bkey": "|anytime touchdown|Samaje Perine",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Woody Marks"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Woody Marks": 165
+          },
+          "bkey": "|anytime touchdown|Woody Marks",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-05": {},

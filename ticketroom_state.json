@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T13:16:06.208465+00:00"
+    "checked_at": "2026-12-20T16:45:24.710740+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -71,18 +71,108 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T13:16:10.026971+00:00"
+    "checked_at": "2026-12-20T16:45:26.457727+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "c1bf890967c2b9e453f225edf559e8315e5ffd709f4869ef2f95fee49dfe7ccd",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Tyler Warren"
+        ],
+        "rr": false,
+        "info": {
+          "Tyler Warren": "Colts vs Titans \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Tyler Warren": 220
+        }
+      },
+      {
+        "name": "First Read",
+        "legs": [
+          "Jakobi Meyers"
+        ],
+        "rr": false,
+        "info": {
+          "Jakobi Meyers": "Jaguars vs Texans \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Jakobi Meyers": 375
+        }
+      },
+      {
+        "name": "Plant the Flag",
+        "legs": [
+          "Tony Pollard"
+        ],
+        "rr": false,
+        "info": {
+          "Tony Pollard": "Titans vs Colts \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Tony Pollard": 395
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "Samaje Perine"
+        ],
+        "rr": false,
+        "info": {
+          "Samaje Perine": "Bengals vs Panthers \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Samaje Perine": 242
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Woody Marks"
+        ],
+        "rr": false,
+        "info": {
+          "Woody Marks": "Texans vs Jaguars \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Woody Marks": 165
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Tyler Warren"
+      ],
+      "First Read": [
+        "Jakobi Meyers"
+      ],
+      "Plant the Flag": [
+        "Tony Pollard"
+      ],
+      "Red Zone Target": [
+        "Samaje Perine"
+      ],
+      "The Workhorse": [
+        "Woody Marks"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Tony Pollard",
+      "|anytime touchdown|Jakobi Meyers",
+      "|anytime touchdown|Samaje Perine",
+      "|anytime touchdown|Tyler Warren",
+      "|anytime touchdown|Woody Marks"
+    ],
     "slate": "2026-12-20",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T13:16:10.196897+00:00"
+    "checked_at": "2026-12-20T16:45:28.100334+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,6 +183,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T13:16:10.395432+00:00"
+    "checked_at": "2026-12-20T16:45:28.275746+00:00"
   }
 }
