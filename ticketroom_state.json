@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T04:01:14.828170+00:00"
+    "checked_at": "2026-12-20T05:00:26.561496+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
@@ -53,53 +53,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T04:01:15.458166+00:00"
+    "checked_at": "2026-12-20T05:00:27.127030+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Khalil Shakir"
-        ],
-        "rr": false,
-        "info": {
-          "Khalil Shakir": "Bills vs Bears \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Khalil Shakir": 260
-        }
-      },
-      {
-        "name": "Opening Statement",
-        "legs": [
-          "James Cook"
-        ],
-        "rr": false,
-        "info": {
-          "James Cook": "Bills vs Bears \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "James Cook": 400
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "D'Andre Swift"
-        ],
-        "rr": false,
-        "info": {
-          "D'Andre Swift": "Bears vs Bills \u00b7 Sat Dec 19 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "D'Andre Swift": -118
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Bell Cow": [
         "Khalil Shakir"
@@ -123,42 +81,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T04:01:16.327794+00:00"
+    "checked_at": "2026-12-20T05:00:27.253295+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "ed70b034cdfa819850dec40f5bac820537b3005da49745f10e2bc3004f158f24",
-    "confirmed": [
-      {
-        "name": "New Construction",
-        "legs": [
-          "Sandro Mamukelashvili"
-        ],
-        "rr": false,
-        "market": "over 0.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Sandro Mamukelashvili": "Lakers vs Nuggets \u00b7 Sat Dec 19 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Sandro Mamukelashvili": -178
-        }
-      },
-      {
-        "name": "Win the Tip",
-        "legs": [
-          "Morez Johnson Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Morez Johnson Jr.": "Mavericks vs Bulls \u00b7 Sat Dec 19 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Morez Johnson Jr.": 1000
-        },
-        "units": 0.6,
-        "group": "3"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Win the Tip": [
         "Morez Johnson Jr."
@@ -175,6 +102,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T04:01:17.317576+00:00"
+    "checked_at": "2026-12-20T05:00:27.700397+00:00"
   }
 }
