@@ -2282,7 +2282,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-19": {}
+      "2026-12-19": {
+        "Win the Tip": {
+          "legs": [
+            "Morez Johnson Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Morez Johnson Jr.": 1000
+          },
+          "bkey": "|first basket|Morez Johnson Jr.",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-19",

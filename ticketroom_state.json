@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:05:20.459000+00:00"
+    "checked_at": "2026-12-20T00:51:21.993783+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "711c35bbbfd3cac95faff182fc0b40798b36e3e18b7f4608436c571b32f65120",
@@ -77,7 +77,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:05:23.678691+00:00"
+    "checked_at": "2026-12-20T00:51:23.589379+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
@@ -144,17 +144,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:05:25.283819+00:00"
+    "checked_at": "2026-12-20T00:51:23.777519+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "5004b315d23140f2fca75daa53f286afa4f3c000fc76246a86ba3b4f4f0e51d5",
+    "confirmed": [
+      {
+        "name": "Win the Tip",
+        "legs": [
+          "Morez Johnson Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Morez Johnson Jr.": "Mavericks vs Bulls \u00b7 Sat Dec 19 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Morez Johnson Jr.": 1000
+        },
+        "units": 0.6,
+        "group": "3"
+      }
+    ],
+    "announced": {
+      "Win the Tip": [
+        "Morez Johnson Jr."
+      ]
+    },
+    "abets": [
+      "|first basket|Morez Johnson Jr."
+    ],
     "slate": "2026-12-19",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:05:25.483622+00:00"
+    "checked_at": "2026-12-20T00:51:25.539461+00:00"
   }
 }
