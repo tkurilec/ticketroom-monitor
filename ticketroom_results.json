@@ -1,119 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-05": {
-        "Full-Time Whistle": {
-          "legs": [
-            "Aston Villa v Crystal Palace: Crystal Palace to score",
-            "Bayer Leverkusen v Borussia Mönchengladbach: Borussia Mönchengladbach to score",
-            "Chelsea v Liverpool: Both teams to score",
-            "FC Augsburg v FC Cologne: Both teams to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Aston Villa v Crystal Palace: Crystal Palace to score": -250,
-            "FC Augsburg v FC Cologne: Both teams to score": -227,
-            "Bayer Leverkusen v Borussia Mönchengladbach: Borussia Mönchengladbach to score": -225,
-            "Chelsea v Liverpool: Both teams to score": -204
-          },
-          "bkey": "totals||Aston Villa v Crystal Palace: Crystal Palace to score,Bayer Leverkusen v Borussia Mönchengladbach: Borussia Mönchengladbach to score,Chelsea v Liverpool: Both teams to score,FC Augsburg v FC Cologne: Both teams to score",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 2
-        },
-        "The Poacher": {
-          "legs": [
-            "Yassir Zabiri"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Yassir Zabiri": -105
-          },
-          "bkey": "|anytime goalscorer|Yassir Zabiri",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Gets Across": {
-          "legs": [
-            "Romulo"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Romulo": 110
-          },
-          "bkey": "|anytime goalscorer|Romulo",
-          "result": "lost",
-          "pl": -2,
-          "legs_hit": 0
-        },
-        "Runs the Channel": {
-          "legs": [
-            "Christopher Nkunku"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Christopher Nkunku": 125
-          },
-          "bkey": "|anytime goalscorer|Christopher Nkunku",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Target Man": {
-          "legs": [
-            "Dominic Calvert-Lewin"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Dominic Calvert-Lewin": -105
-          },
-          "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
-          "result": "won",
-          "pl": 0.9523809523809523,
-          "legs_hit": 1
-        },
-        "First Time": {
-          "legs": [
-            "Georges Mikautadze"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Georges Mikautadze": 120
-          },
-          "bkey": "|anytime goalscorer|Georges Mikautadze",
-          "result": "won",
-          "pl": 1.2000000000000002,
-          "legs_hit": 1
-        },
-        "The Nine": {
-          "legs": [
-            "Gabriel Jesus"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Gabriel Jesus": 105
-          },
-          "bkey": "|anytime goalscorer|Gabriel Jesus",
-          "result": "won",
-          "pl": 1.0499999999999998,
-          "legs_hit": 1
-        }
-      },
       "2026-12-06": {
         "The Ninety": {
           "legs": [
@@ -497,8 +384,9 @@
             "Valencia v Espanyol: Espanyol to score": -230
           },
           "bkey": "totals||FC Augsburg v SC Paderborn 07: Both teams to score,Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals,SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals,Valencia v Espanyol: Espanyol to score",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.3251417769376177,
+          "legs_hit": 4
         },
         "Double Up": {
           "legs": [
@@ -511,6 +399,29 @@
             "Patrik Schick": -190
           },
           "bkey": "|anytime goalscorer|Patrik Schick",
+          "result": "won",
+          "pl": 1.0526315789473681,
+          "legs_hit": 1
+        }
+      },
+      "2026-12-20": {
+        "The Score Sheet": {
+          "legs": [
+            "Atalanta v Napoli: Both teams to score",
+            "Celta Vigo v Atlético Madrid: Celta Vigo to score",
+            "Getafe v Levante: Levante to score",
+            "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Getafe v Levante: Levante to score": -240,
+            "Atalanta v Napoli: Both teams to score": -250,
+            "Celta Vigo v Atlético Madrid: Celta Vigo to score": -240,
+            "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals": -250
+          },
+          "bkey": "totals||Atalanta v Napoli: Both teams to score,Celta Vigo v Atlético Madrid: Celta Vigo to score,Getafe v Levante: Levante to score,Sunderland v Crystal Palace: Crystal Palace under 1.5 goals",
           "result": null,
           "pl": null
         }

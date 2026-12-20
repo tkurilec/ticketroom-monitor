@@ -8,76 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:51:21.993783+00:00"
+    "checked_at": "2026-12-20T01:29:15.868784+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "711c35bbbfd3cac95faff182fc0b40798b36e3e18b7f4608436c571b32f65120",
+    "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
     "confirmed": [
       {
-        "name": "Double Up",
+        "name": "The Score Sheet",
         "legs": [
-          "Patrik Schick"
-        ],
-        "rr": false,
-        "info": {
-          "Patrik Schick": "Bayer Leverkusen vs Eintracht Frankfurt \u00b7 Sat Dec 19 \u00b7 9:30 AM ET"
-        },
-        "odds": {
-          "Patrik Schick": -190
-        },
-        "units": 2
-      },
-      {
-        "name": "Ninety Minutes",
-        "legs": [
-          "FC Augsburg v SC Paderborn 07: Both teams to score",
-          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
-          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
-          "Valencia v Espanyol: Espanyol to score"
+          "Atalanta v Napoli: Both teams to score",
+          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score",
+          "Getafe v Levante: Levante to score",
+          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "FC Augsburg v SC Paderborn 07: Both teams to score": "Sat Dec 19 \u00b7 9:30 AM ET",
-          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals": "Sat Dec 19 \u00b7 9:30 AM ET",
-          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals": "Sat Dec 19 \u00b7 12:30 PM ET",
-          "Valencia v Espanyol: Espanyol to score": "Sat Dec 19 \u00b7 10:15 AM ET"
+          "Getafe v Levante: Levante to score": "Sun Dec 20 \u00b7 12:30 PM ET",
+          "Atalanta v Napoli: Both teams to score": "Sun Dec 20 \u00b7 2:45 PM ET",
+          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score": "Sun Dec 20 \u00b7 10:15 AM ET",
+          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals": "Sun Dec 20 \u00b7 9:00 AM ET"
         },
         "odds": {
-          "FC Augsburg v SC Paderborn 07: Both teams to score": -225,
-          "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals": -230,
-          "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals": -220,
-          "Valencia v Espanyol: Espanyol to score": -230
+          "Getafe v Levante: Levante to score": -240,
+          "Atalanta v Napoli: Both teams to score": -250,
+          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score": -240,
+          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals": -250
         }
       }
     ],
     "announced": {
-      "Ninety Minutes": [
-        "FC Augsburg v SC Paderborn 07: Both teams to score",
-        "Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
-        "SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
-        "Valencia v Espanyol: Espanyol to score"
-      ],
-      "Double Up": [
-        "Patrik Schick"
+      "The Score Sheet": [
+        "Atalanta v Napoli: Both teams to score",
+        "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score",
+        "Getafe v Levante: Levante to score",
+        "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
       ]
     },
     "abets": [
-      "totals||FC Augsburg v SC Paderborn 07: Both teams to score,Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals,SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals,Valencia v Espanyol: Espanyol to score",
-      "|anytime goalscorer|Patrik Schick"
+      "totals||Atalanta v Napoli: Both teams to score,Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score,Getafe v Levante: Levante to score,Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
     ],
-    "slate": "2026-12-19",
-    "hits": [
-      "a:Patrik Schick",
-      "t:FC Augsburg v SC Paderborn 07: Both teams to score",
-      "t:Liverpool v Tottenham Hotspur: Tottenham Hotspur under 1.5 goals",
-      "t:SV Elversberg v Hamburg SV: SV Elversberg under 2.5 goals",
-      "t:Valencia v Espanyol: Espanyol to score"
-    ],
+    "slate": "2026-12-20",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:51:23.589379+00:00"
+    "checked_at": "2026-12-20T01:29:17.956064+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
@@ -144,7 +120,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:51:23.777519+00:00"
+    "checked_at": "2026-12-20T01:29:18.315122+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "5004b315d23140f2fca75daa53f286afa4f3c000fc76246a86ba3b4f4f0e51d5",
@@ -177,6 +153,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T00:51:25.539461+00:00"
+    "checked_at": "2026-12-20T01:29:18.732277+00:00"
   }
 }
