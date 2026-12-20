@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T11:09:15.428967+00:00"
+    "checked_at": "2026-12-20T13:16:06.208465+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
+    "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
     "confirmed": [
+      {
+        "name": "Leading Man",
+        "legs": [
+          "Charalampos Kostoulas"
+        ],
+        "rr": false,
+        "info": {
+          "Charalampos Kostoulas": "Brighton & Hove Albion vs Ipswich Town \u00b7 Sun Dec 20 \u00b7 9:00 AM ET"
+        },
+        "odds": {
+          "Charalampos Kostoulas": 105
+        },
+        "units": 2
+      },
       {
         "name": "The Score Sheet",
         "legs": [
@@ -44,16 +58,20 @@
         "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score",
         "Getafe v Levante: Levante to score",
         "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
+      ],
+      "Leading Man": [
+        "Charalampos Kostoulas"
       ]
     },
     "abets": [
-      "totals||Atalanta v Napoli: Both teams to score,Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score,Getafe v Levante: Levante to score,Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
+      "totals||Atalanta v Napoli: Both teams to score,Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score,Getafe v Levante: Levante to score,Sunderland v Crystal Palace: Crystal Palace under 1.5 goals",
+      "|anytime goalscorer|Charalampos Kostoulas"
     ],
     "slate": "2026-12-20",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T11:09:16.125582+00:00"
+    "checked_at": "2026-12-20T13:16:10.026971+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,7 +82,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T11:09:16.297771+00:00"
+    "checked_at": "2026-12-20T13:16:10.196897+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +93,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T11:09:16.605654+00:00"
+    "checked_at": "2026-12-20T13:16:10.395432+00:00"
   }
 }
