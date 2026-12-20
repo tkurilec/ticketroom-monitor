@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T17:38:33.295174+00:00"
+    "checked_at": "2026-12-20T20:08:20.135523+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -71,10 +71,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T17:38:34.750629+00:00"
+    "checked_at": "2026-12-20T20:08:21.932259+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "91e3078076c886a10e9f0bcd05d5a4fef1e5d3930a894fdc5430bbc1cf68c82f",
+    "hash": "24aa4f411f8a3f3bdc1a22821099bc97e11fefc89f4a7842597953adb6acb775",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -103,6 +103,19 @@
         }
       },
       {
+        "name": "Goal Line Back",
+        "legs": [
+          "RJ Harvey"
+        ],
+        "rr": false,
+        "info": {
+          "RJ Harvey": "Broncos vs Raiders \u00b7 Sun Dec 20 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "RJ Harvey": 220
+        }
+      },
+      {
         "name": "Inside the Ten",
         "legs": [
           "Mike Gesicki"
@@ -113,6 +126,19 @@
         },
         "odds": {
           "Mike Gesicki": 325
+        }
+      },
+      {
+        "name": "Move the Chains",
+        "legs": [
+          "Ryan Flournoy"
+        ],
+        "rr": false,
+        "info": {
+          "Ryan Flournoy": "Cowboys vs Rams \u00b7 Sun Dec 20 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Ryan Flournoy": 375
         }
       },
       {
@@ -141,6 +167,19 @@
         },
         "odds": {
           "Samaje Perine": 242
+        }
+      },
+      {
+        "name": "Short Yardage",
+        "legs": [
+          "Courtland Sutton"
+        ],
+        "rr": false,
+        "info": {
+          "Courtland Sutton": "Broncos vs Raiders \u00b7 Sun Dec 20 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Courtland Sutton": 300
         }
       },
       {
@@ -175,12 +214,24 @@
       ],
       "Inside the Ten": [
         "Mike Gesicki"
+      ],
+      "Goal Line Back": [
+        "RJ Harvey"
+      ],
+      "Move the Chains": [
+        "Ryan Flournoy"
+      ],
+      "Short Yardage": [
+        "Courtland Sutton"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Tony Pollard",
+      "|anytime touchdown|Courtland Sutton",
       "|anytime touchdown|Jakobi Meyers",
       "|anytime touchdown|Mike Gesicki",
+      "|anytime touchdown|RJ Harvey",
+      "|anytime touchdown|Ryan Flournoy",
       "|anytime touchdown|Samaje Perine",
       "|anytime touchdown|Tyler Warren",
       "|anytime touchdown|Woody Marks"
@@ -189,7 +240,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T17:38:36.433199+00:00"
+    "checked_at": "2026-12-20T20:08:24.259439+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -200,6 +251,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T17:38:36.782746+00:00"
+    "checked_at": "2026-12-20T20:08:24.746401+00:00"
   }
 }

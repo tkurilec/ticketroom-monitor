@@ -1544,6 +1544,48 @@
           "bkey": "|anytime touchdown|Mike Gesicki",
           "result": null,
           "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "RJ Harvey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "RJ Harvey": 220
+          },
+          "bkey": "|anytime touchdown|RJ Harvey",
+          "result": null,
+          "pl": null
+        },
+        "Move the Chains": {
+          "legs": [
+            "Ryan Flournoy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ryan Flournoy": 375
+          },
+          "bkey": "|anytime touchdown|Ryan Flournoy",
+          "result": null,
+          "pl": null
+        },
+        "Short Yardage": {
+          "legs": [
+            "Courtland Sutton"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Courtland Sutton": 300
+          },
+          "bkey": "|anytime touchdown|Courtland Sutton",
+          "result": null,
+          "pl": null
         }
       }
     },
