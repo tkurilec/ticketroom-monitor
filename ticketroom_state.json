@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T03:50:21.104289+00:00"
+    "checked_at": "2026-12-20T04:01:14.828170+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "b04f4108e4c4d1dcd5a4862a773075091f334400b45a0dedf8ee0f8ddd203ec9",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T03:50:22.150153+00:00"
+    "checked_at": "2026-12-20T04:01:15.458166+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "ad9cf4dc554409c06d0811b17685209e07ef39316c5efb1a2c1dbf55eb6d02fb",
@@ -118,11 +118,12 @@
     ],
     "slate": "2026-12-19",
     "hits": [
+      "a:D'Andre Swift",
       "a:Khalil Shakir"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T03:50:22.992038+00:00"
+    "checked_at": "2026-12-20T04:01:16.327794+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "ed70b034cdfa819850dec40f5bac820537b3005da49745f10e2bc3004f158f24",
@@ -174,6 +175,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T03:50:24.664602+00:00"
+    "checked_at": "2026-12-20T04:01:17.317576+00:00"
   }
 }
