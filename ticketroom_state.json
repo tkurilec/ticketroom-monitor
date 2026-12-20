@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:08:20.135523+00:00"
+    "checked_at": "2026-12-20T20:26:24.264350+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -68,10 +68,12 @@
       "|anytime goalscorer|Charalampos Kostoulas"
     ],
     "slate": "2026-12-20",
-    "hits": [],
+    "hits": [
+      "t:Atalanta v Napoli: Both teams to score"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:08:21.932259+00:00"
+    "checked_at": "2026-12-20T20:26:26.070916+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "24aa4f411f8a3f3bdc1a22821099bc97e11fefc89f4a7842597953adb6acb775",
@@ -240,7 +242,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:08:24.259439+00:00"
+    "checked_at": "2026-12-20T20:26:26.805389+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -251,6 +253,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T20:08:24.746401+00:00"
+    "checked_at": "2026-12-20T20:26:27.027629+00:00"
   }
 }
