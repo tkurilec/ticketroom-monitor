@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T22:54:17.567748+00:00"
+    "checked_at": "2026-12-20T23:40:19.279296+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -73,7 +73,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T22:54:19.384192+00:00"
+    "checked_at": "2026-12-20T23:40:26.089991+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "24aa4f411f8a3f3bdc1a22821099bc97e11fefc89f4a7842597953adb6acb775",
@@ -242,11 +242,26 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T22:54:19.928224+00:00"
+    "checked_at": "2026-12-20T23:40:26.963825+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "28dd22866c2f4e80fcf56de7094d156f85a8d6c59f0270b56e71a5bf39937afd",
+    "hash": "cf113f41f83e15c1f079774f94037be09408a0838add23d8046981dd7f261800",
     "confirmed": [
+      {
+        "name": "Bucket One",
+        "legs": [
+          "Onyeka Okongwu"
+        ],
+        "rr": false,
+        "info": {
+          "Onyeka Okongwu": "Hawks vs Thunder \u00b7 Sun Dec 20 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Onyeka Okongwu": 750
+        },
+        "units": 0.3,
+        "group": "6"
+      },
       {
         "name": "Opening Tip",
         "legs": [
@@ -276,6 +291,21 @@
         "odds": {
           "Miles Bridges": 132
         }
+      },
+      {
+        "name": "The Opener",
+        "legs": [
+          "Bennett Stirtz"
+        ],
+        "rr": false,
+        "info": {
+          "Bennett Stirtz": "Thunder vs Hawks \u00b7 Sun Dec 20 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Bennett Stirtz": 1000
+        },
+        "units": 0.3,
+        "group": "6"
       }
     ],
     "announced": {
@@ -284,16 +314,24 @@
       ],
       "Opening Tip": [
         "Jusuf Nurkic"
+      ],
+      "Bucket One": [
+        "Onyeka Okongwu"
+      ],
+      "The Opener": [
+        "Bennett Stirtz"
       ]
     },
     "abets": [
       "downtown|under 1.5 threes|Miles Bridges",
-      "|first basket|Jusuf Nurkic"
+      "|first basket|Bennett Stirtz",
+      "|first basket|Jusuf Nurkic",
+      "|first basket|Onyeka Okongwu"
     ],
     "slate": "2026-12-20",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T22:54:21.916828+00:00"
+    "checked_at": "2026-12-20T23:40:29.124391+00:00"
   }
 }

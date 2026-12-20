@@ -2304,6 +2304,34 @@
           "bkey": "|first basket|Jusuf Nurkic",
           "result": null,
           "pl": null
+        },
+        "Bucket One": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Onyeka Okongwu": 750
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
+        },
+        "The Opener": {
+          "legs": [
+            "Bennett Stirtz"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Bennett Stirtz": 1000
+          },
+          "bkey": "|first basket|Bennett Stirtz",
+          "result": null,
+          "pl": null
         }
       }
     }
