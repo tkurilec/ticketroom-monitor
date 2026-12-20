@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T16:45:24.710740+00:00"
+    "checked_at": "2026-12-20T17:38:33.295174+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -71,10 +71,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T16:45:26.457727+00:00"
+    "checked_at": "2026-12-20T17:38:34.750629+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "c1bf890967c2b9e453f225edf559e8315e5ffd709f4869ef2f95fee49dfe7ccd",
+    "hash": "91e3078076c886a10e9f0bcd05d5a4fef1e5d3930a894fdc5430bbc1cf68c82f",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -100,6 +100,19 @@
         },
         "odds": {
           "Jakobi Meyers": 375
+        }
+      },
+      {
+        "name": "Inside the Ten",
+        "legs": [
+          "Mike Gesicki"
+        ],
+        "rr": false,
+        "info": {
+          "Mike Gesicki": "Bengals vs Panthers \u00b7 Sun Dec 20 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Mike Gesicki": 325
         }
       },
       {
@@ -159,11 +172,15 @@
       ],
       "The Workhorse": [
         "Woody Marks"
+      ],
+      "Inside the Ten": [
+        "Mike Gesicki"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Tony Pollard",
       "|anytime touchdown|Jakobi Meyers",
+      "|anytime touchdown|Mike Gesicki",
       "|anytime touchdown|Samaje Perine",
       "|anytime touchdown|Tyler Warren",
       "|anytime touchdown|Woody Marks"
@@ -172,7 +189,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T16:45:28.100334+00:00"
+    "checked_at": "2026-12-20T17:38:36.433199+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -183,6 +200,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T16:45:28.275746+00:00"
+    "checked_at": "2026-12-20T17:38:36.782746+00:00"
   }
 }
