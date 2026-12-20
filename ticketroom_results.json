@@ -2276,7 +2276,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-20": {}
+      "2026-12-20": {
+        "The Kiln": {
+          "legs": [
+            "Miles Bridges"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Miles Bridges": 132
+          },
+          "bkey": "downtown|under 1.5 threes|Miles Bridges",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-20",
