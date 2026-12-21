@@ -8,72 +8,40 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:51:16.526797+00:00"
+    "checked_at": "2026-12-21T01:28:15.255443+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
+    "hash": "80454341356b7d0729e231f2a24dbae0e77fc4c92600ffff0df0c60ad0b53a78",
     "confirmed": [
       {
-        "name": "Leading Man",
+        "name": "Shut the Gate",
         "legs": [
-          "Charalampos Kostoulas"
-        ],
-        "rr": false,
-        "info": {
-          "Charalampos Kostoulas": "Brighton & Hove Albion vs Ipswich Town \u00b7 Sun Dec 20 \u00b7 9:00 AM ET"
-        },
-        "odds": {
-          "Charalampos Kostoulas": 105
-        },
-        "units": 2
-      },
-      {
-        "name": "The Score Sheet",
-        "legs": [
-          "Atalanta v Napoli: Both teams to score",
-          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score",
-          "Getafe v Levante: Levante to score",
-          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
+          "Chelsea v Aston Villa: Both teams to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Getafe v Levante: Levante to score": "Sun Dec 20 \u00b7 12:30 PM ET",
-          "Atalanta v Napoli: Both teams to score": "Sun Dec 20 \u00b7 2:45 PM ET",
-          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score": "Sun Dec 20 \u00b7 10:15 AM ET",
-          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals": "Sun Dec 20 \u00b7 9:00 AM ET"
+          "Chelsea v Aston Villa: Both teams to score": "Mon Dec 21 \u00b7 3:00 PM ET"
         },
         "odds": {
-          "Getafe v Levante: Levante to score": -240,
-          "Atalanta v Napoli: Both teams to score": -250,
-          "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score": -240,
-          "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals": -250
+          "Chelsea v Aston Villa: Both teams to score": -204
         }
       }
     ],
     "announced": {
-      "The Score Sheet": [
-        "Atalanta v Napoli: Both teams to score",
-        "Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score",
-        "Getafe v Levante: Levante to score",
-        "Sunderland v Crystal Palace: Crystal Palace under 1.5 goals"
-      ],
-      "Leading Man": [
-        "Charalampos Kostoulas"
+      "Shut the Gate": [
+        "Chelsea v Aston Villa: Both teams to score"
       ]
     },
     "abets": [
-      "totals||Atalanta v Napoli: Both teams to score,Celta Vigo v Atl\u00e9tico Madrid: Celta Vigo to score,Getafe v Levante: Levante to score,Sunderland v Crystal Palace: Crystal Palace under 1.5 goals",
-      "|anytime goalscorer|Charalampos Kostoulas"
+      "totals||Chelsea v Aston Villa: Both teams to score"
     ],
-    "slate": "2026-12-20",
-    "hits": [
-      "t:Atalanta v Napoli: Both teams to score"
-    ],
+    "slate": "2026-12-21",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:51:23.490477+00:00"
+    "checked_at": "2026-12-21T01:28:17.878904+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "fc2db92d7508ba7eb49e8a70b2d38fe6e4a1dea006bfcd064464f76611609daa",
@@ -293,7 +261,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:51:26.388023+00:00"
+    "checked_at": "2026-12-21T01:28:20.092960+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "ab4ee4b443e724e90dbd2399635fccd949e8b1a19148b9d584b29122e84bfc2c",
@@ -404,6 +372,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:51:29.872255+00:00"
+    "checked_at": "2026-12-21T01:28:23.085213+00:00"
   }
 }
