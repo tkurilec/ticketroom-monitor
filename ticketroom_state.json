@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T05:27:22.617481+00:00"
+    "checked_at": "2026-12-21T11:08:13.825874+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "80454341356b7d0729e231f2a24dbae0e77fc4c92600ffff0df0c60ad0b53a78",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T05:27:23.001908+00:00"
+    "checked_at": "2026-12-21T11:08:14.157737+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -52,41 +52,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T05:27:23.306609+00:00"
+    "checked_at": "2026-12-21T11:08:14.349416+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "The Kiln": [
-        "Miles Bridges"
-      ],
-      "Opening Tip": [
-        "Jusuf Nurkic"
-      ],
-      "Bucket One": [
-        "Onyeka Okongwu"
-      ],
-      "The Opener": [
-        "Bennett Stirtz"
-      ],
-      "Tip Drill": [
-        "John Collins"
-      ]
-    },
-    "abets": [
-      "downtown|under 1.5 threes|Miles Bridges",
-      "|first basket|Bennett Stirtz",
-      "|first basket|John Collins",
-      "|first basket|Jusuf Nurkic",
-      "|first basket|Onyeka Okongwu"
-    ],
-    "slate": "2026-12-20",
-    "hits": [
-      "a:Onyeka Okongwu"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-21",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T05:27:24.268791+00:00"
+    "checked_at": "2026-12-21T11:08:14.736843+00:00"
   }
 }

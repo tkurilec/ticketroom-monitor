@@ -1609,7 +1609,6 @@
       "2026-12-21": {}
     },
     "NBA Board": {
-      "2026-12-05": {},
       "2026-12-06": {
         "Out of the Huddle": {
           "legs": [
@@ -2307,8 +2306,9 @@
             "Miles Bridges": 132
           },
           "bkey": "downtown|under 1.5 threes|Miles Bridges",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Opening Tip": {
           "legs": [
@@ -2321,8 +2321,9 @@
             "Jusuf Nurkic": 1200
           },
           "bkey": "|first basket|Jusuf Nurkic",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Bucket One": {
           "legs": [
@@ -2335,8 +2336,9 @@
             "Onyeka Okongwu": 750
           },
           "bkey": "|first basket|Onyeka Okongwu",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.25,
+          "legs_hit": 1
         },
         "The Opener": {
           "legs": [
@@ -2349,8 +2351,9 @@
             "Bennett Stirtz": 1000
           },
           "bkey": "|first basket|Bennett Stirtz",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Tip Drill": {
           "legs": [
@@ -2363,10 +2366,12 @@
             "John Collins": 1000
           },
           "bkey": "|first basket|John Collins",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-21": {}
     }
   },
   "recap_sent": "2026-12-20",
