@@ -403,6 +403,20 @@
           "bkey": "totals||Chelsea v Aston Villa: Both teams to score",
           "result": null,
           "pl": null
+        },
+        "The Banker": {
+          "legs": [
+            "Joao Pedro"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Joao Pedro": 122
+          },
+          "bkey": "|anytime goalscorer|Joao Pedro",
+          "result": null,
+          "pl": null
         }
       }
     },
