@@ -2374,6 +2374,20 @@
           "bkey": "|first basket|Bennett Stirtz",
           "result": null,
           "pl": null
+        },
+        "Tip Drill": {
+          "legs": [
+            "John Collins"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "John Collins": 1000
+          },
+          "bkey": "|first basket|John Collins",
+          "result": null,
+          "pl": null
         }
       }
     }

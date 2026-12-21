@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:12:17.476224+00:00"
+    "checked_at": "2026-12-21T00:51:16.526797+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -73,7 +73,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:12:20.588889+00:00"
+    "checked_at": "2026-12-21T00:51:23.490477+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "fc2db92d7508ba7eb49e8a70b2d38fe6e4a1dea006bfcd064464f76611609daa",
@@ -293,10 +293,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:12:22.252456+00:00"
+    "checked_at": "2026-12-21T00:51:26.388023+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "cf113f41f83e15c1f079774f94037be09408a0838add23d8046981dd7f261800",
+    "hash": "ab4ee4b443e724e90dbd2399635fccd949e8b1a19148b9d584b29122e84bfc2c",
     "confirmed": [
       {
         "name": "Bucket One",
@@ -357,6 +357,21 @@
         },
         "units": 0.3,
         "group": "6"
+      },
+      {
+        "name": "Tip Drill",
+        "legs": [
+          "John Collins"
+        ],
+        "rr": false,
+        "info": {
+          "John Collins": "Pistons vs Celtics \u00b7 Sun Dec 20 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "John Collins": 1000
+        },
+        "units": 0.6,
+        "group": "9"
       }
     ],
     "announced": {
@@ -371,11 +386,15 @@
       ],
       "The Opener": [
         "Bennett Stirtz"
+      ],
+      "Tip Drill": [
+        "John Collins"
       ]
     },
     "abets": [
       "downtown|under 1.5 threes|Miles Bridges",
       "|first basket|Bennett Stirtz",
+      "|first basket|John Collins",
       "|first basket|Jusuf Nurkic",
       "|first basket|Onyeka Okongwu"
     ],
@@ -385,6 +404,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T00:12:24.431383+00:00"
+    "checked_at": "2026-12-21T00:51:29.872255+00:00"
   }
 }
