@@ -1586,6 +1586,48 @@
           "bkey": "|anytime touchdown|Courtland Sutton",
           "result": null,
           "pl": null
+        },
+        "Hurry Up": {
+          "legs": [
+            "Jameson Williams"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jameson Williams": 260
+          },
+          "bkey": "|anytime touchdown|Jameson Williams",
+          "result": null,
+          "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Sam LaPorta"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Sam LaPorta": 330
+          },
+          "bkey": "|anytime touchdown|Sam LaPorta",
+          "result": null,
+          "pl": null
+        },
+        "The Sneak": {
+          "legs": [
+            "Jordan Mason"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jordan Mason": 185
+          },
+          "bkey": "|anytime touchdown|Jordan Mason",
+          "result": null,
+          "pl": null
         }
       }
     },

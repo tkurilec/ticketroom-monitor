@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T23:40:19.279296+00:00"
+    "checked_at": "2026-12-21T00:05:41.048360+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e784b235731400c80e02aaa319ee0e9accaa57a1033cb7fab5066f38e12dec56",
@@ -73,10 +73,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T23:40:26.089991+00:00"
+    "checked_at": "2026-12-21T00:05:44.898380+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "24aa4f411f8a3f3bdc1a22821099bc97e11fefc89f4a7842597953adb6acb775",
+    "hash": "fc2db92d7508ba7eb49e8a70b2d38fe6e4a1dea006bfcd064464f76611609daa",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -115,6 +115,19 @@
         },
         "odds": {
           "RJ Harvey": 220
+        }
+      },
+      {
+        "name": "Hurry Up",
+        "legs": [
+          "Jameson Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Jameson Williams": "Lions vs Vikings \u00b7 Sun Dec 20 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Jameson Williams": 260
         }
       },
       {
@@ -185,6 +198,32 @@
         }
       },
       {
+        "name": "The Checkdown",
+        "legs": [
+          "Sam LaPorta"
+        ],
+        "rr": false,
+        "info": {
+          "Sam LaPorta": "Lions vs Vikings \u00b7 Sun Dec 20 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Sam LaPorta": 330
+        }
+      },
+      {
+        "name": "The Sneak",
+        "legs": [
+          "Jordan Mason"
+        ],
+        "rr": false,
+        "info": {
+          "Jordan Mason": "Vikings vs Lions \u00b7 Sun Dec 20 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Jordan Mason": 185
+        }
+      },
+      {
         "name": "The Workhorse",
         "legs": [
           "Woody Marks"
@@ -225,15 +264,27 @@
       ],
       "Short Yardage": [
         "Courtland Sutton"
+      ],
+      "Hurry Up": [
+        "Jameson Williams"
+      ],
+      "The Checkdown": [
+        "Sam LaPorta"
+      ],
+      "The Sneak": [
+        "Jordan Mason"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Tony Pollard",
       "|anytime touchdown|Courtland Sutton",
       "|anytime touchdown|Jakobi Meyers",
+      "|anytime touchdown|Jameson Williams",
+      "|anytime touchdown|Jordan Mason",
       "|anytime touchdown|Mike Gesicki",
       "|anytime touchdown|RJ Harvey",
       "|anytime touchdown|Ryan Flournoy",
+      "|anytime touchdown|Sam LaPorta",
       "|anytime touchdown|Samaje Perine",
       "|anytime touchdown|Tyler Warren",
       "|anytime touchdown|Woody Marks"
@@ -242,7 +293,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T23:40:26.963825+00:00"
+    "checked_at": "2026-12-21T00:05:47.385846+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "cf113f41f83e15c1f079774f94037be09408a0838add23d8046981dd7f261800",
@@ -332,6 +383,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-20T23:40:29.124391+00:00"
+    "checked_at": "2026-12-21T00:05:50.348850+00:00"
   }
 }
