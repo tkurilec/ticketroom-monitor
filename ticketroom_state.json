@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:44:21.152743+00:00"
+    "checked_at": "2026-12-22T00:54:13.990842+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:44:21.859274+00:00"
+    "checked_at": "2026-12-22T00:54:14.339934+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
@@ -95,10 +95,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:44:22.161843+00:00"
+    "checked_at": "2026-12-22T00:54:14.583281+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "5caf63151e4be6b80ee70b8b379f02d7c86694aec9c2e2a07e3c79c1edad39be",
+    "hash": "ca9769b10f1ab66334f1587a29a4cdd54b785c174688402992246761018843f0",
     "confirmed": [
       {
         "name": "Bucket One",
@@ -114,15 +114,53 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "The Opener",
+        "legs": [
+          "Jalen Green"
+        ],
+        "rr": false,
+        "info": {
+          "Jalen Green": "Pelicans vs Grizzlies \u00b7 Mon Dec 21 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Jalen Green": 1100
+        },
+        "units": 0.3,
+        "group": "7"
+      },
+      {
+        "name": "Tip Drill",
+        "legs": [
+          "Yves Missi"
+        ],
+        "rr": false,
+        "info": {
+          "Yves Missi": "Pelicans vs Grizzlies \u00b7 Mon Dec 21 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Yves Missi": 1300
+        },
+        "units": 0.3,
+        "group": "7"
       }
     ],
     "announced": {
       "Bucket One": [
         "Klay Thompson"
+      ],
+      "The Opener": [
+        "Jalen Green"
+      ],
+      "Tip Drill": [
+        "Yves Missi"
       ]
     },
     "abets": [
-      "|first basket|Klay Thompson"
+      "|first basket|Jalen Green",
+      "|first basket|Klay Thompson",
+      "|first basket|Yves Missi"
     ],
     "slate": "2026-12-21",
     "hits": [
@@ -130,6 +168,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:44:23.566702+00:00"
+    "checked_at": "2026-12-22T00:54:16.541509+00:00"
   }
 }
