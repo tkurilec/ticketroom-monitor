@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:25:19.099182+00:00"
+    "checked_at": "2026-12-22T00:44:21.152743+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:25:19.588013+00:00"
+    "checked_at": "2026-12-22T00:44:21.859274+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
@@ -95,7 +95,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:25:19.897555+00:00"
+    "checked_at": "2026-12-22T00:44:22.161843+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "5caf63151e4be6b80ee70b8b379f02d7c86694aec9c2e2a07e3c79c1edad39be",
@@ -125,9 +125,11 @@
       "|first basket|Klay Thompson"
     ],
     "slate": "2026-12-21",
-    "hits": [],
+    "hits": [
+      "a:Klay Thompson"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:25:21.974914+00:00"
+    "checked_at": "2026-12-22T00:44:23.566702+00:00"
   }
 }
