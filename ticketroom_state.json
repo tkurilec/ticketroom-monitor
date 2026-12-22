@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T01:06:16.850570+00:00"
+    "checked_at": "2026-12-22T03:03:16.244945+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T01:06:17.341009+00:00"
+    "checked_at": "2026-12-22T03:03:16.561498+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
@@ -95,7 +95,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T01:06:17.694476+00:00"
+    "checked_at": "2026-12-22T03:03:16.902426+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7c021c741dd293a6ea8dd584bf76920969630c098f0a32990df65d17906e0d38",
@@ -183,10 +183,11 @@
     ],
     "slate": "2026-12-21",
     "hits": [
-      "a:Klay Thompson"
+      "a:Klay Thompson",
+      "dt:Jerami Grant"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T01:06:19.959085+00:00"
+    "checked_at": "2026-12-22T03:03:18.261703+00:00"
   }
 }
