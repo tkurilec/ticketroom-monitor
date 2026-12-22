@@ -1638,83 +1638,6 @@
       }
     },
     "NBA Board": {
-      "2026-12-06": {
-        "Out of the Huddle": {
-          "legs": [
-            "Jusuf Nurkic"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Jusuf Nurkic": 800
-          },
-          "bkey": "|first basket|Jusuf Nurkic",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Top of the Key": {
-          "legs": [
-            "Ace Bailey"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.3,
-          "odds": {
-            "Ace Bailey": 850
-          },
-          "bkey": "|first basket|Ace Bailey",
-          "result": "lost",
-          "pl": -0.3,
-          "legs_hit": 0
-        },
-        "Off the Tip": {
-          "legs": [
-            "Brice Sensabaugh"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "Brice Sensabaugh": 1000
-          },
-          "bkey": "|first basket|Brice Sensabaugh",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        },
-        "Early Offense": {
-          "legs": [
-            "Bennett Stirtz"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Bennett Stirtz": 1200
-          },
-          "bkey": "|first basket|Bennett Stirtz",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Ice Breaker": {
-          "legs": [
-            "De'Andre Hunter"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.2,
-          "odds": {
-            "De'Andre Hunter": 1300
-          },
-          "bkey": "|first basket|De'Andre Hunter",
-          "result": "lost",
-          "pl": -0.2,
-          "legs_hit": 0
-        }
-      },
       "2026-12-07": {
         "Cornerstone": {
           "legs": [
@@ -2412,8 +2335,9 @@
             "Klay Thompson": 900
           },
           "bkey": "|first basket|Klay Thompson",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 5.3999999999999995,
+          "legs_hit": 1
         },
         "The Opener": {
           "legs": [
@@ -2426,8 +2350,9 @@
             "Jalen Green": 1100
           },
           "bkey": "|first basket|Jalen Green",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Tip Drill": {
           "legs": [
@@ -2440,8 +2365,9 @@
             "Yves Missi": 1300
           },
           "bkey": "|first basket|Yves Missi",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "General Contractor": {
           "legs": [
@@ -2454,11 +2380,13 @@
             "Jerami Grant": 128
           },
           "bkey": "downtown|over 1.5 threes|Jerami Grant",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "won",
+          "pl": 1.2800000000000002,
+          "void": false,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-22": {}
     }
   },
   "recap_sent": "2026-12-21",
