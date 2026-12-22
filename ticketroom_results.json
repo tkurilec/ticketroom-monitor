@@ -2389,7 +2389,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-22": {}
+      "2026-12-22": {
+        "The Opener": {
+          "legs": [
+            "Collin Murray-Boyles"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Collin Murray-Boyles": 800
+          },
+          "bkey": "|first basket|Collin Murray-Boyles",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-22",

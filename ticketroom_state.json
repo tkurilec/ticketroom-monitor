@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T11:06:21.400711+00:00"
+    "checked_at": "2026-12-22T23:53:16.753720+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T11:06:21.596445+00:00"
+    "checked_at": "2026-12-22T23:53:16.978979+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -49,17 +49,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T11:06:21.774279+00:00"
+    "checked_at": "2026-12-22T23:53:17.179887+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "762c4379783f373ac17a1e9dee97e2394f654eaf8c56f8ea4faf68a71e56e00f",
+    "confirmed": [
+      {
+        "name": "The Opener",
+        "legs": [
+          "Collin Murray-Boyles"
+        ],
+        "rr": false,
+        "info": {
+          "Collin Murray-Boyles": "Raptors vs Wizards \u00b7 Tue Dec 22 \u00b7 7:00 PM ET"
+        },
+        "odds": {
+          "Collin Murray-Boyles": 800
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "The Opener": [
+        "Collin Murray-Boyles"
+      ]
+    },
+    "abets": [
+      "|first basket|Collin Murray-Boyles"
+    ],
     "slate": "2026-12-22",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T11:06:22.171845+00:00"
+    "checked_at": "2026-12-22T23:53:18.939581+00:00"
   }
 }
