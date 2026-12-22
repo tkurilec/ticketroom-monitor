@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:00:29.900558+00:00"
+    "checked_at": "2026-12-22T00:25:19.099182+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:00:30.346295+00:00"
+    "checked_at": "2026-12-22T00:25:19.588013+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
@@ -95,17 +95,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:00:31.916922+00:00"
+    "checked_at": "2026-12-22T00:25:19.897555+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "5caf63151e4be6b80ee70b8b379f02d7c86694aec9c2e2a07e3c79c1edad39be",
+    "confirmed": [
+      {
+        "name": "Bucket One",
+        "legs": [
+          "Klay Thompson"
+        ],
+        "rr": false,
+        "info": {
+          "Klay Thompson": "Heat vs Bulls \u00b7 Mon Dec 21 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Klay Thompson": 900
+        },
+        "units": 0.6,
+        "group": "4"
+      }
+    ],
+    "announced": {
+      "Bucket One": [
+        "Klay Thompson"
+      ]
+    },
+    "abets": [
+      "|first basket|Klay Thompson"
+    ],
     "slate": "2026-12-21",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:00:32.166052+00:00"
+    "checked_at": "2026-12-22T00:25:21.974914+00:00"
   }
 }

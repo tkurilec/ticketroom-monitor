@@ -2400,7 +2400,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-21": {}
+      "2026-12-21": {
+        "Bucket One": {
+          "legs": [
+            "Klay Thompson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Klay Thompson": 900
+          },
+          "bkey": "|first basket|Klay Thompson",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-21",
