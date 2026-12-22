@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T21:45:20.388036+00:00"
+    "checked_at": "2026-12-22T00:00:29.900558+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,18 +62,40 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T21:45:21.261362+00:00"
+    "checked_at": "2026-12-22T00:00:30.346295+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
+    "confirmed": [
+      {
+        "name": "First Six",
+        "legs": [
+          "Kenneth Walker III"
+        ],
+        "rr": false,
+        "info": {
+          "Kenneth Walker III": "Chiefs vs Patriots \u00b7 Mon Dec 21 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kenneth Walker III": 280
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      }
+    ],
+    "announced": {
+      "First Six": [
+        "Kenneth Walker III"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Kenneth Walker III"
+    ],
     "slate": "2026-12-21",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T21:45:21.613383+00:00"
+    "checked_at": "2026-12-22T00:00:31.916922+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -84,6 +106,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-21T21:45:22.126212+00:00"
+    "checked_at": "2026-12-22T00:00:32.166052+00:00"
   }
 }
