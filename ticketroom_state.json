@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:54:13.990842+00:00"
+    "checked_at": "2026-12-22T01:06:16.850570+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "f867095e378f80fa089eb01804b1222a933c0fa194ad13ea028c85155dc11f4c",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:54:14.339934+00:00"
+    "checked_at": "2026-12-22T01:06:17.341009+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "1965adcffe14f40b3b143a1881366c7d02b3b1ed6e326451ddc5df603dc68cb3",
@@ -95,10 +95,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:54:14.583281+00:00"
+    "checked_at": "2026-12-22T01:06:17.694476+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "ca9769b10f1ab66334f1587a29a4cdd54b785c174688402992246761018843f0",
+    "hash": "7c021c741dd293a6ea8dd584bf76920969630c098f0a32990df65d17906e0d38",
     "confirmed": [
       {
         "name": "Bucket One",
@@ -114,6 +114,21 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "General Contractor",
+        "legs": [
+          "Jerami Grant"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Jerami Grant": "Grizzlies vs Pelicans \u00b7 Mon Dec 21 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Jerami Grant": 128
+        }
       },
       {
         "name": "The Opener",
@@ -155,9 +170,13 @@
       ],
       "Tip Drill": [
         "Yves Missi"
+      ],
+      "General Contractor": [
+        "Jerami Grant"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Jerami Grant",
       "|first basket|Jalen Green",
       "|first basket|Klay Thompson",
       "|first basket|Yves Missi"
@@ -168,6 +187,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-22T00:54:16.541509+00:00"
+    "checked_at": "2026-12-22T01:06:19.959085+00:00"
   }
 }

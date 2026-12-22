@@ -2442,6 +2442,20 @@
           "bkey": "|first basket|Yves Missi",
           "result": null,
           "pl": null
+        },
+        "General Contractor": {
+          "legs": [
+            "Jerami Grant"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jerami Grant": 128
+          },
+          "bkey": "downtown|over 1.5 threes|Jerami Grant",
+          "result": null,
+          "pl": null
         }
       }
     }
