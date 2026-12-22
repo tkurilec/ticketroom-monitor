@@ -2455,7 +2455,8 @@
           },
           "bkey": "downtown|over 1.5 threes|Jerami Grant",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         }
       }
     }
