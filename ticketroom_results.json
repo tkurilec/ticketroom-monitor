@@ -1641,68 +1641,6 @@
       }
     },
     "NBA Board": {
-      "2026-12-07": {
-        "Cornerstone": {
-          "legs": [
-            "Kelly Oubre Jr."
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kelly Oubre Jr.": -146
-          },
-          "bkey": "downtown|under 1.5 threes|Kelly Oubre Jr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Top of the Key": {
-          "legs": [
-            "Draymond Green"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Draymond Green": 1400
-          },
-          "bkey": "|first basket|Draymond Green",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Raise the Roof": {
-          "legs": [
-            "Herbert Jones"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Herbert Jones": 200
-          },
-          "bkey": "downtown|over 1.5 threes|Herbert Jones",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Kiln": {
-          "legs": [
-            "Buddy Hield"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Buddy Hield": -148
-          },
-          "bkey": "downtown|under 3.5 threes|Buddy Hield",
-          "result": "won",
-          "pl": 0.6756756756756757,
-          "legs_hit": 1
-        }
-      },
       "2026-12-08": {
         "Off the Tip": {
           "legs": [
@@ -2401,8 +2339,9 @@
             "Collin Murray-Boyles": 800
           },
           "bkey": "|first basket|Collin Murray-Boyles",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "First Points": {
           "legs": [
@@ -2415,8 +2354,9 @@
             "Morez Johnson Jr.": 1000
           },
           "bkey": "|first basket|Morez Johnson Jr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Tip Drill": {
           "legs": [
@@ -2429,10 +2369,12 @@
             "Charles Bassey": 650
           },
           "bkey": "|first basket|Charles Bassey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-23": {}
     }
   },
   "recap_sent": "2026-12-22",
