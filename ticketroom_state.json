@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T11:06:17.645067+00:00"
+    "checked_at": "2026-12-23T11:18:21.344699+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,24 +32,18 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T11:06:17.800140+00:00"
+    "checked_at": "2026-12-23T11:18:21.490086+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Six": [
-        "Kenneth Walker III"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Kenneth Walker III"
-    ],
-    "slate": "2026-12-21",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-24",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T11:06:17.941333+00:00"
+    "checked_at": "2026-12-23T11:18:21.837931+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,6 +54,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T11:06:18.332315+00:00"
+    "checked_at": "2026-12-23T11:18:22.083447+00:00"
   }
 }
