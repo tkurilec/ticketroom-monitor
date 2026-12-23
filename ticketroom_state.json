@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T03:13:14.822170+00:00"
+    "checked_at": "2026-12-23T05:00:28.979982+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T03:13:15.052633+00:00"
+    "checked_at": "2026-12-23T05:00:29.153543+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -49,57 +49,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T03:13:15.225310+00:00"
+    "checked_at": "2026-12-23T05:00:29.306619+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "7247d7a6d2f9c787af617418b24098251ae5e8c906c00e770b2831e8fcf5b458",
-    "confirmed": [
-      {
-        "name": "First Points",
-        "legs": [
-          "Morez Johnson Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Morez Johnson Jr.": "Mavericks vs Warriors \u00b7 Tue Dec 22 \u00b7 10:30 PM ET"
-        },
-        "odds": {
-          "Morez Johnson Jr.": 1000
-        },
-        "units": 0.2,
-        "group": "3"
-      },
-      {
-        "name": "The Opener",
-        "legs": [
-          "Collin Murray-Boyles"
-        ],
-        "rr": false,
-        "info": {
-          "Collin Murray-Boyles": "Raptors vs Wizards \u00b7 Tue Dec 22 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Collin Murray-Boyles": 800
-        },
-        "units": 0.6,
-        "group": "1"
-      },
-      {
-        "name": "Tip Drill",
-        "legs": [
-          "Charles Bassey"
-        ],
-        "rr": false,
-        "info": {
-          "Charles Bassey": "Warriors vs Mavericks \u00b7 Tue Dec 22 \u00b7 10:30 PM ET"
-        },
-        "odds": {
-          "Charles Bassey": 650
-        },
-        "units": 0.4,
-        "group": "3"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "The Opener": [
         "Collin Murray-Boyles"
@@ -120,6 +74,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-23T03:13:17.087395+00:00"
+    "checked_at": "2026-12-23T05:00:29.566684+00:00"
   }
 }
