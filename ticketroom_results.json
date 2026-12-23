@@ -2268,7 +2268,36 @@
           "legs_hit": 0
         }
       },
-      "2026-12-23": {}
+      "2026-12-23": {
+        "First Points": {
+          "legs": [
+            "John Collins"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "John Collins": 750
+          },
+          "bkey": "|first basket|John Collins",
+          "result": null,
+          "pl": null
+        },
+        "Tip Drill": {
+          "legs": [
+            "Onyeka Okongwu"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Onyeka Okongwu": 700
+          },
+          "bkey": "|first basket|Onyeka Okongwu",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-23",
