@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:54:15.622657+00:00"
+    "checked_at": "2026-12-24T03:15:31.692525+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:54:15.926828+00:00"
+    "checked_at": "2026-12-24T03:15:31.856066+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,10 +43,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:54:16.123878+00:00"
+    "checked_at": "2026-12-24T03:15:32.061955+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "2e0ce1a79db8c9806cd11d1c32148716c1dd4c7ccacd587078c4046d5b6a1eaa",
+    "hash": "2ef1e624eae1c64c25e332bed5940e6b79f90e4ca54d6390093d3d3466ca7c48",
     "confirmed": [
       {
         "name": "Break the Seal",
@@ -77,6 +77,21 @@
         },
         "units": 0.3,
         "group": "1"
+      },
+      {
+        "name": "Get on the Board",
+        "legs": [
+          "Draymond Green"
+        ],
+        "rr": false,
+        "info": {
+          "Draymond Green": "Warriors vs Clippers \u00b7 Wed Dec 23 \u00b7 10:30 PM ET"
+        },
+        "odds": {
+          "Draymond Green": 1300
+        },
+        "units": 0.3,
+        "group": "15"
       },
       {
         "name": "Level and Plumb",
@@ -122,6 +137,21 @@
         },
         "units": 0.3,
         "group": "1"
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Yanic Konan Niederhauser"
+        ],
+        "rr": false,
+        "info": {
+          "Yanic Konan Niederhauser": "Clippers vs Warriors \u00b7 Wed Dec 23 \u00b7 10:30 PM ET"
+        },
+        "odds": {
+          "Yanic Konan Niederhauser": 950
+        },
+        "units": 0.3,
+        "group": "15"
       }
     ],
     "announced": {
@@ -139,20 +169,28 @@
       ],
       "Level and Plumb": [
         "Bennett Stirtz"
+      ],
+      "Get on the Board": [
+        "Draymond Green"
+      ],
+      "Tip-Off Call": [
+        "Yanic Konan Niederhauser"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Bennett Stirtz",
       "|first basket|Collin Murray-Boyles",
+      "|first basket|Draymond Green",
       "|first basket|Jaylen Brown",
       "|first basket|John Collins",
       "|first basket|Jusuf Nurkic",
-      "|first basket|Onyeka Okongwu"
+      "|first basket|Onyeka Okongwu",
+      "|first basket|Yanic Konan Niederhauser"
     ],
     "slate": "2026-12-23",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:54:18.425520+00:00"
+    "checked_at": "2026-12-24T03:15:34.891852+00:00"
   }
 }

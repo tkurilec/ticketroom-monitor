@@ -2338,6 +2338,34 @@
           "bkey": "downtown|over 2.5 threes|Bennett Stirtz",
           "result": null,
           "pl": null
+        },
+        "Get on the Board": {
+          "legs": [
+            "Draymond Green"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Draymond Green": 1300
+          },
+          "bkey": "|first basket|Draymond Green",
+          "result": null,
+          "pl": null
+        },
+        "Tip-Off Call": {
+          "legs": [
+            "Yanic Konan Niederhauser"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Yanic Konan Niederhauser": 950
+          },
+          "bkey": "|first basket|Yanic Konan Niederhauser",
+          "result": null,
+          "pl": null
         }
       }
     }
