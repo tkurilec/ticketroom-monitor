@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:40:21.151529+00:00"
+    "checked_at": "2026-12-24T00:54:15.622657+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:40:21.379794+00:00"
+    "checked_at": "2026-12-24T00:54:15.926828+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,10 +43,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:40:21.721873+00:00"
+    "checked_at": "2026-12-24T00:54:16.123878+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "5e4bc8932b781b4765a940e71ed99672df43a4ff8333fc2ee4773f4224ac0187",
+    "hash": "2e0ce1a79db8c9806cd11d1c32148716c1dd4c7ccacd587078c4046d5b6a1eaa",
     "confirmed": [
       {
         "name": "Break the Seal",
@@ -77,6 +77,21 @@
         },
         "units": 0.3,
         "group": "1"
+      },
+      {
+        "name": "Level and Plumb",
+        "legs": [
+          "Bennett Stirtz"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Bennett Stirtz": "Thunder vs Pelicans \u00b7 Wed Dec 23 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Bennett Stirtz": 162
+        }
       },
       {
         "name": "Open Floor",
@@ -121,9 +136,13 @@
       ],
       "Open Floor": [
         "Collin Murray-Boyles"
+      ],
+      "Level and Plumb": [
+        "Bennett Stirtz"
       ]
     },
     "abets": [
+      "downtown|over 2.5 threes|Bennett Stirtz",
       "|first basket|Collin Murray-Boyles",
       "|first basket|Jaylen Brown",
       "|first basket|John Collins",
@@ -134,6 +153,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:40:23.739585+00:00"
+    "checked_at": "2026-12-24T00:54:18.425520+00:00"
   }
 }

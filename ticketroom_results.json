@@ -2324,6 +2324,20 @@
           "bkey": "|first basket|Jaylen Brown",
           "result": null,
           "pl": null
+        },
+        "Level and Plumb": {
+          "legs": [
+            "Bennett Stirtz"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Bennett Stirtz": 162
+          },
+          "bkey": "downtown|over 2.5 threes|Bennett Stirtz",
+          "result": null,
+          "pl": null
         }
       }
     }
