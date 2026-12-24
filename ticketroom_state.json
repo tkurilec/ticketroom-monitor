@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:10:20.708003+00:00"
+    "checked_at": "2026-12-24T00:24:15.065680+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:10:20.916534+00:00"
+    "checked_at": "2026-12-24T00:24:15.256371+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,25 +43,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:10:21.198862+00:00"
+    "checked_at": "2026-12-24T00:24:15.416335+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "400becb954677a7359de9b44042cccb12b48a9bc9bc4b3ad45d040b18a8f8fa2",
+    "hash": "e6068e87317b55287257ca5338281f63e3f6bb461471d6fb12e5767d93a48417",
     "confirmed": [
       {
         "name": "Break the Seal",
         "legs": [
-          "Jusuf Nurkic"
+          "Jaylen Brown"
         ],
         "rr": false,
         "info": {
-          "Jusuf Nurkic": "Jazz vs Knicks \u00b7 Wed Dec 23 \u00b7 7:30 PM ET"
+          "Jaylen Brown": "76ers vs Rockets \u00b7 Wed Dec 23 \u00b7 7:30 PM ET"
         },
         "odds": {
-          "Jusuf Nurkic": 1000
+          "Jaylen Brown": 750
         },
         "units": 0.6,
-        "group": "6"
+        "group": "8"
       },
       {
         "name": "First Points",
@@ -77,21 +77,6 @@
         },
         "units": 0.3,
         "group": "1"
-      },
-      {
-        "name": "Open Floor",
-        "legs": [
-          "Jaylen Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Jaylen Brown": "76ers vs Rockets \u00b7 Wed Dec 23 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jaylen Brown": 750
-        },
-        "units": 0.6,
-        "group": "8"
       },
       {
         "name": "Tip Drill",
@@ -117,7 +102,7 @@
         "Onyeka Okongwu"
       ],
       "Break the Seal": [
-        "Jusuf Nurkic"
+        "Jaylen Brown"
       ],
       "Open Floor": [
         "Jaylen Brown"
@@ -133,6 +118,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T00:10:22.826228+00:00"
+    "checked_at": "2026-12-24T00:24:16.412927+00:00"
   }
 }
