@@ -1532,7 +1532,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-24": {}
+      "2026-12-24": {
+        "The Opener": {
+          "legs": [
+            "Woody Marks"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Woody Marks": 625
+          },
+          "bkey": "ftd|first touchdown scorer|Woody Marks",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-08": {
