@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:42:14.407321+00:00"
+    "checked_at": "2026-12-24T05:00:45.699900+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:42:14.597405+00:00"
+    "checked_at": "2026-12-24T05:00:45.866045+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,117 +43,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:42:14.762427+00:00"
+    "checked_at": "2026-12-24T05:00:46.040365+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "2ef1e624eae1c64c25e332bed5940e6b79f90e4ca54d6390093d3d3466ca7c48",
-    "confirmed": [
-      {
-        "name": "Break the Seal",
-        "legs": [
-          "Jaylen Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Jaylen Brown": "76ers vs Rockets \u00b7 Wed Dec 23 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jaylen Brown": 750
-        },
-        "units": 0.6,
-        "group": "8"
-      },
-      {
-        "name": "First Points",
-        "legs": [
-          "John Collins"
-        ],
-        "rr": false,
-        "info": {
-          "John Collins": "Pistons vs Hawks \u00b7 Wed Dec 23 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "John Collins": 750
-        },
-        "units": 0.3,
-        "group": "1"
-      },
-      {
-        "name": "Get on the Board",
-        "legs": [
-          "Draymond Green"
-        ],
-        "rr": false,
-        "info": {
-          "Draymond Green": "Warriors vs Clippers \u00b7 Wed Dec 23 \u00b7 10:30 PM ET"
-        },
-        "odds": {
-          "Draymond Green": 1300
-        },
-        "units": 0.3,
-        "group": "15"
-      },
-      {
-        "name": "Level and Plumb",
-        "legs": [
-          "Bennett Stirtz"
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Bennett Stirtz": "Thunder vs Pelicans \u00b7 Wed Dec 23 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Bennett Stirtz": 162
-        }
-      },
-      {
-        "name": "Open Floor",
-        "legs": [
-          "Collin Murray-Boyles"
-        ],
-        "rr": false,
-        "info": {
-          "Collin Murray-Boyles": "Raptors vs Grizzlies \u00b7 Wed Dec 23 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Collin Murray-Boyles": 850
-        },
-        "units": 0.6,
-        "group": "11"
-      },
-      {
-        "name": "Tip Drill",
-        "legs": [
-          "Onyeka Okongwu"
-        ],
-        "rr": false,
-        "info": {
-          "Onyeka Okongwu": "Hawks vs Pistons \u00b7 Wed Dec 23 \u00b7 7:00 PM ET"
-        },
-        "odds": {
-          "Onyeka Okongwu": 700
-        },
-        "units": 0.3,
-        "group": "1"
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "Yanic Konan Niederhauser"
-        ],
-        "rr": false,
-        "info": {
-          "Yanic Konan Niederhauser": "Clippers vs Warriors \u00b7 Wed Dec 23 \u00b7 10:30 PM ET"
-        },
-        "odds": {
-          "Yanic Konan Niederhauser": 950
-        },
-        "units": 0.3,
-        "group": "15"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "First Points": [
         "John Collins"
@@ -193,6 +87,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:42:18.873187+00:00"
+    "checked_at": "2026-12-24T05:00:47.471228+00:00"
   }
 }
