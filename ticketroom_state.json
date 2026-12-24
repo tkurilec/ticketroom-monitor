@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:15:31.692525+00:00"
+    "checked_at": "2026-12-24T03:42:14.407321+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:15:31.856066+00:00"
+    "checked_at": "2026-12-24T03:42:14.597405+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,7 +43,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:15:32.061955+00:00"
+    "checked_at": "2026-12-24T03:42:14.762427+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "2ef1e624eae1c64c25e332bed5940e6b79f90e4ca54d6390093d3d3466ca7c48",
@@ -188,9 +188,11 @@
       "|first basket|Yanic Konan Niederhauser"
     ],
     "slate": "2026-12-23",
-    "hits": [],
+    "hits": [
+      "a:Draymond Green"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T03:15:34.891852+00:00"
+    "checked_at": "2026-12-24T03:42:18.873187+00:00"
   }
 }
