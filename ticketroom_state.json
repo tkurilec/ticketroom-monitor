@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T11:06:17.236075+00:00"
+    "checked_at": "2026-12-25T16:45:18.646712+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,18 +32,38 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T11:06:17.450481+00:00"
+    "checked_at": "2026-12-25T16:45:18.844422+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "30c328ffd5145b69db043e0893b26a7c504eecfff21c7cbc8c5203920a99edb6",
+    "confirmed": [
+      {
+        "name": "Inside the Ten",
+        "legs": [
+          "D'Andre Swift"
+        ],
+        "rr": false,
+        "info": {
+          "D'Andre Swift": "Bears vs Packers \u00b7 Fri Dec 25 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "D'Andre Swift": 104
+        }
+      }
+    ],
+    "announced": {
+      "Inside the Ten": [
+        "D'Andre Swift"
+      ]
+    },
+    "abets": [
+      "|anytime touchdown|D'Andre Swift"
+    ],
     "slate": "2026-12-25",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T11:06:17.660057+00:00"
+    "checked_at": "2026-12-25T16:45:20.595070+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -54,6 +74,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T11:06:18.062918+00:00"
+    "checked_at": "2026-12-25T16:45:20.740766+00:00"
   }
 }

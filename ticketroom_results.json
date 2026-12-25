@@ -1457,7 +1457,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-25": {}
+      "2026-12-25": {
+        "Inside the Ten": {
+          "legs": [
+            "D'Andre Swift"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "D'Andre Swift": 104
+          },
+          "bkey": "|anytime touchdown|D'Andre Swift",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-10": {
