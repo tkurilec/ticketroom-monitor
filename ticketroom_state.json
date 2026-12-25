@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:00:28.424216+00:00"
+    "checked_at": "2026-12-25T05:27:14.710136+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,24 +32,18 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:00:28.582933+00:00"
+    "checked_at": "2026-12-25T05:27:14.898726+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "The Opener": [
-        "Woody Marks"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Woody Marks"
-    ],
-    "slate": "2026-12-24",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-25",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:00:28.715113+00:00"
+    "checked_at": "2026-12-25T05:27:15.284810+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -93,6 +87,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:00:28.878216+00:00"
+    "checked_at": "2026-12-25T05:27:15.467109+00:00"
   }
 }
