@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:27:14.710136+00:00"
+    "checked_at": "2026-12-25T11:06:17.236075+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,7 +32,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:27:14.898726+00:00"
+    "checked_at": "2026-12-25T11:06:17.450481+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -43,50 +43,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:27:15.284810+00:00"
+    "checked_at": "2026-12-25T11:06:17.660057+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "First Points": [
-        "John Collins"
-      ],
-      "Tip Drill": [
-        "Onyeka Okongwu"
-      ],
-      "Break the Seal": [
-        "Jaylen Brown"
-      ],
-      "Open Floor": [
-        "Collin Murray-Boyles"
-      ],
-      "Level and Plumb": [
-        "Bennett Stirtz"
-      ],
-      "Get on the Board": [
-        "Draymond Green"
-      ],
-      "Tip-Off Call": [
-        "Yanic Konan Niederhauser"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Bennett Stirtz",
-      "|first basket|Collin Murray-Boyles",
-      "|first basket|Draymond Green",
-      "|first basket|Jaylen Brown",
-      "|first basket|John Collins",
-      "|first basket|Jusuf Nurkic",
-      "|first basket|Onyeka Okongwu",
-      "|first basket|Yanic Konan Niederhauser"
-    ],
-    "slate": "2026-12-23",
-    "hits": [
-      "a:Draymond Green"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-25",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T05:27:15.467109+00:00"
+    "checked_at": "2026-12-25T11:06:18.062918+00:00"
   }
 }

@@ -1460,23 +1460,6 @@
       "2026-12-25": {}
     },
     "NBA Board": {
-      "2026-12-08": {
-        "Off the Tip": {
-          "legs": [
-            "Onyeka Okongwu"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Onyeka Okongwu": 900
-          },
-          "bkey": "|first basket|Onyeka Okongwu",
-          "result": "won",
-          "pl": 5.3999999999999995,
-          "legs_hit": 1
-        }
-      },
       "2026-12-10": {
         "Red Clay": {
           "legs": [
@@ -2299,7 +2282,8 @@
           "pl": -0.3,
           "legs_hit": 0
         }
-      }
+      },
+      "2026-12-25": {}
     }
   },
   "recap_sent": "2026-12-24",
