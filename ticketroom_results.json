@@ -1471,6 +1471,104 @@
           "bkey": "|anytime touchdown|D'Andre Swift",
           "result": null,
           "pl": null
+        },
+        "Bell Cow": {
+          "legs": [
+            "Jonah Coleman"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jonah Coleman": -120
+          },
+          "bkey": "|anytime touchdown|Jonah Coleman",
+          "result": null,
+          "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Courtland Sutton"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Courtland Sutton": 330
+          },
+          "bkey": "|anytime touchdown|Courtland Sutton",
+          "result": null,
+          "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Khalil Shakir"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Khalil Shakir": 230
+          },
+          "bkey": "|anytime touchdown|Khalil Shakir",
+          "result": null,
+          "pl": null
+        },
+        "Move the Chains": {
+          "legs": [
+            "Keon Coleman"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Keon Coleman": 370
+          },
+          "bkey": "|anytime touchdown|Keon Coleman",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "RJ Harvey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "RJ Harvey": 220
+          },
+          "bkey": "|anytime touchdown|RJ Harvey",
+          "result": null,
+          "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Jaylen Waddle"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jaylen Waddle": 260
+          },
+          "bkey": "|anytime touchdown|Jaylen Waddle",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "James Cook"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "James Cook": -165
+          },
+          "bkey": "|anytime touchdown|James Cook",
+          "result": null,
+          "pl": null
         }
       }
     },

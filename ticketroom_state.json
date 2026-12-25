@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:02:16.869323+00:00"
+    "checked_at": "2026-12-25T20:15:17.445874+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,11 +32,50 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:02:17.014252+00:00"
+    "checked_at": "2026-12-25T20:15:17.687831+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "30c328ffd5145b69db043e0893b26a7c504eecfff21c7cbc8c5203920a99edb6",
+    "hash": "f522108e50abad98ad965d6a1428b38705bcfb1638bb602e4becf9126423ece3",
     "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Jonah Coleman"
+        ],
+        "rr": false,
+        "info": {
+          "Jonah Coleman": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Jonah Coleman": -120
+        }
+      },
+      {
+        "name": "First Read",
+        "legs": [
+          "Courtland Sutton"
+        ],
+        "rr": false,
+        "info": {
+          "Courtland Sutton": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Courtland Sutton": 330
+        }
+      },
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Khalil Shakir"
+        ],
+        "rr": false,
+        "info": {
+          "Khalil Shakir": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Khalil Shakir": 230
+        }
+      },
       {
         "name": "Inside the Ten",
         "legs": [
@@ -49,15 +88,95 @@
         "odds": {
           "D'Andre Swift": 104
         }
+      },
+      {
+        "name": "Move the Chains",
+        "legs": [
+          "Keon Coleman"
+        ],
+        "rr": false,
+        "info": {
+          "Keon Coleman": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Keon Coleman": 370
+        }
+      },
+      {
+        "name": "Red Zone Target",
+        "legs": [
+          "RJ Harvey"
+        ],
+        "rr": false,
+        "info": {
+          "RJ Harvey": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "RJ Harvey": 220
+        }
+      },
+      {
+        "name": "The Checkdown",
+        "legs": [
+          "Jaylen Waddle"
+        ],
+        "rr": false,
+        "info": {
+          "Jaylen Waddle": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Jaylen Waddle": 260
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "James Cook"
+        ],
+        "rr": false,
+        "info": {
+          "James Cook": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "James Cook": -165
+        }
       }
     ],
     "announced": {
       "Inside the Ten": [
         "D'Andre Swift"
+      ],
+      "Bell Cow": [
+        "Jonah Coleman"
+      ],
+      "First Read": [
+        "Courtland Sutton"
+      ],
+      "Goal Line Back": [
+        "Khalil Shakir"
+      ],
+      "Move the Chains": [
+        "Keon Coleman"
+      ],
+      "Red Zone Target": [
+        "RJ Harvey"
+      ],
+      "The Checkdown": [
+        "Jaylen Waddle"
+      ],
+      "The Workhorse": [
+        "James Cook"
       ]
     },
     "abets": [
-      "|anytime touchdown|D'Andre Swift"
+      "|anytime touchdown|Courtland Sutton",
+      "|anytime touchdown|D'Andre Swift",
+      "|anytime touchdown|James Cook",
+      "|anytime touchdown|Jaylen Waddle",
+      "|anytime touchdown|Jonah Coleman",
+      "|anytime touchdown|Keon Coleman",
+      "|anytime touchdown|Khalil Shakir",
+      "|anytime touchdown|RJ Harvey"
     ],
     "slate": "2026-12-25",
     "hits": [
@@ -65,7 +184,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:02:17.538426+00:00"
+    "checked_at": "2026-12-25T20:15:19.108441+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -76,6 +195,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:02:17.680198+00:00"
+    "checked_at": "2026-12-25T20:15:19.349132+00:00"
   }
 }
