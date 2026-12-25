@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T23:55:16.636692+00:00"
+    "checked_at": "2026-12-25T05:00:28.424216+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,27 +32,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T23:55:16.840613+00:00"
+    "checked_at": "2026-12-25T05:00:28.582933+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "83a3a039451978fa94cf7aec21422623391d7342efe8cd4a182332369ebec549",
-    "confirmed": [
-      {
-        "name": "The Opener",
-        "legs": [
-          "Woody Marks"
-        ],
-        "rr": false,
-        "info": {
-          "Woody Marks": "Texans vs Eagles \u00b7 Thu Dec 24 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Woody Marks": 625
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "The Opener": [
         "Woody Marks"
@@ -65,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T23:55:18.637728+00:00"
+    "checked_at": "2026-12-25T05:00:28.715113+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -109,6 +93,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-24T23:55:18.899542+00:00"
+    "checked_at": "2026-12-25T05:00:28.878216+00:00"
   }
 }
