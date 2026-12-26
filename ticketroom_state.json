@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T17:40:34.739178+00:00"
+    "checked_at": "2026-12-26T18:06:18.245670+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -67,7 +67,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T17:40:35.530682+00:00"
+    "checked_at": "2026-12-26T18:06:19.430699+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -78,10 +78,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T17:40:35.693952+00:00"
+    "checked_at": "2026-12-26T18:06:19.564979+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "8489e534ab528ea54957e2e14d27df24a2d98c39b86f8b158442b2fcffee7b0e",
+    "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
     "confirmed": [
       {
         "name": "Open Floor",
@@ -97,20 +97,39 @@
         },
         "units": 0.6,
         "group": "1"
+      },
+      {
+        "name": "Rim Rattler",
+        "legs": [
+          "Alex Sarr"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Alex Sarr": "Wizards vs Trail Blazers \u00b7 Sat Dec 26 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Alex Sarr": -115
+        }
       }
     ],
     "announced": {
       "Open Floor": [
         "Will Riley"
+      ],
+      "Rim Rattler": [
+        "Alex Sarr"
       ]
     },
     "abets": [
+      "downtown|under 1.5 threes|Alex Sarr",
       "|first basket|Will Riley"
     ],
     "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T17:40:37.022675+00:00"
+    "checked_at": "2026-12-26T18:06:21.367089+00:00"
   }
 }
