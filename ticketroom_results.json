@@ -2191,7 +2191,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-26": {}
+      "2026-12-26": {
+        "Open Floor": {
+          "legs": [
+            "Will Riley"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Will Riley": 1100
+          },
+          "bkey": "|first basket|Will Riley",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-26",

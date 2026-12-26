@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T16:44:17.499746+00:00"
+    "checked_at": "2026-12-26T17:40:34.739178+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -67,7 +67,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T16:44:20.586437+00:00"
+    "checked_at": "2026-12-26T17:40:35.530682+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -78,17 +78,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T16:44:20.746050+00:00"
+    "checked_at": "2026-12-26T17:40:35.693952+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "8489e534ab528ea54957e2e14d27df24a2d98c39b86f8b158442b2fcffee7b0e",
+    "confirmed": [
+      {
+        "name": "Open Floor",
+        "legs": [
+          "Will Riley"
+        ],
+        "rr": false,
+        "info": {
+          "Will Riley": "Wizards vs Trail Blazers \u00b7 Sat Dec 26 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Will Riley": 1100
+        },
+        "units": 0.6,
+        "group": "1"
+      }
+    ],
+    "announced": {
+      "Open Floor": [
+        "Will Riley"
+      ]
+    },
+    "abets": [
+      "|first basket|Will Riley"
+    ],
     "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T16:44:21.092841+00:00"
+    "checked_at": "2026-12-26T17:40:37.022675+00:00"
   }
 }
