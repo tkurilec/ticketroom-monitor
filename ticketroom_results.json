@@ -424,174 +424,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-29": {
-        "Goal Line Back": {
-          "legs": [
-            "Tony Pollard"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Tony Pollard": 124
-          },
-          "bkey": "|anytime touchdown|Tony Pollard",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Bell Cow": {
-          "legs": [
-            "Woody Marks"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Woody Marks": 205
-          },
-          "bkey": "|anytime touchdown|Woody Marks",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Move the Chains": {
-          "legs": [
-            "Mark Andrews"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Mark Andrews": 428
-          },
-          "bkey": "|anytime touchdown|Mark Andrews",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Opening Statement": {
-          "legs": [
-            "Jonathan Taylor"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jonathan Taylor": 512
-          },
-          "bkey": "ftd|first touchdown scorer|Jonathan Taylor",
-          "result": "won",
-          "pl": 5.12,
-          "legs_hit": 1
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Jordan Mason"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jordan Mason": 220
-          },
-          "bkey": "|anytime touchdown|Jordan Mason",
-          "result": "won",
-          "pl": 2.2,
-          "legs_hit": 1
-        },
-        "The Workhorse": {
-          "legs": [
-            "Chase Brown"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chase Brown": -112
-          },
-          "bkey": "|anytime touchdown|Chase Brown",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Sneak": {
-          "legs": [
-            "Jack Endries"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jack Endries": 660
-          },
-          "bkey": "|anytime touchdown|Jack Endries",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Short Yardage": {
-          "legs": [
-            "Trey McBride"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Trey McBride": 210
-          },
-          "bkey": "|anytime touchdown|Trey McBride",
-          "result": "won",
-          "pl": 2.1,
-          "legs_hit": 1
-        },
-        "The Checkdown": {
-          "legs": [
-            "Rachaad White"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Rachaad White": 370
-          },
-          "bkey": "|anytime touchdown|Rachaad White",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Inside the Ten": {
-          "legs": [
-            "Deebo Samuel Sr."
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Deebo Samuel Sr.": 425
-          },
-          "bkey": "|anytime touchdown|Deebo Samuel Sr.",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Read": {
-          "legs": [
-            "Denzel Boston"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Denzel Boston": 404
-          },
-          "bkey": "|anytime touchdown|Denzel Boston",
-          "result": "lost",
-          "pl": -1.0,
-          "void": false,
-          "legs_hit": 0
-        }
-      },
       "2026-11-30": {
         "Bell Cow": {
           "legs": [
@@ -1470,8 +1302,9 @@
             "D'Andre Swift": 104
           },
           "bkey": "|anytime touchdown|D'Andre Swift",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.04,
+          "legs_hit": 1
         },
         "Bell Cow": {
           "legs": [
@@ -1484,8 +1317,9 @@
             "Jonah Coleman": -120
           },
           "bkey": "|anytime touchdown|Jonah Coleman",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First Read": {
           "legs": [
@@ -1498,8 +1332,9 @@
             "Courtland Sutton": 330
           },
           "bkey": "|anytime touchdown|Courtland Sutton",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Goal Line Back": {
           "legs": [
@@ -1512,8 +1347,9 @@
             "Khalil Shakir": 230
           },
           "bkey": "|anytime touchdown|Khalil Shakir",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.3,
+          "legs_hit": 1
         },
         "Move the Chains": {
           "legs": [
@@ -1526,8 +1362,9 @@
             "Keon Coleman": 370
           },
           "bkey": "|anytime touchdown|Keon Coleman",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Red Zone Target": {
           "legs": [
@@ -1540,8 +1377,9 @@
             "RJ Harvey": 220
           },
           "bkey": "|anytime touchdown|RJ Harvey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Checkdown": {
           "legs": [
@@ -1554,8 +1392,9 @@
             "Jaylen Waddle": 260
           },
           "bkey": "|anytime touchdown|Jaylen Waddle",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -1568,8 +1407,9 @@
             "James Cook": -165
           },
           "bkey": "|anytime touchdown|James Cook",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Early Strike": {
           "legs": [
@@ -1582,8 +1422,9 @@
             "Joe Mixon": 3000
           },
           "bkey": "ftd|first touchdown scorer|Joe Mixon",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Short Yardage": {
           "legs": [
@@ -1596,10 +1437,12 @@
             "Kyren Williams": 280
           },
           "bkey": "|anytime touchdown|Kyren Williams",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-26": {}
     },
     "NBA Board": {
       "2026-12-10": {
