@@ -1456,7 +1456,50 @@
           "legs_hit": 0
         }
       },
-      "2026-12-26": {}
+      "2026-12-26": {
+        "Bell Cow": {
+          "legs": [
+            "Mike Gesicki"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Mike Gesicki": 300
+          },
+          "bkey": "|anytime touchdown|Mike Gesicki",
+          "result": null,
+          "pl": null
+        },
+        "Kickoff Call": {
+          "legs": [
+            "Jonathan Taylor"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jonathan Taylor": 582
+          },
+          "bkey": "ftd|first touchdown scorer|Jonathan Taylor",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Chase Brown"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chase Brown": -130
+          },
+          "bkey": "|anytime touchdown|Chase Brown",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-12": {

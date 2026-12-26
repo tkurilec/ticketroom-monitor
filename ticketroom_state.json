@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:49:18.098589+00:00"
+    "checked_at": "2026-12-26T20:15:20.303350+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -69,18 +69,74 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:49:19.384543+00:00"
+    "checked_at": "2026-12-26T20:15:21.936573+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "42a04a7a70c2ec1d674a862d9380bf37954d3094cca9b2b5713c9b9a43341853",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Mike Gesicki"
+        ],
+        "rr": false,
+        "info": {
+          "Mike Gesicki": "Bengals vs Colts \u00b7 Sat Dec 26 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Mike Gesicki": 300
+        }
+      },
+      {
+        "name": "Kickoff Call",
+        "legs": [
+          "Jonathan Taylor"
+        ],
+        "rr": false,
+        "info": {
+          "Jonathan Taylor": "Colts vs Bengals \u00b7 Sat Dec 26 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Jonathan Taylor": 582
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Chase Brown"
+        ],
+        "rr": false,
+        "info": {
+          "Chase Brown": "Bengals vs Colts \u00b7 Sat Dec 26 \u00b7 4:30 PM ET"
+        },
+        "odds": {
+          "Chase Brown": -130
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Mike Gesicki"
+      ],
+      "Kickoff Call": [
+        "Jonathan Taylor"
+      ],
+      "The Workhorse": [
+        "Chase Brown"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Jonathan Taylor",
+      "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Mike Gesicki"
+    ],
     "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:49:19.556520+00:00"
+    "checked_at": "2026-12-26T20:15:23.641754+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
@@ -132,6 +188,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:49:19.940934+00:00"
+    "checked_at": "2026-12-26T20:15:24.421385+00:00"
   }
 }
