@@ -1,25 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-07": {
-        "Scoreline Special": {
-          "legs": [
-            "Fiorentina v Cagliari: Cagliari to score",
-            "Venezia v Sassuolo: Sassuolo under 1.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Venezia v Sassuolo: Sassuolo under 1.5 goals": -200,
-            "Fiorentina v Cagliari: Cagliari to score": -215
-          },
-          "bkey": "totals||Fiorentina v Cagliari: Cagliari to score,Venezia v Sassuolo: Sassuolo under 1.5 goals",
-          "result": "won",
-          "pl": 1.197674418604651,
-          "legs_hit": 2
-        }
-      },
       "2026-12-08": {
         "Ninety Minutes": {
           "legs": [
@@ -419,6 +400,26 @@
           "result": "won",
           "pl": 2.4399999999999995,
           "legs_hit": 1
+        }
+      },
+      "2026-12-26": {
+        "The Ninety": {
+          "legs": [
+            "Fulham v Brighton & Hove Albion: Fulham to score",
+            "Hull City v Liverpool: Hull City to score",
+            "Ipswich Town v Brentford: Ipswich Town to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Fulham v Brighton & Hove Albion: Fulham to score": -238,
+            "Ipswich Town v Brentford: Ipswich Town to score": -242,
+            "Hull City v Liverpool: Hull City to score": -194
+          },
+          "bkey": "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score",
+          "result": null,
+          "pl": null
         }
       }
     },

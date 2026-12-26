@@ -8,31 +8,48 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T00:18:17.793625+00:00"
+    "checked_at": "2026-12-26T01:27:19.675163+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
+    "hash": "435615ccd40628bba50f44e762f4af540721c37a8b70c30fb770ba9d0dd83131",
+    "confirmed": [
+      {
+        "name": "The Ninety",
+        "legs": [
+          "Fulham v Brighton & Hove Albion: Fulham to score",
+          "Hull City v Liverpool: Hull City to score",
+          "Ipswich Town v Brentford: Ipswich Town to score"
+        ],
+        "rr": false,
+        "market": "",
+        "kind": "totals",
+        "info": {
+          "Fulham v Brighton & Hove Albion: Fulham to score": "Sat Dec 26 \u00b7 10:00 AM ET",
+          "Ipswich Town v Brentford: Ipswich Town to score": "Sat Dec 26 \u00b7 10:00 AM ET",
+          "Hull City v Liverpool: Hull City to score": "Sat Dec 26 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Fulham v Brighton & Hove Albion: Fulham to score": -238,
+          "Ipswich Town v Brentford: Ipswich Town to score": -242,
+          "Hull City v Liverpool: Hull City to score": -194
+        }
+      }
+    ],
     "announced": {
-      "Shut the Gate": [
-        "Chelsea v Aston Villa: Both teams to score"
-      ],
-      "The Banker": [
-        "Joao Pedro"
+      "The Ninety": [
+        "Fulham v Brighton & Hove Albion: Fulham to score",
+        "Hull City v Liverpool: Hull City to score",
+        "Ipswich Town v Brentford: Ipswich Town to score"
       ]
     },
     "abets": [
-      "totals||Chelsea v Aston Villa: Both teams to score",
-      "|anytime goalscorer|Joao Pedro"
+      "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score"
     ],
-    "slate": "2026-12-21",
-    "hits": [
-      "a:Joao Pedro",
-      "t:Chelsea v Aston Villa: Both teams to score"
-    ],
+    "slate": "2026-12-26",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T00:18:17.968478+00:00"
+    "checked_at": "2026-12-26T01:27:21.525616+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "c37a9a57caf740136b00b09b65e0f9c5f5a690faaca28ba74050ca83aa41f824",
@@ -221,7 +238,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T00:18:18.547397+00:00"
+    "checked_at": "2026-12-26T01:27:21.825213+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -232,6 +249,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T00:18:18.683177+00:00"
+    "checked_at": "2026-12-26T01:27:21.951940+00:00"
   }
 }
