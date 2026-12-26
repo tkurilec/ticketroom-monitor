@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:15:20.303350+00:00"
+    "checked_at": "2026-12-26T20:37:18.863562+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -69,10 +69,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:15:21.936573+00:00"
+    "checked_at": "2026-12-26T20:37:20.286888+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "42a04a7a70c2ec1d674a862d9380bf37954d3094cca9b2b5713c9b9a43341853",
+    "hash": "307b1aad634a5a1e06e56c241e52eb796f62f8979f47483d4fe108f96f0ad9dd",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -101,19 +101,6 @@
         },
         "market": "first touchdown scorer",
         "kind": "ftd"
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Chase Brown"
-        ],
-        "rr": false,
-        "info": {
-          "Chase Brown": "Bengals vs Colts \u00b7 Sat Dec 26 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Chase Brown": -130
-        }
       }
     ],
     "announced": {
@@ -136,7 +123,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:15:23.641754+00:00"
+    "checked_at": "2026-12-26T20:37:20.804541+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
@@ -188,6 +175,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:15:24.421385+00:00"
+    "checked_at": "2026-12-26T20:37:21.540679+00:00"
   }
 }

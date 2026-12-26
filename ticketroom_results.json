@@ -1497,7 +1497,8 @@
           },
           "bkey": "|anytime touchdown|Chase Brown",
           "result": null,
-          "pl": null
+          "pl": null,
+          "void": true
         }
       }
     },
