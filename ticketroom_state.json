@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:06:18.245670+00:00"
+    "checked_at": "2026-12-26T18:49:18.098589+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -64,10 +64,12 @@
       "|anytime goalscorer|Alexander Isak"
     ],
     "slate": "2026-12-26",
-    "hits": [],
+    "hits": [
+      "t:Hull City v Liverpool: Hull City to score"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:06:19.430699+00:00"
+    "checked_at": "2026-12-26T18:49:19.384543+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -78,7 +80,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:06:19.564979+00:00"
+    "checked_at": "2026-12-26T18:49:19.556520+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
@@ -130,6 +132,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T18:06:21.367089+00:00"
+    "checked_at": "2026-12-26T18:49:19.940934+00:00"
   }
 }
