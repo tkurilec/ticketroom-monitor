@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:37:18.863562+00:00"
+    "checked_at": "2026-12-26T21:38:17.183131+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -69,7 +69,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:37:20.286888+00:00"
+    "checked_at": "2026-12-26T21:38:22.289187+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "307b1aad634a5a1e06e56c241e52eb796f62f8979f47483d4fe108f96f0ad9dd",
@@ -120,10 +120,12 @@
       "|anytime touchdown|Mike Gesicki"
     ],
     "slate": "2026-12-26",
-    "hits": [],
+    "hits": [
+      "a:Mike Gesicki"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:37:20.804541+00:00"
+    "checked_at": "2026-12-26T21:38:23.407022+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
@@ -175,6 +177,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T20:37:21.540679+00:00"
+    "checked_at": "2026-12-26T21:38:25.114617+00:00"
   }
 }
