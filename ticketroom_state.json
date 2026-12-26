@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T03:10:20.857231+00:00"
+    "checked_at": "2026-12-26T05:00:25.836523+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "435615ccd40628bba50f44e762f4af540721c37a8b70c30fb770ba9d0dd83131",
@@ -49,144 +49,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T03:10:21.536765+00:00"
+    "checked_at": "2026-12-26T05:00:26.310267+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "c37a9a57caf740136b00b09b65e0f9c5f5a690faaca28ba74050ca83aa41f824",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Jonah Coleman"
-        ],
-        "rr": false,
-        "info": {
-          "Jonah Coleman": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Jonah Coleman": -120
-        }
-      },
-      {
-        "name": "Early Strike",
-        "legs": [
-          "Joe Mixon"
-        ],
-        "rr": false,
-        "info": {
-          "Joe Mixon": "Seahawks vs Rams \u00b7 Fri Dec 25 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Joe Mixon": 3000
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "First Read",
-        "legs": [
-          "Courtland Sutton"
-        ],
-        "rr": false,
-        "info": {
-          "Courtland Sutton": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Courtland Sutton": 330
-        }
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Khalil Shakir"
-        ],
-        "rr": false,
-        "info": {
-          "Khalil Shakir": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Khalil Shakir": 230
-        }
-      },
-      {
-        "name": "Inside the Ten",
-        "legs": [
-          "D'Andre Swift"
-        ],
-        "rr": false,
-        "info": {
-          "D'Andre Swift": "Bears vs Packers \u00b7 Fri Dec 25 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "D'Andre Swift": 104
-        }
-      },
-      {
-        "name": "Move the Chains",
-        "legs": [
-          "Keon Coleman"
-        ],
-        "rr": false,
-        "info": {
-          "Keon Coleman": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Keon Coleman": 370
-        }
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "RJ Harvey"
-        ],
-        "rr": false,
-        "info": {
-          "RJ Harvey": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "RJ Harvey": 220
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Kyren Williams"
-        ],
-        "rr": false,
-        "info": {
-          "Kyren Williams": "Rams vs Seahawks \u00b7 Fri Dec 25 \u00b7 8:15 PM ET"
-        },
-        "odds": {
-          "Kyren Williams": 280
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Jaylen Waddle"
-        ],
-        "rr": false,
-        "info": {
-          "Jaylen Waddle": "Broncos vs Bills \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "Jaylen Waddle": 260
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "James Cook"
-        ],
-        "rr": false,
-        "info": {
-          "James Cook": "Bills vs Broncos \u00b7 Fri Dec 25 \u00b7 4:30 PM ET"
-        },
-        "odds": {
-          "James Cook": -165
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Inside the Ten": [
         "D'Andre Swift"
@@ -238,27 +105,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T03:10:22.392761+00:00"
+    "checked_at": "2026-12-26T05:00:26.613799+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "1d333b03ae92053436e011bd26b8b70a8868b8255a16f76226a5531c53163db5",
-    "confirmed": [
-      {
-        "name": "Break the Seal",
-        "legs": [
-          "Draymond Green"
-        ],
-        "rr": false,
-        "info": {
-          "Draymond Green": "Warriors vs Nuggets \u00b7 Fri Dec 25 \u00b7 10:30 PM ET"
-        },
-        "odds": {
-          "Draymond Green": 1300
-        },
-        "units": 0.6,
-        "group": "5"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Break the Seal": [
         "Draymond Green"
@@ -271,6 +122,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T03:10:24.669314+00:00"
+    "checked_at": "2026-12-26T05:00:26.748087+00:00"
   }
 }
