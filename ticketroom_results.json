@@ -420,6 +420,20 @@
           "bkey": "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score",
           "result": null,
           "pl": null
+        },
+        "Nailed On": {
+          "legs": [
+            "Alexander Isak"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Alexander Isak": -108
+          },
+          "bkey": "|anytime goalscorer|Alexander Isak",
+          "result": null,
+          "pl": null
         }
       }
     },

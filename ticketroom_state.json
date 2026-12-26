@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T11:09:14.944618+00:00"
+    "checked_at": "2026-12-26T16:44:17.499746+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "435615ccd40628bba50f44e762f4af540721c37a8b70c30fb770ba9d0dd83131",
+    "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
     "confirmed": [
+      {
+        "name": "Nailed On",
+        "legs": [
+          "Alexander Isak"
+        ],
+        "rr": false,
+        "info": {
+          "Alexander Isak": "Liverpool vs Hull City \u00b7 Sat Dec 26 \u00b7 12:30 PM ET"
+        },
+        "odds": {
+          "Alexander Isak": -108
+        },
+        "units": 2
+      },
       {
         "name": "The Ninety",
         "legs": [
@@ -40,16 +54,20 @@
         "Fulham v Brighton & Hove Albion: Fulham to score",
         "Hull City v Liverpool: Hull City to score",
         "Ipswich Town v Brentford: Ipswich Town to score"
+      ],
+      "Nailed On": [
+        "Alexander Isak"
       ]
     },
     "abets": [
-      "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score"
+      "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score",
+      "|anytime goalscorer|Alexander Isak"
     ],
     "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T11:09:15.600129+00:00"
+    "checked_at": "2026-12-26T16:44:20.586437+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,7 +78,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T11:09:15.784450+00:00"
+    "checked_at": "2026-12-26T16:44:20.746050+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -71,6 +89,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T11:09:16.412554+00:00"
+    "checked_at": "2026-12-26T16:44:21.092841+00:00"
   }
 }
