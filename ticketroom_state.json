@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T05:27:17.006704+00:00"
+    "checked_at": "2026-12-26T11:09:14.944618+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "435615ccd40628bba50f44e762f4af540721c37a8b70c30fb770ba9d0dd83131",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T05:27:17.880131+00:00"
+    "checked_at": "2026-12-26T11:09:15.600129+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,23 +60,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T05:27:18.241252+00:00"
+    "checked_at": "2026-12-26T11:09:15.784450+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Break the Seal": [
-        "Draymond Green"
-      ]
-    },
-    "abets": [
-      "|first basket|Draymond Green"
-    ],
-    "slate": "2026-12-25",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T05:27:18.372369+00:00"
+    "checked_at": "2026-12-26T11:09:16.412554+00:00"
   }
 }
