@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:15:17.445874+00:00"
+    "checked_at": "2026-12-26T00:00:27.402426+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -32,10 +32,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:15:17.687831+00:00"
+    "checked_at": "2026-12-26T00:00:27.578033+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "f522108e50abad98ad965d6a1428b38705bcfb1638bb602e4becf9126423ece3",
+    "hash": "c37a9a57caf740136b00b09b65e0f9c5f5a690faaca28ba74050ca83aa41f824",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -49,6 +49,21 @@
         "odds": {
           "Jonah Coleman": -120
         }
+      },
+      {
+        "name": "Early Strike",
+        "legs": [
+          "Joe Mixon"
+        ],
+        "rr": false,
+        "info": {
+          "Joe Mixon": "Seahawks vs Rams \u00b7 Fri Dec 25 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Joe Mixon": 3000
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
       },
       {
         "name": "First Read",
@@ -116,6 +131,19 @@
         }
       },
       {
+        "name": "Short Yardage",
+        "legs": [
+          "Kyren Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Kyren Williams": "Rams vs Seahawks \u00b7 Fri Dec 25 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Kyren Williams": 280
+        }
+      },
+      {
         "name": "The Checkdown",
         "legs": [
           "Jaylen Waddle"
@@ -166,9 +194,16 @@
       ],
       "The Workhorse": [
         "James Cook"
+      ],
+      "Early Strike": [
+        "Joe Mixon"
+      ],
+      "Short Yardage": [
+        "Kyren Williams"
       ]
     },
     "abets": [
+      "ftd|first touchdown scorer|Joe Mixon",
       "|anytime touchdown|Courtland Sutton",
       "|anytime touchdown|D'Andre Swift",
       "|anytime touchdown|James Cook",
@@ -176,6 +211,7 @@
       "|anytime touchdown|Jonah Coleman",
       "|anytime touchdown|Keon Coleman",
       "|anytime touchdown|Khalil Shakir",
+      "|anytime touchdown|Kyren Williams",
       "|anytime touchdown|RJ Harvey"
     ],
     "slate": "2026-12-25",
@@ -184,7 +220,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:15:19.108441+00:00"
+    "checked_at": "2026-12-26T00:00:29.264323+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -195,6 +231,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-25T20:15:19.349132+00:00"
+    "checked_at": "2026-12-26T00:00:29.399530+00:00"
   }
 }

@@ -1569,6 +1569,34 @@
           "bkey": "|anytime touchdown|James Cook",
           "result": null,
           "pl": null
+        },
+        "Early Strike": {
+          "legs": [
+            "Joe Mixon"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Joe Mixon": 3000
+          },
+          "bkey": "ftd|first touchdown scorer|Joe Mixon",
+          "result": null,
+          "pl": null
+        },
+        "Short Yardage": {
+          "legs": [
+            "Kyren Williams"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kyren Williams": 280
+          },
+          "bkey": "|anytime touchdown|Kyren Williams",
+          "result": null,
+          "pl": null
         }
       }
     },
