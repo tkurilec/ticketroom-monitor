@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:38:17.183131+00:00"
+    "checked_at": "2026-12-26T21:55:21.878120+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
@@ -69,7 +69,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:38:22.289187+00:00"
+    "checked_at": "2026-12-26T21:55:23.163221+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "307b1aad634a5a1e06e56c241e52eb796f62f8979f47483d4fe108f96f0ad9dd",
@@ -125,11 +125,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:38:23.407022+00:00"
+    "checked_at": "2026-12-26T21:55:23.630467+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "d21ce8ddbde0e622c559a2c240f43db7cc172c82daec2cfcb9dca72a495ee06e",
+    "hash": "9e7c63a799d9f37d24a9c589b303349438af9fe2926870137427a616553c349c",
     "confirmed": [
+      {
+        "name": "Crane Operator",
+        "legs": [
+          "Brice Sensabaugh"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Brice Sensabaugh": "Jazz vs Pacers \u00b7 Sat Dec 26 \u00b7 5:00 PM ET"
+        },
+        "odds": {
+          "Brice Sensabaugh": 162
+        }
+      },
       {
         "name": "Open Floor",
         "legs": [
@@ -167,9 +182,13 @@
       ],
       "Rim Rattler": [
         "Alex Sarr"
+      ],
+      "Crane Operator": [
+        "Brice Sensabaugh"
       ]
     },
     "abets": [
+      "downtown|over 2.5 threes|Brice Sensabaugh",
       "downtown|under 1.5 threes|Alex Sarr",
       "|first basket|Will Riley"
     ],
@@ -177,6 +196,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:38:25.114617+00:00"
+    "checked_at": "2026-12-26T21:55:26.054965+00:00"
   }
 }
