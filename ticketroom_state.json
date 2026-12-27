@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:01:15.882079+00:00"
+    "checked_at": "2026-12-27T23:20:23.188528+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:01:16.276591+00:00"
+    "checked_at": "2026-12-27T23:20:23.682785+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "efe85d5c0cf2ab6b703bd72e3000ffaa06675868bb974a86105c7eba05ca173e",
@@ -156,7 +156,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:01:17.223602+00:00"
+    "checked_at": "2026-12-27T23:20:24.297482+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "da302c7cf453ba9d6cfba2a3700e1172ac109041691c4103a6bbb29ef996145e",
@@ -302,10 +302,11 @@
     ],
     "slate": "2026-12-27",
     "hits": [
+      "dt:Bub Carrington",
       "dt:Kenrich Williams"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:01:17.608246+00:00"
+    "checked_at": "2026-12-27T23:20:25.432047+00:00"
   }
 }
