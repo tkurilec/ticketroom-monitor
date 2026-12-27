@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:45:19.657767+00:00"
+    "checked_at": "2026-12-27T19:50:24.258885+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,11 +66,24 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:45:20.431538+00:00"
+    "checked_at": "2026-12-27T19:50:24.839828+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "db1359d615a84478831e1e96ccd6df8182bfd59318263c9fb480a89bc4dcc871",
+    "hash": "64fa80af52b68420aa9cef554f9217f5401fe3ef59adb85709d7a81d10f549ff",
     "confirmed": [
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Mike Washington Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Mike Washington Jr.": "Raiders vs Titans \u00b7 Sun Dec 27 \u00b7 4:05 PM ET"
+        },
+        "odds": {
+          "Mike Washington Jr.": 220
+        }
+      },
       {
         "name": "Short Yardage",
         "legs": [
@@ -104,17 +117,21 @@
       ],
       "The Workhorse": [
         "Derrick Henry"
+      ],
+      "Goal Line Back": [
+        "Mike Washington Jr."
       ]
     },
     "abets": [
       "|anytime touchdown|Derrick Henry",
-      "|anytime touchdown|Devaughn Vele"
+      "|anytime touchdown|Devaughn Vele",
+      "|anytime touchdown|Mike Washington Jr."
     ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:45:22.161133+00:00"
+    "checked_at": "2026-12-27T19:50:26.848143+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -125,6 +142,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:45:22.329030+00:00"
+    "checked_at": "2026-12-27T19:50:27.104993+00:00"
   }
 }

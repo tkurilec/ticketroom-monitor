@@ -1425,6 +1425,20 @@
           "bkey": "|anytime touchdown|Derrick Henry",
           "result": null,
           "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Mike Washington Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Mike Washington Jr.": 220
+          },
+          "bkey": "|anytime touchdown|Mike Washington Jr.",
+          "result": null,
+          "pl": null
         }
       }
     },
