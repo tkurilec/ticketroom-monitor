@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:10:20.059979+00:00"
+    "checked_at": "2026-12-27T20:16:14.413447+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:10:20.729509+00:00"
+    "checked_at": "2026-12-27T20:16:15.122971+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "41222c0d3b8899a1cc4662bca297591c79fe3e9b9b673343c80e001d80f9564a",
@@ -167,17 +167,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:10:22.545108+00:00"
+    "checked_at": "2026-12-27T20:16:16.157914+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "cf6571eaac4cbd8122590478404e27f38efb1d3e7fac85605dd164c5d5e7e577",
+    "confirmed": [
+      {
+        "name": "Under Construction",
+        "legs": [
+          "Kenrich Williams"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Kenrich Williams": "Thunder vs Rockets \u00b7 Sun Dec 27 \u00b7 3:30 PM ET"
+        },
+        "odds": {
+          "Kenrich Williams": -106
+        }
+      }
+    ],
+    "announced": {
+      "Under Construction": [
+        "Kenrich Williams"
+      ]
+    },
+    "abets": [
+      "downtown|under 1.5 threes|Kenrich Williams"
+    ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:10:22.699301+00:00"
+    "checked_at": "2026-12-27T20:16:18.205117+00:00"
   }
 }

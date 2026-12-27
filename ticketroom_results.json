@@ -2218,7 +2218,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-27": {}
+      "2026-12-27": {
+        "Under Construction": {
+          "legs": [
+            "Kenrich Williams"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenrich Williams": -106
+          },
+          "bkey": "downtown|under 1.5 threes|Kenrich Williams",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-27",
