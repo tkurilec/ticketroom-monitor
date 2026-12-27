@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:37:16.243353+00:00"
+    "checked_at": "2026-12-27T16:45:19.657767+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,10 +66,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:37:16.996257+00:00"
+    "checked_at": "2026-12-27T16:45:20.431538+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "5947dc93baebd6dbdad5a1daf08bb05cd8e93d830dddd1fd45c10c23240f912d",
+    "hash": "db1359d615a84478831e1e96ccd6df8182bfd59318263c9fb480a89bc4dcc871",
     "confirmed": [
       {
         "name": "Short Yardage",
@@ -83,21 +83,38 @@
         "odds": {
           "Devaughn Vele": 310
         }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Derrick Henry"
+        ],
+        "rr": false,
+        "info": {
+          "Derrick Henry": "Ravens vs Browns \u00b7 Sun Dec 27 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Derrick Henry": -130
+        }
       }
     ],
     "announced": {
       "Short Yardage": [
         "Devaughn Vele"
+      ],
+      "The Workhorse": [
+        "Derrick Henry"
       ]
     },
     "abets": [
+      "|anytime touchdown|Derrick Henry",
       "|anytime touchdown|Devaughn Vele"
     ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:37:18.795719+00:00"
+    "checked_at": "2026-12-27T16:45:22.161133+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -108,6 +125,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T16:37:19.159680+00:00"
+    "checked_at": "2026-12-27T16:45:22.329030+00:00"
   }
 }
