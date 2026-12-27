@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T19:50:24.258885+00:00"
+    "checked_at": "2026-12-27T20:10:20.059979+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,11 +66,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T19:50:24.839828+00:00"
+    "checked_at": "2026-12-27T20:10:20.729509+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "64fa80af52b68420aa9cef554f9217f5401fe3ef59adb85709d7a81d10f549ff",
+    "hash": "41222c0d3b8899a1cc4662bca297591c79fe3e9b9b673343c80e001d80f9564a",
     "confirmed": [
+      {
+        "name": "First Blood",
+        "legs": [
+          "Kenneth Walker III"
+        ],
+        "rr": false,
+        "info": {
+          "Kenneth Walker III": "Chiefs vs 49ers \u00b7 Sun Dec 27 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Kenneth Walker III": 400
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
       {
         "name": "Goal Line Back",
         "legs": [
@@ -82,6 +97,19 @@
         },
         "odds": {
           "Mike Washington Jr.": 220
+        }
+      },
+      {
+        "name": "Move the Chains",
+        "legs": [
+          "Rashee Rice"
+        ],
+        "rr": false,
+        "info": {
+          "Rashee Rice": "Chiefs vs 49ers \u00b7 Sun Dec 27 \u00b7 4:25 PM ET"
+        },
+        "odds": {
+          "Rashee Rice": 310
         }
       },
       {
@@ -120,18 +148,26 @@
       ],
       "Goal Line Back": [
         "Mike Washington Jr."
+      ],
+      "First Blood": [
+        "Kenneth Walker III"
+      ],
+      "Move the Chains": [
+        "Rashee Rice"
       ]
     },
     "abets": [
+      "ftd|first touchdown scorer|Kenneth Walker III",
       "|anytime touchdown|Derrick Henry",
       "|anytime touchdown|Devaughn Vele",
-      "|anytime touchdown|Mike Washington Jr."
+      "|anytime touchdown|Mike Washington Jr.",
+      "|anytime touchdown|Rashee Rice"
     ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T19:50:26.848143+00:00"
+    "checked_at": "2026-12-27T20:10:22.545108+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -142,6 +178,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T19:50:27.104993+00:00"
+    "checked_at": "2026-12-27T20:10:22.699301+00:00"
   }
 }

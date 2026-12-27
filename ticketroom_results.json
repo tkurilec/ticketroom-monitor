@@ -1439,6 +1439,34 @@
           "bkey": "|anytime touchdown|Mike Washington Jr.",
           "result": null,
           "pl": null
+        },
+        "First Blood": {
+          "legs": [
+            "Kenneth Walker III"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Kenneth Walker III": 400
+          },
+          "bkey": "ftd|first touchdown scorer|Kenneth Walker III",
+          "result": null,
+          "pl": null
+        },
+        "Move the Chains": {
+          "legs": [
+            "Rashee Rice"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Rashee Rice": 310
+          },
+          "bkey": "|anytime touchdown|Rashee Rice",
+          "result": null,
+          "pl": null
         }
       }
     },
