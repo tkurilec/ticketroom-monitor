@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T14:08:17.353537+00:00"
+    "checked_at": "2026-12-27T15:37:14.499413+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -61,11 +61,12 @@
     ],
     "slate": "2026-12-27",
     "hits": [
-      "a:Joao Pedro"
+      "a:Joao Pedro",
+      "t:Coventry City v Chelsea: Coventry City to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T14:08:18.241091+00:00"
+    "checked_at": "2026-12-27T15:37:15.141347+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -76,7 +77,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T14:08:18.468580+00:00"
+    "checked_at": "2026-12-27T15:37:15.270338+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -87,6 +88,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T14:08:18.687237+00:00"
+    "checked_at": "2026-12-27T15:37:15.680847+00:00"
   }
 }
