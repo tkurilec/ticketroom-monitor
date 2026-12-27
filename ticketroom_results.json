@@ -1397,7 +1397,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-27": {}
+      "2026-12-27": {
+        "Short Yardage": {
+          "legs": [
+            "Devaughn Vele"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Devaughn Vele": 310
+          },
+          "bkey": "|anytime touchdown|Devaughn Vele",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-13": {
