@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:53:30.338714+00:00"
+    "checked_at": "2026-12-27T22:55:18.833647+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,10 +66,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:53:30.858121+00:00"
+    "checked_at": "2026-12-27T22:55:19.539695+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "41222c0d3b8899a1cc4662bca297591c79fe3e9b9b673343c80e001d80f9564a",
+    "hash": "efe85d5c0cf2ab6b703bd72e3000ffaa06675868bb974a86105c7eba05ca173e",
     "confirmed": [
       {
         "name": "First Blood",
@@ -85,19 +85,6 @@
         },
         "market": "first touchdown scorer",
         "kind": "ftd"
-      },
-      {
-        "name": "Goal Line Back",
-        "legs": [
-          "Mike Washington Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Mike Washington Jr.": "Raiders vs Titans \u00b7 Sun Dec 27 \u00b7 4:05 PM ET"
-        },
-        "odds": {
-          "Mike Washington Jr.": 220
-        }
       },
       {
         "name": "Move the Chains",
@@ -167,7 +154,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:53:31.698946+00:00"
+    "checked_at": "2026-12-27T22:55:20.928103+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "da302c7cf453ba9d6cfba2a3700e1172ac109041691c4103a6bbb29ef996145e",
@@ -315,6 +302,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:53:33.513202+00:00"
+    "checked_at": "2026-12-27T22:55:21.637792+00:00"
   }
 }
