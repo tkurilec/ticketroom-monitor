@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:16:14.413447+00:00"
+    "checked_at": "2026-12-27T22:40:20.888373+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:16:15.122971+00:00"
+    "checked_at": "2026-12-27T22:40:21.483106+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "41222c0d3b8899a1cc4662bca297591c79fe3e9b9b673343c80e001d80f9564a",
@@ -167,11 +167,71 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:16:16.157914+00:00"
+    "checked_at": "2026-12-27T22:40:22.476092+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "cf6571eaac4cbd8122590478404e27f38efb1d3e7fac85605dd164c5d5e7e577",
+    "hash": "94e69390ee389139daa1b839ea4ddd6ce94cda10f707703762e62290a19dc3db",
     "confirmed": [
+      {
+        "name": "First Look",
+        "legs": [
+          "Bam Adebayo"
+        ],
+        "rr": false,
+        "info": {
+          "Bam Adebayo": "Heat vs Hornets \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Bam Adebayo": 550
+        },
+        "units": 0.4,
+        "group": "6"
+      },
+      {
+        "name": "Get on the Board",
+        "legs": [
+          "Caris LeVert"
+        ],
+        "rr": false,
+        "info": {
+          "Caris LeVert": "Bucks vs Magic \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Caris LeVert": 1700
+        },
+        "units": 0.2,
+        "group": "4"
+      },
+      {
+        "name": "Set Play",
+        "legs": [
+          "Klay Thompson"
+        ],
+        "rr": false,
+        "info": {
+          "Klay Thompson": "Heat vs Hornets \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Klay Thompson": 900
+        },
+        "units": 0.2,
+        "group": "6"
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Nikola Vucevic"
+        ],
+        "rr": false,
+        "info": {
+          "Nikola Vucevic": "Magic vs Bucks \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Nikola Vucevic": 950
+        },
+        "units": 0.4,
+        "group": "4"
+      },
       {
         "name": "Under Construction",
         "legs": [
@@ -191,15 +251,31 @@
     "announced": {
       "Under Construction": [
         "Kenrich Williams"
+      ],
+      "First Look": [
+        "Bam Adebayo"
+      ],
+      "Get on the Board": [
+        "Caris LeVert"
+      ],
+      "Set Play": [
+        "Klay Thompson"
+      ],
+      "Tip-Off Call": [
+        "Nikola Vucevic"
       ]
     },
     "abets": [
-      "downtown|under 1.5 threes|Kenrich Williams"
+      "downtown|under 1.5 threes|Kenrich Williams",
+      "|first basket|Bam Adebayo",
+      "|first basket|Caris LeVert",
+      "|first basket|Klay Thompson",
+      "|first basket|Nikola Vucevic"
     ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T20:16:18.205117+00:00"
+    "checked_at": "2026-12-27T22:40:24.319720+00:00"
   }
 }

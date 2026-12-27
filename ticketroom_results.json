@@ -2232,6 +2232,62 @@
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
           "result": null,
           "pl": null
+        },
+        "First Look": {
+          "legs": [
+            "Bam Adebayo"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.4,
+          "odds": {
+            "Bam Adebayo": 550
+          },
+          "bkey": "|first basket|Bam Adebayo",
+          "result": null,
+          "pl": null
+        },
+        "Get on the Board": {
+          "legs": [
+            "Caris LeVert"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.2,
+          "odds": {
+            "Caris LeVert": 1700
+          },
+          "bkey": "|first basket|Caris LeVert",
+          "result": null,
+          "pl": null
+        },
+        "Set Play": {
+          "legs": [
+            "Klay Thompson"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.2,
+          "odds": {
+            "Klay Thompson": 900
+          },
+          "bkey": "|first basket|Klay Thompson",
+          "result": null,
+          "pl": null
+        },
+        "Tip-Off Call": {
+          "legs": [
+            "Nikola Vucevic"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.4,
+          "odds": {
+            "Nikola Vucevic": 950
+          },
+          "bkey": "|first basket|Nikola Vucevic",
+          "result": null,
+          "pl": null
         }
       }
     }
