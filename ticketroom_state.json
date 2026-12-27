@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T01:28:15.225926+00:00"
+    "checked_at": "2026-12-27T03:10:18.690038+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "39d158b1fbffd93f8cbaab4caf79904e9320717fc89a2e014870a649d1f7ba76",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T01:28:17.189145+00:00"
+    "checked_at": "2026-12-27T03:10:19.251345+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "307b1aad634a5a1e06e56c241e52eb796f62f8979f47483d4fe108f96f0ad9dd",
@@ -101,10 +101,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T01:28:17.661436+00:00"
+    "checked_at": "2026-12-27T03:10:19.835654+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "9e7c63a799d9f37d24a9c589b303349438af9fe2926870137427a616553c349c",
+    "hash": "fcc7de61464fe2f61071e578ed0f7ac8dc2944eff6d9f9147c86cc68c50befaa",
     "confirmed": [
       {
         "name": "Crane Operator",
@@ -120,6 +120,21 @@
         "odds": {
           "Brice Sensabaugh": 162
         }
+      },
+      {
+        "name": "Get on the Board",
+        "legs": [
+          "Baba Miller"
+        ],
+        "rr": false,
+        "info": {
+          "Baba Miller": "Clippers vs Grizzlies \u00b7 Sat Dec 26 \u00b7 10:30 PM ET"
+        },
+        "odds": {
+          "Baba Miller": 1100
+        },
+        "units": 0.3,
+        "group": "8"
       },
       {
         "name": "Open Floor",
@@ -150,6 +165,21 @@
         "odds": {
           "Alex Sarr": -115
         }
+      },
+      {
+        "name": "Tip-Off Call",
+        "legs": [
+          "Yanic Konan Niederhauser"
+        ],
+        "rr": false,
+        "info": {
+          "Yanic Konan Niederhauser": "Clippers vs Grizzlies \u00b7 Sat Dec 26 \u00b7 10:30 PM ET"
+        },
+        "odds": {
+          "Yanic Konan Niederhauser": 1100
+        },
+        "units": 0.3,
+        "group": "8"
       }
     ],
     "announced": {
@@ -161,17 +191,25 @@
       ],
       "Crane Operator": [
         "Brice Sensabaugh"
+      ],
+      "Get on the Board": [
+        "Baba Miller"
+      ],
+      "Tip-Off Call": [
+        "Yanic Konan Niederhauser"
       ]
     },
     "abets": [
       "downtown|over 2.5 threes|Brice Sensabaugh",
       "downtown|under 1.5 threes|Alex Sarr",
-      "|first basket|Will Riley"
+      "|first basket|Baba Miller",
+      "|first basket|Will Riley",
+      "|first basket|Yanic Konan Niederhauser"
     ],
     "slate": "2026-12-26",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T01:28:19.599911+00:00"
+    "checked_at": "2026-12-27T03:10:23.694268+00:00"
   }
 }

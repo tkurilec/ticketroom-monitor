@@ -2263,6 +2263,34 @@
           "bkey": "downtown|over 2.5 threes|Brice Sensabaugh",
           "result": null,
           "pl": null
+        },
+        "Get on the Board": {
+          "legs": [
+            "Baba Miller"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Baba Miller": 1100
+          },
+          "bkey": "|first basket|Baba Miller",
+          "result": null,
+          "pl": null
+        },
+        "Tip-Off Call": {
+          "legs": [
+            "Yanic Konan Niederhauser"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Yanic Konan Niederhauser": 1100
+          },
+          "bkey": "|first basket|Yanic Konan Niederhauser",
+          "result": null,
+          "pl": null
         }
       }
     }
