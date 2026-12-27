@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:55:18.833647+00:00"
+    "checked_at": "2026-12-27T22:59:15.438169+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:55:19.539695+00:00"
+    "checked_at": "2026-12-27T22:59:16.276685+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "efe85d5c0cf2ab6b703bd72e3000ffaa06675868bb974a86105c7eba05ca173e",
@@ -154,7 +154,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:55:20.928103+00:00"
+    "checked_at": "2026-12-27T22:59:17.624438+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "da302c7cf453ba9d6cfba2a3700e1172ac109041691c4103a6bbb29ef996145e",
@@ -299,9 +299,11 @@
       "|first basket|Nikola Vucevic"
     ],
     "slate": "2026-12-27",
-    "hits": [],
+    "hits": [
+      "dt:Kenrich Williams"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:55:21.637792+00:00"
+    "checked_at": "2026-12-27T22:59:18.429091+00:00"
   }
 }
