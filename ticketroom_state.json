@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:10:19.879076+00:00"
+    "checked_at": "2026-12-27T11:07:17.475648+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "39d158b1fbffd93f8cbaab4caf79904e9320717fc89a2e014870a649d1f7ba76",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:10:20.273645+00:00"
+    "checked_at": "2026-12-27T11:07:17.985958+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,39 +56,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:10:20.730600+00:00"
+    "checked_at": "2026-12-27T11:07:18.116427+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Open Floor": [
-        "Will Riley"
-      ],
-      "Rim Rattler": [
-        "Alex Sarr"
-      ],
-      "Crane Operator": [
-        "Brice Sensabaugh"
-      ],
-      "Get on the Board": [
-        "Baba Miller"
-      ],
-      "Tip-Off Call": [
-        "Yanic Konan Niederhauser"
-      ]
-    },
-    "abets": [
-      "downtown|over 2.5 threes|Brice Sensabaugh",
-      "downtown|under 1.5 threes|Alex Sarr",
-      "|first basket|Baba Miller",
-      "|first basket|Will Riley",
-      "|first basket|Yanic Konan Niederhauser"
-    ],
-    "slate": "2026-12-26",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:10:21.420277+00:00"
+    "checked_at": "2026-12-27T11:07:18.444904+00:00"
   }
 }
