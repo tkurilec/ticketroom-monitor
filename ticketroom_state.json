@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T13:15:19.082974+00:00"
+    "checked_at": "2026-12-27T14:08:17.353537+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -60,10 +60,12 @@
       "|anytime goalscorer|Joao Pedro"
     ],
     "slate": "2026-12-27",
-    "hits": [],
+    "hits": [
+      "a:Joao Pedro"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T13:15:20.989542+00:00"
+    "checked_at": "2026-12-27T14:08:18.241091+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -74,7 +76,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T13:15:21.150434+00:00"
+    "checked_at": "2026-12-27T14:08:18.468580+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -85,6 +87,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T13:15:21.306952+00:00"
+    "checked_at": "2026-12-27T14:08:18.687237+00:00"
   }
 }
