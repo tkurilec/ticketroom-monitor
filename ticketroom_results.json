@@ -424,113 +424,6 @@
       }
     },
     "NFL Board": {
-      "2026-11-30": {
-        "Bell Cow": {
-          "legs": [
-            "Chuba Hubbard"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chuba Hubbard": 102
-          },
-          "bkey": "|anytime touchdown|Chuba Hubbard",
-          "result": "won",
-          "pl": 1.02,
-          "legs_hit": 1
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Xavier Legette"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Xavier Legette": 1800
-          },
-          "bkey": "|anytime touchdown|Xavier Legette",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Plant the Flag": {
-          "legs": [
-            "Bucky Irving"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bucky Irving": 425
-          },
-          "bkey": "ftd|first touchdown scorer|Bucky Irving",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Ja'Tavion Sanders"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Ja'Tavion Sanders": 4000
-          },
-          "bkey": "|anytime touchdown|Ja'Tavion Sanders",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Short Yardage": {
-          "legs": [
-            "Kameron Johnson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kameron Johnson": 2800
-          },
-          "bkey": "|anytime touchdown|Kameron Johnson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Checkdown": {
-          "legs": [
-            "Bauer Sharp"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bauer Sharp": 2400
-          },
-          "bkey": "|anytime touchdown|Bauer Sharp",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Bucky Irving"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Bucky Irving": -132
-          },
-          "bkey": "|anytime touchdown|Bucky Irving",
-          "result": "won",
-          "pl": 0.7575757575757576,
-          "legs_hit": 1
-        }
-      },
       "2026-12-03": {
         "Bell Cow": {
           "legs": [
@@ -1454,8 +1347,9 @@
             "Mike Gesicki": 300
           },
           "bkey": "|anytime touchdown|Mike Gesicki",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.0,
+          "legs_hit": 1
         },
         "Kickoff Call": {
           "legs": [
@@ -1468,8 +1362,9 @@
             "Jonathan Taylor": 582
           },
           "bkey": "ftd|first touchdown scorer|Jonathan Taylor",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -1482,11 +1377,13 @@
             "Chase Brown": -130
           },
           "bkey": "|anytime touchdown|Chase Brown",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-27": {}
     },
     "NBA Board": {
       "2026-12-12": {

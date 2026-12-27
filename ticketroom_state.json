@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:00:26.501268+00:00"
+    "checked_at": "2026-12-27T05:10:19.879076+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "39d158b1fbffd93f8cbaab4caf79904e9320717fc89a2e014870a649d1f7ba76",
@@ -45,34 +45,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:00:26.833480+00:00"
+    "checked_at": "2026-12-27T05:10:20.273645+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Mike Gesicki"
-      ],
-      "Kickoff Call": [
-        "Jonathan Taylor"
-      ],
-      "The Workhorse": [
-        "Chase Brown"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Jonathan Taylor",
-      "|anytime touchdown|Chase Brown",
-      "|anytime touchdown|Mike Gesicki"
-    ],
-    "slate": "2026-12-26",
-    "hits": [
-      "a:Mike Gesicki"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-27",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:00:26.980318+00:00"
+    "checked_at": "2026-12-27T05:10:20.730600+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -105,6 +89,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T05:00:27.495399+00:00"
+    "checked_at": "2026-12-27T05:10:21.420277+00:00"
   }
 }
