@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T11:07:17.475648+00:00"
+    "checked_at": "2026-12-27T13:15:19.082974+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "39d158b1fbffd93f8cbaab4caf79904e9320717fc89a2e014870a649d1f7ba76",
+    "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
     "confirmed": [
+      {
+        "name": "Both Barrels",
+        "legs": [
+          "Joao Pedro"
+        ],
+        "rr": false,
+        "info": {
+          "Joao Pedro": "Chelsea vs Coventry City \u00b7 Sun Dec 27 \u00b7 9:00 AM ET"
+        },
+        "odds": {
+          "Joao Pedro": -100
+        },
+        "units": 2
+      },
       {
         "name": "Scoreline Special",
         "legs": [
@@ -36,16 +50,20 @@
       "Scoreline Special": [
         "Coventry City v Chelsea: Coventry City to score",
         "Manchester United v Nottingham Forest: Both teams to score"
+      ],
+      "Both Barrels": [
+        "Joao Pedro"
       ]
     },
     "abets": [
-      "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score"
+      "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score",
+      "|anytime goalscorer|Joao Pedro"
     ],
     "slate": "2026-12-27",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T11:07:17.985958+00:00"
+    "checked_at": "2026-12-27T13:15:20.989542+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -56,7 +74,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T11:07:18.116427+00:00"
+    "checked_at": "2026-12-27T13:15:21.150434+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -67,6 +85,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T11:07:18.444904+00:00"
+    "checked_at": "2026-12-27T13:15:21.306952+00:00"
   }
 }

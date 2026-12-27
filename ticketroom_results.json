@@ -420,6 +420,20 @@
           "bkey": "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score",
           "result": null,
           "pl": null
+        },
+        "Both Barrels": {
+          "legs": [
+            "Joao Pedro"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 2,
+          "odds": {
+            "Joao Pedro": -100
+          },
+          "bkey": "|anytime goalscorer|Joao Pedro",
+          "result": null,
+          "pl": null
         }
       }
     },
