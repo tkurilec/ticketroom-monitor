@@ -1,40 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-08": {
-        "Ninety Minutes": {
-          "legs": [
-            "Aston Villa v Paris Saint-Germain: Both teams to score",
-            "Manchester United v RB Leipzig: Manchester United over 1.5 goals"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Aston Villa v Paris Saint-Germain: Both teams to score": -203,
-            "Manchester United v RB Leipzig: Manchester United over 1.5 goals": -200
-          },
-          "bkey": "totals||Aston Villa v Paris Saint-Germain: Both teams to score,Manchester United v RB Leipzig: Manchester United over 1.5 goals",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 1
-        },
-        "Big Game Player": {
-          "legs": [
-            "Raphinha"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Raphinha": -122
-          },
-          "bkey": "|anytime goalscorer|Raphinha",
-          "result": "won",
-          "pl": 1.639344262295082,
-          "legs_hit": 1
-        }
-      },
       "2026-12-09": {
         "The Score Sheet": {
           "legs": [
@@ -418,8 +384,9 @@
             "Hull City v Liverpool: Hull City to score": -194
           },
           "bkey": "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 1
         },
         "Nailed On": {
           "legs": [
@@ -432,6 +399,25 @@
             "Alexander Isak": -108
           },
           "bkey": "|anytime goalscorer|Alexander Isak",
+          "result": "lost",
+          "pl": -2,
+          "legs_hit": 0
+        }
+      },
+      "2026-12-27": {
+        "Scoreline Special": {
+          "legs": [
+            "Coventry City v Chelsea: Coventry City to score",
+            "Manchester United v Nottingham Forest: Both teams to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Coventry City v Chelsea: Coventry City to score": -252,
+            "Manchester United v Nottingham Forest: Both teams to score": -184
+          },
+          "bkey": "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score",
           "result": null,
           "pl": null
         }

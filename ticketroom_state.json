@@ -8,68 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:55:21.878120+00:00"
+    "checked_at": "2026-12-27T01:28:15.225926+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "041254729b50bcfb26e3932ea905fcbc1c49c23fd90e183af212e65d31903906",
+    "hash": "39d158b1fbffd93f8cbaab4caf79904e9320717fc89a2e014870a649d1f7ba76",
     "confirmed": [
       {
-        "name": "Nailed On",
+        "name": "Scoreline Special",
         "legs": [
-          "Alexander Isak"
-        ],
-        "rr": false,
-        "info": {
-          "Alexander Isak": "Liverpool vs Hull City \u00b7 Sat Dec 26 \u00b7 12:30 PM ET"
-        },
-        "odds": {
-          "Alexander Isak": -108
-        },
-        "units": 2
-      },
-      {
-        "name": "The Ninety",
-        "legs": [
-          "Fulham v Brighton & Hove Albion: Fulham to score",
-          "Hull City v Liverpool: Hull City to score",
-          "Ipswich Town v Brentford: Ipswich Town to score"
+          "Coventry City v Chelsea: Coventry City to score",
+          "Manchester United v Nottingham Forest: Both teams to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Fulham v Brighton & Hove Albion: Fulham to score": "Sat Dec 26 \u00b7 10:00 AM ET",
-          "Ipswich Town v Brentford: Ipswich Town to score": "Sat Dec 26 \u00b7 10:00 AM ET",
-          "Hull City v Liverpool: Hull City to score": "Sat Dec 26 \u00b7 12:30 PM ET"
+          "Coventry City v Chelsea: Coventry City to score": "Sun Dec 27 \u00b7 9:00 AM ET",
+          "Manchester United v Nottingham Forest: Both teams to score": "Sun Dec 27 \u00b7 11:30 AM ET"
         },
         "odds": {
-          "Fulham v Brighton & Hove Albion: Fulham to score": -238,
-          "Ipswich Town v Brentford: Ipswich Town to score": -242,
-          "Hull City v Liverpool: Hull City to score": -194
+          "Coventry City v Chelsea: Coventry City to score": -252,
+          "Manchester United v Nottingham Forest: Both teams to score": -184
         }
       }
     ],
     "announced": {
-      "The Ninety": [
-        "Fulham v Brighton & Hove Albion: Fulham to score",
-        "Hull City v Liverpool: Hull City to score",
-        "Ipswich Town v Brentford: Ipswich Town to score"
-      ],
-      "Nailed On": [
-        "Alexander Isak"
+      "Scoreline Special": [
+        "Coventry City v Chelsea: Coventry City to score",
+        "Manchester United v Nottingham Forest: Both teams to score"
       ]
     },
     "abets": [
-      "totals||Fulham v Brighton & Hove Albion: Fulham to score,Hull City v Liverpool: Hull City to score,Ipswich Town v Brentford: Ipswich Town to score",
-      "|anytime goalscorer|Alexander Isak"
+      "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score"
     ],
-    "slate": "2026-12-26",
-    "hits": [
-      "t:Hull City v Liverpool: Hull City to score"
-    ],
+    "slate": "2026-12-27",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:55:23.163221+00:00"
+    "checked_at": "2026-12-27T01:28:17.189145+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "307b1aad634a5a1e06e56c241e52eb796f62f8979f47483d4fe108f96f0ad9dd",
@@ -125,7 +101,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:55:23.630467+00:00"
+    "checked_at": "2026-12-27T01:28:17.661436+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "9e7c63a799d9f37d24a9c589b303349438af9fe2926870137427a616553c349c",
@@ -196,6 +172,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-26T21:55:26.054965+00:00"
+    "checked_at": "2026-12-27T01:28:19.599911+00:00"
   }
 }
