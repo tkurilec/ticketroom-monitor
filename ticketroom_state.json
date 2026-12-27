@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:44:17.029146+00:00"
+    "checked_at": "2026-12-27T22:53:30.338714+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:44:17.531486+00:00"
+    "checked_at": "2026-12-27T22:53:30.858121+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "41222c0d3b8899a1cc4662bca297591c79fe3e9b9b673343c80e001d80f9564a",
@@ -167,10 +167,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:44:18.219111+00:00"
+    "checked_at": "2026-12-27T22:53:31.698946+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e4a7f2796eaff4bf92b9f2fe764bf096981e89a6e6dc445372d433a14d8cfe6a",
+    "hash": "da302c7cf453ba9d6cfba2a3700e1172ac109041691c4103a6bbb29ef996145e",
     "confirmed": [
       {
         "name": "First Look",
@@ -201,6 +201,21 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "Raise the Roof",
+        "legs": [
+          "Bub Carrington"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Bub Carrington": "Wizards vs Cavaliers \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
+        },
+        "odds": {
+          "Bub Carrington": 154
+        }
       },
       {
         "name": "Set Play",
@@ -281,10 +296,14 @@
       ],
       "Site Foreman": [
         "Bam Adebayo"
+      ],
+      "Raise the Roof": [
+        "Bub Carrington"
       ]
     },
     "abets": [
       "downtown|over 1.5 threes|Bam Adebayo",
+      "downtown|over 1.5 threes|Bub Carrington",
       "downtown|under 1.5 threes|Kenrich Williams",
       "|first basket|Anthony Davis",
       "|first basket|Bam Adebayo",
@@ -296,6 +315,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T22:44:19.939846+00:00"
+    "checked_at": "2026-12-27T22:53:33.513202+00:00"
   }
 }
