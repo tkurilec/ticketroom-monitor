@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:20:23.188528+00:00"
+    "checked_at": "2026-12-28T00:05:18.456332+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,11 +66,24 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:20:23.682785+00:00"
+    "checked_at": "2026-12-28T00:05:18.991053+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "efe85d5c0cf2ab6b703bd72e3000ffaa06675868bb974a86105c7eba05ca173e",
+    "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
     "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Jakobi Meyers"
+        ],
+        "rr": false,
+        "info": {
+          "Jakobi Meyers": "Jaguars vs Cowboys \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Jakobi Meyers": 170
+        }
+      },
       {
         "name": "First Blood",
         "legs": [
@@ -87,6 +100,19 @@
         "kind": "ftd"
       },
       {
+        "name": "First Read",
+        "legs": [
+          "Ryan Flournoy"
+        ],
+        "rr": false,
+        "info": {
+          "Ryan Flournoy": "Cowboys vs Jaguars \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Ryan Flournoy": 340
+        }
+      },
+      {
         "name": "Move the Chains",
         "legs": [
           "Rashee Rice"
@@ -100,6 +126,19 @@
         }
       },
       {
+        "name": "Red Zone Target",
+        "legs": [
+          "J.K. Dobbins"
+        ],
+        "rr": false,
+        "info": {
+          "J.K. Dobbins": "Jaguars vs Cowboys \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "J.K. Dobbins": 270
+        }
+      },
+      {
         "name": "Short Yardage",
         "legs": [
           "Devaughn Vele"
@@ -110,6 +149,19 @@
         },
         "odds": {
           "Devaughn Vele": 310
+        }
+      },
+      {
+        "name": "The Checkdown",
+        "legs": [
+          "Javonte Williams"
+        ],
+        "rr": false,
+        "info": {
+          "Javonte Williams": "Cowboys vs Jaguars \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
+        },
+        "odds": {
+          "Javonte Williams": -175
         }
       },
       {
@@ -141,14 +193,30 @@
       ],
       "Move the Chains": [
         "Rashee Rice"
+      ],
+      "Bell Cow": [
+        "Jakobi Meyers"
+      ],
+      "First Read": [
+        "Ryan Flournoy"
+      ],
+      "Red Zone Target": [
+        "J.K. Dobbins"
+      ],
+      "The Checkdown": [
+        "Javonte Williams"
       ]
     },
     "abets": [
       "ftd|first touchdown scorer|Kenneth Walker III",
       "|anytime touchdown|Derrick Henry",
       "|anytime touchdown|Devaughn Vele",
+      "|anytime touchdown|J.K. Dobbins",
+      "|anytime touchdown|Jakobi Meyers",
+      "|anytime touchdown|Javonte Williams",
       "|anytime touchdown|Mike Washington Jr.",
-      "|anytime touchdown|Rashee Rice"
+      "|anytime touchdown|Rashee Rice",
+      "|anytime touchdown|Ryan Flournoy"
     ],
     "slate": "2026-12-27",
     "hits": [
@@ -156,7 +224,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:20:24.297482+00:00"
+    "checked_at": "2026-12-28T00:05:21.394042+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "da302c7cf453ba9d6cfba2a3700e1172ac109041691c4103a6bbb29ef996145e",
@@ -307,6 +375,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-27T23:20:25.432047+00:00"
+    "checked_at": "2026-12-28T00:05:22.770759+00:00"
   }
 }

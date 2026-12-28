@@ -1468,6 +1468,62 @@
           "bkey": "|anytime touchdown|Rashee Rice",
           "result": null,
           "pl": null
+        },
+        "Bell Cow": {
+          "legs": [
+            "Jakobi Meyers"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jakobi Meyers": 170
+          },
+          "bkey": "|anytime touchdown|Jakobi Meyers",
+          "result": null,
+          "pl": null
+        },
+        "First Read": {
+          "legs": [
+            "Ryan Flournoy"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ryan Flournoy": 340
+          },
+          "bkey": "|anytime touchdown|Ryan Flournoy",
+          "result": null,
+          "pl": null
+        },
+        "Red Zone Target": {
+          "legs": [
+            "J.K. Dobbins"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "J.K. Dobbins": 270
+          },
+          "bkey": "|anytime touchdown|J.K. Dobbins",
+          "result": null,
+          "pl": null
+        },
+        "The Checkdown": {
+          "legs": [
+            "Javonte Williams"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Javonte Williams": -175
+          },
+          "bkey": "|anytime touchdown|Javonte Williams",
+          "result": null,
+          "pl": null
         }
       }
     },
