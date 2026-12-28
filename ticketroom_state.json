@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T11:08:33.477902+00:00"
+    "checked_at": "2026-12-28T23:56:27.053592+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -33,18 +33,38 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T11:08:33.663140+00:00"
+    "checked_at": "2026-12-28T23:56:27.224097+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "3f20c0cad6ebe663e26f5fffa3d45a575aa10fb01dbc8b4b65bb87bc9de0b8a3",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Tyrone Tracy Jr."
+        ],
+        "rr": false,
+        "info": {
+          "Tyrone Tracy Jr.": "Giants vs Lions \u00b7 Mon Dec 28 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Tyrone Tracy Jr.": 375
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Tyrone Tracy Jr."
+      ]
+    },
+    "abets": [
+      "|anytime touchdown|Tyrone Tracy Jr."
+    ],
     "slate": "2026-12-28",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T11:08:33.806219+00:00"
+    "checked_at": "2026-12-28T23:56:28.956447+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -55,6 +75,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T11:08:34.169368+00:00"
+    "checked_at": "2026-12-28T23:56:29.172332+00:00"
   }
 }

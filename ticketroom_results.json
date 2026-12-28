@@ -1475,7 +1475,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-28": {}
+      "2026-12-28": {
+        "Bell Cow": {
+          "legs": [
+            "Tyrone Tracy Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Tyrone Tracy Jr.": 375
+          },
+          "bkey": "|anytime touchdown|Tyrone Tracy Jr.",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-14": {
