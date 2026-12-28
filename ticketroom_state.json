@@ -8,44 +8,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:52:14.390423+00:00"
+    "checked_at": "2026-12-28T05:00:27.097563+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
-    "confirmed": [
-      {
-        "name": "Both Barrels",
-        "legs": [
-          "Joao Pedro"
-        ],
-        "rr": false,
-        "info": {
-          "Joao Pedro": "Chelsea vs Coventry City \u00b7 Sun Dec 27 \u00b7 9:00 AM ET"
-        },
-        "odds": {
-          "Joao Pedro": -100
-        },
-        "units": 2
-      },
-      {
-        "name": "Scoreline Special",
-        "legs": [
-          "Coventry City v Chelsea: Coventry City to score",
-          "Manchester United v Nottingham Forest: Both teams to score"
-        ],
-        "rr": false,
-        "market": "",
-        "kind": "totals",
-        "info": {
-          "Coventry City v Chelsea: Coventry City to score": "Sun Dec 27 \u00b7 9:00 AM ET",
-          "Manchester United v Nottingham Forest: Both teams to score": "Sun Dec 27 \u00b7 11:30 AM ET"
-        },
-        "odds": {
-          "Coventry City v Chelsea: Coventry City to score": -252,
-          "Manchester United v Nottingham Forest: Both teams to score": -184
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Scoreline Special": [
         "Coventry City v Chelsea: Coventry City to score",
@@ -66,118 +33,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:52:15.037434+00:00"
+    "checked_at": "2026-12-28T05:00:27.320696+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
-    "confirmed": [
-      {
-        "name": "Bell Cow",
-        "legs": [
-          "Jakobi Meyers"
-        ],
-        "rr": false,
-        "info": {
-          "Jakobi Meyers": "Jaguars vs Cowboys \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Jakobi Meyers": 170
-        }
-      },
-      {
-        "name": "First Blood",
-        "legs": [
-          "Kenneth Walker III"
-        ],
-        "rr": false,
-        "info": {
-          "Kenneth Walker III": "Chiefs vs 49ers \u00b7 Sun Dec 27 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Kenneth Walker III": 400
-        },
-        "market": "first touchdown scorer",
-        "kind": "ftd"
-      },
-      {
-        "name": "First Read",
-        "legs": [
-          "Ryan Flournoy"
-        ],
-        "rr": false,
-        "info": {
-          "Ryan Flournoy": "Cowboys vs Jaguars \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Ryan Flournoy": 340
-        }
-      },
-      {
-        "name": "Move the Chains",
-        "legs": [
-          "Rashee Rice"
-        ],
-        "rr": false,
-        "info": {
-          "Rashee Rice": "Chiefs vs 49ers \u00b7 Sun Dec 27 \u00b7 4:25 PM ET"
-        },
-        "odds": {
-          "Rashee Rice": 310
-        }
-      },
-      {
-        "name": "Red Zone Target",
-        "legs": [
-          "J.K. Dobbins"
-        ],
-        "rr": false,
-        "info": {
-          "J.K. Dobbins": "Jaguars vs Cowboys \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "J.K. Dobbins": 270
-        }
-      },
-      {
-        "name": "Short Yardage",
-        "legs": [
-          "Devaughn Vele"
-        ],
-        "rr": false,
-        "info": {
-          "Devaughn Vele": "Saints vs Cardinals \u00b7 Sun Dec 27 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Devaughn Vele": 310
-        }
-      },
-      {
-        "name": "The Checkdown",
-        "legs": [
-          "Javonte Williams"
-        ],
-        "rr": false,
-        "info": {
-          "Javonte Williams": "Cowboys vs Jaguars \u00b7 Sun Dec 27 \u00b7 8:20 PM ET"
-        },
-        "odds": {
-          "Javonte Williams": -175
-        }
-      },
-      {
-        "name": "The Workhorse",
-        "legs": [
-          "Derrick Henry"
-        ],
-        "rr": false,
-        "info": {
-          "Derrick Henry": "Ravens vs Browns \u00b7 Sun Dec 27 \u00b7 1:00 PM ET"
-        },
-        "odds": {
-          "Derrick Henry": -130
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Short Yardage": [
         "Devaughn Vele"
@@ -225,162 +85,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:52:16.198286+00:00"
+    "checked_at": "2026-12-28T05:00:27.490010+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "9e6c9241d7bd9c6a8a68d43ed323e6d170011953b3cb0d60e76b925e461248df",
-    "confirmed": [
-      {
-        "name": "Final Inspection",
-        "legs": [
-          "Max Strus"
-        ],
-        "rr": false,
-        "market": "over 2.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Max Strus": 176
-        }
-      },
-      {
-        "name": "First Look",
-        "legs": [
-          "Bam Adebayo"
-        ],
-        "rr": false,
-        "info": {
-          "Bam Adebayo": "Heat vs Hornets \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Bam Adebayo": 550
-        },
-        "units": 0.4,
-        "group": "6"
-      },
-      {
-        "name": "Get on the Board",
-        "legs": [
-          "Nikola Vucevic"
-        ],
-        "rr": false,
-        "info": {
-          "Nikola Vucevic": "Magic vs Bucks \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Nikola Vucevic": 950
-        },
-        "units": 0.6,
-        "group": "4"
-      },
-      {
-        "name": "Out of the Huddle",
-        "legs": [
-          "Brook Lopez"
-        ],
-        "rr": false,
-        "info": {
-          "Brook Lopez": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Brook Lopez": 850
-        },
-        "units": 0.3,
-        "group": "12"
-      },
-      {
-        "name": "Raise the Roof",
-        "legs": [
-          "Bub Carrington"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Bub Carrington": "Wizards vs Cavaliers \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Bub Carrington": 154
-        }
-      },
-      {
-        "name": "Set Play",
-        "legs": [
-          "Klay Thompson"
-        ],
-        "rr": false,
-        "info": {
-          "Klay Thompson": "Heat vs Hornets \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Klay Thompson": 900
-        },
-        "units": 0.2,
-        "group": "6"
-      },
-      {
-        "name": "Site Foreman",
-        "legs": [
-          "Bam Adebayo"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Bam Adebayo": "Heat vs Hornets \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Bam Adebayo": 220
-        }
-      },
-      {
-        "name": "Tip-Off Call",
-        "legs": [
-          "Anthony Davis"
-        ],
-        "rr": false,
-        "info": {
-          "Anthony Davis": "Wizards vs Cavaliers \u00b7 Sun Dec 27 \u00b7 6:00 PM ET"
-        },
-        "odds": {
-          "Anthony Davis": 700
-        },
-        "units": 0.6,
-        "group": "3"
-      },
-      {
-        "name": "Top of the Key",
-        "legs": [
-          "Max Strus"
-        ],
-        "rr": false,
-        "info": {
-          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Max Strus": 1000
-        },
-        "units": 0.6,
-        "group": "12"
-      },
-      {
-        "name": "Under Construction",
-        "legs": [
-          "Kenrich Williams"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Kenrich Williams": "Thunder vs Rockets \u00b7 Sun Dec 27 \u00b7 3:30 PM ET"
-        },
-        "odds": {
-          "Kenrich Williams": -106
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Under Construction": [
         "Kenrich Williams"
@@ -436,6 +145,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:52:17.455488+00:00"
+    "checked_at": "2026-12-28T05:00:28.733065+00:00"
   }
 }

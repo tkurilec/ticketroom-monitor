@@ -1439,7 +1439,7 @@
           "bkey": "|anytime touchdown|Mike Washington Jr.",
           "result": null,
           "pl": null,
-          "void": true
+          "void": false
         },
         "First Blood": {
           "legs": [
