@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:14:30.076499+00:00"
+    "checked_at": "2026-12-28T01:36:19.467614+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:14:30.617323+00:00"
+    "checked_at": "2026-12-28T01:36:19.950512+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
@@ -224,10 +224,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:14:31.340553+00:00"
+    "checked_at": "2026-12-28T01:36:20.903371+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "dbac6d7795f237e4defc0c353136a9ba81abf152effcf24a44561fd8a9c5db04",
+    "hash": "898113561250115d06e5a3e271ca1c8e1f093583f85f07042a96bff8a131445c",
     "confirmed": [
       {
         "name": "First Look",
@@ -260,18 +260,18 @@
         "group": "4"
       },
       {
-        "name": "Off the Tip",
+        "name": "Out of the Huddle",
         "legs": [
-          "Max Strus"
+          "Brook Lopez"
         ],
         "rr": false,
         "info": {
-          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+          "Brook Lopez": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
         },
         "odds": {
-          "Max Strus": 1000
+          "Brook Lopez": 850
         },
-        "units": 0.6,
+        "units": 0.3,
         "group": "12"
       },
       {
@@ -337,16 +337,16 @@
       {
         "name": "Top of the Key",
         "legs": [
-          "Brook Lopez"
+          "Max Strus"
         ],
         "rr": false,
         "info": {
-          "Brook Lopez": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
         },
         "odds": {
-          "Brook Lopez": 850
+          "Max Strus": 1000
         },
-        "units": 0.3,
+        "units": 0.6,
         "group": "12"
       },
       {
@@ -388,7 +388,7 @@
         "Bub Carrington"
       ],
       "Top of the Key": [
-        "Brook Lopez"
+        "Max Strus"
       ],
       "Out of the Huddle": [
         "Brook Lopez"
@@ -416,6 +416,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:14:32.906699+00:00"
+    "checked_at": "2026-12-28T01:36:22.602355+00:00"
   }
 }
