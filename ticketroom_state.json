@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:37:28.344736+00:00"
+    "checked_at": "2026-12-28T00:54:17.437664+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:37:28.834590+00:00"
+    "checked_at": "2026-12-28T00:54:17.871096+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
@@ -224,10 +224,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:37:29.726285+00:00"
+    "checked_at": "2026-12-28T00:54:18.638994+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "d45667e3a23dc5436e9673a90b84887d29b1f4112f6f99404eafdc712dce2d20",
+    "hash": "898113561250115d06e5a3e271ca1c8e1f093583f85f07042a96bff8a131445c",
     "confirmed": [
       {
         "name": "First Look",
@@ -262,16 +262,16 @@
       {
         "name": "Out of the Huddle",
         "legs": [
-          "Max Strus"
+          "Brook Lopez"
         ],
         "rr": false,
         "info": {
-          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+          "Brook Lopez": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
         },
         "odds": {
-          "Max Strus": 1000
+          "Brook Lopez": 850
         },
-        "units": 0.6,
+        "units": 0.3,
         "group": "12"
       },
       {
@@ -335,6 +335,21 @@
         "group": "3"
       },
       {
+        "name": "Top of the Key",
+        "legs": [
+          "Max Strus"
+        ],
+        "rr": false,
+        "info": {
+          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Max Strus": 1000
+        },
+        "units": 0.6,
+        "group": "12"
+      },
+      {
         "name": "Under Construction",
         "legs": [
           "Kenrich Williams"
@@ -376,7 +391,7 @@
         "Max Strus"
       ],
       "Out of the Huddle": [
-        "Max Strus"
+        "Brook Lopez"
       ]
     },
     "abets": [
@@ -385,6 +400,7 @@
       "downtown|under 1.5 threes|Kenrich Williams",
       "|first basket|Anthony Davis",
       "|first basket|Bam Adebayo",
+      "|first basket|Brook Lopez",
       "|first basket|Caris LeVert",
       "|first basket|Klay Thompson",
       "|first basket|Max Strus",
@@ -397,6 +413,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:37:31.091083+00:00"
+    "checked_at": "2026-12-28T00:54:21.656088+00:00"
   }
 }
