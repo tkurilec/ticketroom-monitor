@@ -1476,68 +1476,6 @@
       "2026-12-28": {}
     },
     "NBA Board": {
-      "2026-12-13": {
-        "Two Points": {
-          "legs": [
-            "Ron Harper Jr."
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Ron Harper Jr.": 1000
-          },
-          "bkey": "|first basket|Ron Harper Jr.",
-          "result": "won",
-          "pl": 6.0,
-          "legs_hit": 1
-        },
-        "The Starter": {
-          "legs": [
-            "Aday Mara"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Aday Mara": 900
-          },
-          "bkey": "|first basket|Aday Mara",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "New Construction": {
-          "legs": [
-            "Zach LaVine"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Zach LaVine": 164
-          },
-          "bkey": "downtown|over 2.5 threes|Zach LaVine",
-          "result": "won",
-          "pl": 1.6399999999999997,
-          "legs_hit": 1
-        },
-        "Opening Set": {
-          "legs": [
-            "Zach LaVine"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Zach LaVine": 1200
-          },
-          "bkey": "|first basket|Zach LaVine",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-12-14": {
         "Final Inspection": {
           "legs": [
@@ -2235,8 +2173,9 @@
             "Kenrich Williams": -106
           },
           "bkey": "downtown|under 1.5 threes|Kenrich Williams",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.9433962264150944,
+          "legs_hit": 1
         },
         "First Look": {
           "legs": [
@@ -2249,8 +2188,9 @@
             "Bam Adebayo": 550
           },
           "bkey": "|first basket|Bam Adebayo",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         },
         "Get on the Board": {
           "legs": [
@@ -2263,8 +2203,9 @@
             "Caris LeVert": 1700
           },
           "bkey": "|first basket|Caris LeVert",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Set Play": {
           "legs": [
@@ -2277,8 +2218,9 @@
             "Klay Thompson": 900
           },
           "bkey": "|first basket|Klay Thompson",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.2,
+          "legs_hit": 0
         },
         "Tip-Off Call": {
           "legs": [
@@ -2291,8 +2233,9 @@
             "Nikola Vucevic": 950
           },
           "bkey": "|first basket|Nikola Vucevic",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.4,
+          "legs_hit": 0
         },
         "Site Foreman": {
           "legs": [
@@ -2305,8 +2248,9 @@
             "Bam Adebayo": 220
           },
           "bkey": "downtown|over 1.5 threes|Bam Adebayo",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Raise the Roof": {
           "legs": [
@@ -2319,8 +2263,9 @@
             "Bub Carrington": 154
           },
           "bkey": "downtown|over 1.5 threes|Bub Carrington",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.54,
+          "legs_hit": 1
         },
         "Top of the Key": {
           "legs": [
@@ -2333,8 +2278,9 @@
             "Max Strus": 1000
           },
           "bkey": "|first basket|Max Strus",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Out of the Huddle": {
           "legs": [
@@ -2347,8 +2293,9 @@
             "Brook Lopez": 850
           },
           "bkey": "|first basket|Brook Lopez",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Final Inspection": {
           "legs": [
@@ -2361,10 +2308,12 @@
             "Max Strus": 176
           },
           "bkey": "downtown|over 2.5 threes|Max Strus",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-28": {}
     }
   },
   "recap_sent": "2026-12-27",

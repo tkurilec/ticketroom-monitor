@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:27:27.591005+00:00"
+    "checked_at": "2026-12-28T11:08:33.477902+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -33,7 +33,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:27:27.746107+00:00"
+    "checked_at": "2026-12-28T11:08:33.663140+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -44,66 +44,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:27:28.166789+00:00"
+    "checked_at": "2026-12-28T11:08:33.806219+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Under Construction": [
-        "Kenrich Williams"
-      ],
-      "First Look": [
-        "Bam Adebayo"
-      ],
-      "Get on the Board": [
-        "Nikola Vucevic"
-      ],
-      "Set Play": [
-        "Klay Thompson"
-      ],
-      "Tip-Off Call": [
-        "Anthony Davis"
-      ],
-      "Site Foreman": [
-        "Bam Adebayo"
-      ],
-      "Raise the Roof": [
-        "Bub Carrington"
-      ],
-      "Top of the Key": [
-        "Max Strus"
-      ],
-      "Out of the Huddle": [
-        "Brook Lopez"
-      ],
-      "Off the Tip": [
-        "Max Strus"
-      ],
-      "Final Inspection": [
-        "Max Strus"
-      ]
-    },
-    "abets": [
-      "downtown|over 1.5 threes|Bam Adebayo",
-      "downtown|over 1.5 threes|Bub Carrington",
-      "downtown|over 2.5 threes|Max Strus",
-      "downtown|under 1.5 threes|Kenrich Williams",
-      "|first basket|Anthony Davis",
-      "|first basket|Bam Adebayo",
-      "|first basket|Brook Lopez",
-      "|first basket|Caris LeVert",
-      "|first basket|Klay Thompson",
-      "|first basket|Max Strus",
-      "|first basket|Nikola Vucevic"
-    ],
-    "slate": "2026-12-27",
-    "hits": [
-      "dt:Bub Carrington",
-      "dt:Kenrich Williams"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-28",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:27:29.143804+00:00"
+    "checked_at": "2026-12-28T11:08:34.169368+00:00"
   }
 }
