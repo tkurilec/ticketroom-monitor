@@ -438,68 +438,6 @@
       }
     },
     "NFL Board": {
-      "2026-12-03": {
-        "Bell Cow": {
-          "legs": [
-            "Kyren Williams"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kyren Williams": 153
-          },
-          "bkey": "|anytime touchdown|Kyren Williams",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First to Paydirt": {
-          "legs": [
-            "Kenneth Walker III"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kenneth Walker III": 475
-          },
-          "bkey": "ftd|first touchdown scorer|Kenneth Walker III",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Emmett Johnson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Emmett Johnson": 260
-          },
-          "bkey": "|anytime touchdown|Emmett Johnson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Kenneth Walker III"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Kenneth Walker III": -115
-          },
-          "bkey": "|anytime touchdown|Kenneth Walker III",
-          "result": "won",
-          "pl": 0.8695652173913042,
-          "legs_hit": 1
-        }
-      },
       "2026-12-06": {
         "Bell Cow": {
           "legs": [
@@ -1409,8 +1347,9 @@
             "Devaughn Vele": 310
           },
           "bkey": "|anytime touchdown|Devaughn Vele",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Workhorse": {
           "legs": [
@@ -1423,8 +1362,9 @@
             "Derrick Henry": -130
           },
           "bkey": "|anytime touchdown|Derrick Henry",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Goal Line Back": {
           "legs": [
@@ -1437,9 +1377,10 @@
             "Mike Washington Jr.": 220
           },
           "bkey": "|anytime touchdown|Mike Washington Jr.",
-          "result": null,
-          "pl": null,
-          "void": false
+          "result": "lost",
+          "pl": -1.0,
+          "void": false,
+          "legs_hit": 0
         },
         "First Blood": {
           "legs": [
@@ -1452,8 +1393,9 @@
             "Kenneth Walker III": 400
           },
           "bkey": "ftd|first touchdown scorer|Kenneth Walker III",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Move the Chains": {
           "legs": [
@@ -1466,8 +1408,9 @@
             "Rashee Rice": 310
           },
           "bkey": "|anytime touchdown|Rashee Rice",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 3.0999999999999996,
+          "legs_hit": 1
         },
         "Bell Cow": {
           "legs": [
@@ -1480,8 +1423,9 @@
             "Jakobi Meyers": 170
           },
           "bkey": "|anytime touchdown|Jakobi Meyers",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.7000000000000002,
+          "legs_hit": 1
         },
         "First Read": {
           "legs": [
@@ -1494,8 +1438,9 @@
             "Ryan Flournoy": 340
           },
           "bkey": "|anytime touchdown|Ryan Flournoy",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Red Zone Target": {
           "legs": [
@@ -1508,8 +1453,9 @@
             "J.K. Dobbins": 270
           },
           "bkey": "|anytime touchdown|J.K. Dobbins",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Checkdown": {
           "legs": [
@@ -1522,10 +1468,12 @@
             "Javonte Williams": -175
           },
           "bkey": "|anytime touchdown|Javonte Williams",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-28": {}
     },
     "NBA Board": {
       "2026-12-13": {

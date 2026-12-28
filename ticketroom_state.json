@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:00:27.097563+00:00"
+    "checked_at": "2026-12-28T05:27:27.591005+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -33,59 +33,18 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:00:27.320696+00:00"
+    "checked_at": "2026-12-28T05:27:27.746107+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Short Yardage": [
-        "Devaughn Vele"
-      ],
-      "The Workhorse": [
-        "Derrick Henry"
-      ],
-      "Goal Line Back": [
-        "Mike Washington Jr."
-      ],
-      "First Blood": [
-        "Kenneth Walker III"
-      ],
-      "Move the Chains": [
-        "Rashee Rice"
-      ],
-      "Bell Cow": [
-        "Jakobi Meyers"
-      ],
-      "First Read": [
-        "Ryan Flournoy"
-      ],
-      "Red Zone Target": [
-        "J.K. Dobbins"
-      ],
-      "The Checkdown": [
-        "Javonte Williams"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Kenneth Walker III",
-      "|anytime touchdown|Derrick Henry",
-      "|anytime touchdown|Devaughn Vele",
-      "|anytime touchdown|J.K. Dobbins",
-      "|anytime touchdown|Jakobi Meyers",
-      "|anytime touchdown|Javonte Williams",
-      "|anytime touchdown|Mike Washington Jr.",
-      "|anytime touchdown|Rashee Rice",
-      "|anytime touchdown|Ryan Flournoy"
-    ],
-    "slate": "2026-12-27",
-    "hits": [
-      "a:Jakobi Meyers",
-      "a:Rashee Rice"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-28",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:00:27.490010+00:00"
+    "checked_at": "2026-12-28T05:27:28.166789+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -145,6 +104,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T05:00:28.733065+00:00"
+    "checked_at": "2026-12-28T05:27:29.143804+00:00"
   }
 }
