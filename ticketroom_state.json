@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:24:15.586783+00:00"
+    "checked_at": "2026-12-28T00:37:28.344736+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:24:16.730582+00:00"
+    "checked_at": "2026-12-28T00:37:28.834590+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
@@ -224,10 +224,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:24:17.546830+00:00"
+    "checked_at": "2026-12-28T00:37:29.726285+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "ee483563cc10e447d61e4a796815263d361eff87dedb83f4aab5467fb60278fc",
+    "hash": "d45667e3a23dc5436e9673a90b84887d29b1f4112f6f99404eafdc712dce2d20",
     "confirmed": [
       {
         "name": "First Look",
@@ -258,6 +258,21 @@
         },
         "units": 0.6,
         "group": "4"
+      },
+      {
+        "name": "Out of the Huddle",
+        "legs": [
+          "Max Strus"
+        ],
+        "rr": false,
+        "info": {
+          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Max Strus": 1000
+        },
+        "units": 0.6,
+        "group": "12"
       },
       {
         "name": "Raise the Roof",
@@ -320,21 +335,6 @@
         "group": "3"
       },
       {
-        "name": "Top of the Key",
-        "legs": [
-          "Max Strus"
-        ],
-        "rr": false,
-        "info": {
-          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
-        },
-        "odds": {
-          "Max Strus": 1000
-        },
-        "units": 0.6,
-        "group": "12"
-      },
-      {
         "name": "Under Construction",
         "legs": [
           "Kenrich Williams"
@@ -374,6 +374,9 @@
       ],
       "Top of the Key": [
         "Max Strus"
+      ],
+      "Out of the Huddle": [
+        "Max Strus"
       ]
     },
     "abets": [
@@ -394,6 +397,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T00:24:19.961716+00:00"
+    "checked_at": "2026-12-28T00:37:31.091083+00:00"
   }
 }
