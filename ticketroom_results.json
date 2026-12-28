@@ -2373,6 +2373,20 @@
           "bkey": "downtown|over 1.5 threes|Bub Carrington",
           "result": null,
           "pl": null
+        },
+        "Top of the Key": {
+          "legs": [
+            "Max Strus"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Max Strus": 1000
+          },
+          "bkey": "|first basket|Max Strus",
+          "result": null,
+          "pl": null
         }
       }
     }
