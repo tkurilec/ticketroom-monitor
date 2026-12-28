@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:45:32.383032+00:00"
+    "checked_at": "2026-12-28T01:52:14.390423+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:45:32.845976+00:00"
+    "checked_at": "2026-12-28T01:52:15.037434+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
@@ -220,11 +220,12 @@
     ],
     "slate": "2026-12-27",
     "hits": [
+      "a:Jakobi Meyers",
       "a:Rashee Rice"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:45:33.593595+00:00"
+    "checked_at": "2026-12-28T01:52:16.198286+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "9e6c9241d7bd9c6a8a68d43ed323e6d170011953b3cb0d60e76b925e461248df",
@@ -435,6 +436,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:45:36.959942+00:00"
+    "checked_at": "2026-12-28T01:52:17.455488+00:00"
   }
 }
