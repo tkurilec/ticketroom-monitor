@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:36:19.467614+00:00"
+    "checked_at": "2026-12-28T01:45:32.383032+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2abb7d6217b8af851c151136b3c9b60f8a119a792bf82877b7a36ff73b6483dc",
@@ -66,7 +66,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:36:19.950512+00:00"
+    "checked_at": "2026-12-28T01:45:32.845976+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "15292f7acef829bfc22c328ec6123fc8f31066f0a78a8091b396e5d481de3648",
@@ -224,11 +224,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:36:20.903371+00:00"
+    "checked_at": "2026-12-28T01:45:33.593595+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "898113561250115d06e5a3e271ca1c8e1f093583f85f07042a96bff8a131445c",
+    "hash": "9e6c9241d7bd9c6a8a68d43ed323e6d170011953b3cb0d60e76b925e461248df",
     "confirmed": [
+      {
+        "name": "Final Inspection",
+        "legs": [
+          "Max Strus"
+        ],
+        "rr": false,
+        "market": "over 2.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Max Strus": "Clippers vs 76ers \u00b7 Sun Dec 27 \u00b7 9:00 PM ET"
+        },
+        "odds": {
+          "Max Strus": 176
+        }
+      },
       {
         "name": "First Look",
         "legs": [
@@ -395,11 +410,15 @@
       ],
       "Off the Tip": [
         "Max Strus"
+      ],
+      "Final Inspection": [
+        "Max Strus"
       ]
     },
     "abets": [
       "downtown|over 1.5 threes|Bam Adebayo",
       "downtown|over 1.5 threes|Bub Carrington",
+      "downtown|over 2.5 threes|Max Strus",
       "downtown|under 1.5 threes|Kenrich Williams",
       "|first basket|Anthony Davis",
       "|first basket|Bam Adebayo",
@@ -416,6 +435,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T01:36:22.602355+00:00"
+    "checked_at": "2026-12-28T01:45:36.959942+00:00"
   }
 }
