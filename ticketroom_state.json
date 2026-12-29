@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T23:56:27.053592+00:00"
+    "checked_at": "2026-12-29T00:00:28.776870+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -33,10 +33,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T23:56:27.224097+00:00"
+    "checked_at": "2026-12-29T00:00:29.025833+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "3f20c0cad6ebe663e26f5fffa3d45a575aa10fb01dbc8b4b65bb87bc9de0b8a3",
+    "hash": "d02e56aa852462020fad3c96504ea4d0580bbcc63fbb3aea335c8962918e363c",
     "confirmed": [
       {
         "name": "Bell Cow",
@@ -50,21 +50,40 @@
         "odds": {
           "Tyrone Tracy Jr.": 375
         }
+      },
+      {
+        "name": "Break the Seal",
+        "legs": [
+          "Jahmyr Gibbs"
+        ],
+        "rr": false,
+        "info": {
+          "Jahmyr Gibbs": "Lions vs Giants \u00b7 Mon Dec 28 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Jahmyr Gibbs": 242
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
       }
     ],
     "announced": {
       "Bell Cow": [
         "Tyrone Tracy Jr."
+      ],
+      "Break the Seal": [
+        "Jahmyr Gibbs"
       ]
     },
     "abets": [
+      "ftd|first touchdown scorer|Jahmyr Gibbs",
       "|anytime touchdown|Tyrone Tracy Jr."
     ],
     "slate": "2026-12-28",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T23:56:28.956447+00:00"
+    "checked_at": "2026-12-29T00:00:31.054263+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -75,6 +94,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-28T23:56:29.172332+00:00"
+    "checked_at": "2026-12-29T00:00:31.302171+00:00"
   }
 }

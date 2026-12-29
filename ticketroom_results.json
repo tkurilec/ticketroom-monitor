@@ -1489,6 +1489,20 @@
           "bkey": "|anytime touchdown|Tyrone Tracy Jr.",
           "result": null,
           "pl": null
+        },
+        "Break the Seal": {
+          "legs": [
+            "Jahmyr Gibbs"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Jahmyr Gibbs": 242
+          },
+          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
+          "result": null,
+          "pl": null
         }
       }
     },
