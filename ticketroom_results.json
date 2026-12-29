@@ -2328,7 +2328,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-28": {}
+      "2026-12-28": {
+        "Get on the Board": {
+          "legs": [
+            "Charles Bassey"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Charles Bassey": 750
+          },
+          "bkey": "|first basket|Charles Bassey",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-28",
