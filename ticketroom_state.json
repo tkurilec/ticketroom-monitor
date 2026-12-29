@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T05:00:28.686666+00:00"
+    "checked_at": "2026-12-29T11:07:19.446429+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c1dc3023f788c7c09ebe283f0077cfb84b92dd5610383fd17671e6e2e407ea67",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T05:00:29.260633+00:00"
+    "checked_at": "2026-12-29T11:07:19.878020+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -68,27 +68,17 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T05:00:29.523272+00:00"
+    "checked_at": "2026-12-29T11:07:20.052643+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Get on the Board": [
-        "Charles Bassey"
-      ],
-      "Cornerstone": [
-        "Nikola Jokic"
-      ]
-    },
-    "abets": [
-      "downtown|under 1.5 threes|Nikola Jokic",
-      "|first basket|Charles Bassey"
-    ],
-    "slate": "2026-12-28",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T05:00:30.007559+00:00"
+    "checked_at": "2026-12-29T11:07:20.398258+00:00"
   }
 }

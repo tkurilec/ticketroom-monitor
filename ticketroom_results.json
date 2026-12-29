@@ -1491,98 +1491,6 @@
       }
     },
     "NBA Board": {
-      "2026-12-14": {
-        "Final Inspection": {
-          "legs": [
-            "Jamison Battle"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jamison Battle": 168
-          },
-          "bkey": "downtown|over 2.5 threes|Jamison Battle",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Starter": {
-          "legs": [
-            "Jamison Battle"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Jamison Battle": 1100
-          },
-          "bkey": "|first basket|Jamison Battle",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Opening Set": {
-          "legs": [
-            "Draymond Green"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Draymond Green": 1200
-          },
-          "bkey": "|first basket|Draymond Green",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Master Builder": {
-          "legs": [
-            "Caleb Martin"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Caleb Martin": 215
-          },
-          "bkey": "downtown|over 1.5 threes|Caleb Martin",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Jump Ball": {
-          "legs": [
-            "Karl-Anthony Towns"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Karl-Anthony Towns": 800
-          },
-          "bkey": "|first basket|Karl-Anthony Towns",
-          "result": "won",
-          "pl": 4.8,
-          "legs_hit": 1
-        },
-        "Center Circle": {
-          "legs": [
-            "Onyeka Okongwu"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Onyeka Okongwu": 900
-          },
-          "bkey": "|first basket|Onyeka Okongwu",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-12-15": {
         "Front Rim": {
           "legs": [
@@ -2340,8 +2248,9 @@
             "Charles Bassey": 750
           },
           "bkey": "|first basket|Charles Bassey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Cornerstone": {
           "legs": [
@@ -2354,10 +2263,12 @@
             "Nikola Jokic": -130
           },
           "bkey": "downtown|under 1.5 threes|Nikola Jokic",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-29": {}
     }
   },
   "recap_sent": "2026-12-28",
