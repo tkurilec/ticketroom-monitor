@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T01:40:43.725649+00:00"
+    "checked_at": "2026-12-29T02:03:18.041590+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c1dc3023f788c7c09ebe283f0077cfb84b92dd5610383fd17671e6e2e407ea67",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T01:40:44.056374+00:00"
+    "checked_at": "2026-12-29T02:03:18.644684+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "d02e56aa852462020fad3c96504ea4d0580bbcc63fbb3aea335c8962918e363c",
@@ -92,10 +92,12 @@
       "|anytime touchdown|Tyrone Tracy Jr."
     ],
     "slate": "2026-12-28",
-    "hits": [],
+    "hits": [
+      "ftd:Jahmyr Gibbs"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T01:40:44.339323+00:00"
+    "checked_at": "2026-12-29T02:03:19.396347+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "f5ff3626d8466896f5d24da16ed7f5da834e4a8f9afc054869cec86baeceb782",
@@ -128,6 +130,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T01:40:46.478530+00:00"
+    "checked_at": "2026-12-29T02:03:20.066724+00:00"
   }
 }
