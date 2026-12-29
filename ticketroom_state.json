@@ -8,32 +8,44 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T00:00:28.776870+00:00"
+    "checked_at": "2026-12-29T01:29:14.358578+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
+    "hash": "c1dc3023f788c7c09ebe283f0077cfb84b92dd5610383fd17671e6e2e407ea67",
+    "confirmed": [
+      {
+        "name": "The Totals Board",
+        "legs": [
+          "Everton v Manchester City: Everton to score",
+          "Hull City v Leeds United: Hull City to score"
+        ],
+        "rr": false,
+        "market": "",
+        "kind": "totals",
+        "info": {
+          "Everton v Manchester City: Everton to score": "Tue Dec 29 \u00b7 3:15 PM ET",
+          "Hull City v Leeds United: Hull City to score": "Tue Dec 29 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Everton v Manchester City: Everton to score": -226,
+          "Hull City v Leeds United: Hull City to score": -176
+        }
+      }
+    ],
     "announced": {
-      "Scoreline Special": [
-        "Coventry City v Chelsea: Coventry City to score",
-        "Manchester United v Nottingham Forest: Both teams to score"
-      ],
-      "Both Barrels": [
-        "Joao Pedro"
+      "The Totals Board": [
+        "Everton v Manchester City: Everton to score",
+        "Hull City v Leeds United: Hull City to score"
       ]
     },
     "abets": [
-      "totals||Coventry City v Chelsea: Coventry City to score,Manchester United v Nottingham Forest: Both teams to score",
-      "|anytime goalscorer|Joao Pedro"
+      "totals||Everton v Manchester City: Everton to score,Hull City v Leeds United: Hull City to score"
     ],
-    "slate": "2026-12-27",
-    "hits": [
-      "a:Joao Pedro",
-      "t:Coventry City v Chelsea: Coventry City to score"
-    ],
+    "slate": "2026-12-29",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T00:00:29.025833+00:00"
+    "checked_at": "2026-12-29T01:29:16.416882+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "d02e56aa852462020fad3c96504ea4d0580bbcc63fbb3aea335c8962918e363c",
@@ -83,7 +95,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T00:00:31.054263+00:00"
+    "checked_at": "2026-12-29T01:29:16.863508+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -94,6 +106,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T00:00:31.302171+00:00"
+    "checked_at": "2026-12-29T01:29:17.209858+00:00"
   }
 }
