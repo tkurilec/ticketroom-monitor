@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T11:07:19.446429+00:00"
+    "checked_at": "2026-12-29T19:24:15.215102+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c1dc3023f788c7c09ebe283f0077cfb84b92dd5610383fd17671e6e2e407ea67",
+    "hash": "a1896ef3a989282221e62f66a30ed766bbb23d3cb29d0e084420a981ffc3ee10",
     "confirmed": [
+      {
+        "name": "The Talisman",
+        "legs": [
+          "Erling Haaland"
+        ],
+        "rr": false,
+        "info": {
+          "Erling Haaland": "Manchester City vs Everton \u00b7 Tue Dec 29 \u00b7 3:15 PM ET"
+        },
+        "odds": {
+          "Erling Haaland": -160
+        },
+        "units": 2
+      },
       {
         "name": "The Totals Board",
         "legs": [
@@ -36,16 +50,20 @@
       "The Totals Board": [
         "Everton v Manchester City: Everton to score",
         "Hull City v Leeds United: Hull City to score"
+      ],
+      "The Talisman": [
+        "Erling Haaland"
       ]
     },
     "abets": [
-      "totals||Everton v Manchester City: Everton to score,Hull City v Leeds United: Hull City to score"
+      "totals||Everton v Manchester City: Everton to score,Hull City v Leeds United: Hull City to score",
+      "|anytime goalscorer|Erling Haaland"
     ],
     "slate": "2026-12-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T11:07:19.878020+00:00"
+    "checked_at": "2026-12-29T19:24:17.686913+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -68,7 +86,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T11:07:20.052643+00:00"
+    "checked_at": "2026-12-29T19:24:17.898661+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -79,6 +97,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T11:07:20.398258+00:00"
+    "checked_at": "2026-12-29T19:24:18.285378+00:00"
   }
 }
