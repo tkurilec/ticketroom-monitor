@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T02:03:18.041590+00:00"
+    "checked_at": "2026-12-29T03:16:18.975064+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c1dc3023f788c7c09ebe283f0077cfb84b92dd5610383fd17671e6e2e407ea67",
@@ -45,7 +45,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T02:03:18.644684+00:00"
+    "checked_at": "2026-12-29T03:16:19.786668+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "d02e56aa852462020fad3c96504ea4d0580bbcc63fbb3aea335c8962918e363c",
@@ -97,11 +97,26 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T02:03:19.396347+00:00"
+    "checked_at": "2026-12-29T03:16:20.451939+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "f5ff3626d8466896f5d24da16ed7f5da834e4a8f9afc054869cec86baeceb782",
+    "hash": "9c011354ff1745eaa5748a2d15b613193cb4541d13bd4323d9e0d794c1db468a",
     "confirmed": [
+      {
+        "name": "Cornerstone",
+        "legs": [
+          "Nikola Jokic"
+        ],
+        "rr": false,
+        "market": "under 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Nikola Jokic": "Nuggets vs Timberwolves \u00b7 Mon Dec 28 \u00b7 10:30 PM ET"
+        },
+        "odds": {
+          "Nikola Jokic": -130
+        }
+      },
       {
         "name": "Get on the Board",
         "legs": [
@@ -121,15 +136,19 @@
     "announced": {
       "Get on the Board": [
         "Charles Bassey"
+      ],
+      "Cornerstone": [
+        "Nikola Jokic"
       ]
     },
     "abets": [
+      "downtown|under 1.5 threes|Nikola Jokic",
       "|first basket|Charles Bassey"
     ],
     "slate": "2026-12-28",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T02:03:20.066724+00:00"
+    "checked_at": "2026-12-29T03:16:23.420113+00:00"
   }
 }
