@@ -1471,8 +1471,9 @@
             "Tyrone Tracy Jr.": 375
           },
           "bkey": "|anytime touchdown|Tyrone Tracy Jr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Break the Seal": {
           "legs": [
@@ -1485,8 +1486,9 @@
             "Jahmyr Gibbs": 242
           },
           "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.42,
+          "legs_hit": 1
         }
       }
     },
@@ -2271,7 +2273,7 @@
       "2026-12-29": {}
     }
   },
-  "recap_sent": "2026-12-28",
+  "recap_sent": "2026-12-29",
   "daily": {
     "Soccer Board": {
       "2026-11-02": {
@@ -2779,6 +2781,13 @@
         "v": 0,
         "pl": -2.2,
         "unk": 0
+      },
+      "2026-12-28": {
+        "w": 1,
+        "l": 1,
+        "v": 0,
+        "pl": 1.42,
+        "unk": 0
       }
     },
     "NBA Board": {
@@ -3207,6 +3216,13 @@
         "l": 8,
         "v": 0,
         "pl": -1.62,
+        "unk": 0
+      },
+      "2026-12-28": {
+        "w": 0,
+        "l": 2,
+        "v": 0,
+        "pl": -1.6,
         "unk": 0
       }
     }
