@@ -1,23 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-10": {
-        "Main Man": {
-          "legs": [
-            "Patrik Schick"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Patrik Schick": -150
-          },
-          "bkey": "|anytime goalscorer|Patrik Schick",
-          "result": "won",
-          "pl": 1.333333333333333,
-          "legs_hit": 1
-        }
-      },
       "2026-12-11": {
         "Final Tally": {
           "legs": [
@@ -418,8 +401,9 @@
             "Hull City v Leeds United: Hull City to score": -176
           },
           "bkey": "totals||Everton v Manchester City: Everton to score,Hull City v Leeds United: Hull City to score",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "The Talisman": {
           "legs": [
@@ -432,6 +416,27 @@
             "Erling Haaland": -160
           },
           "bkey": "|anytime goalscorer|Erling Haaland",
+          "result": "lost",
+          "pl": -2,
+          "legs_hit": 0
+        }
+      },
+      "2026-12-30": {
+        "The Totals Board": {
+          "legs": [
+            "Ipswich Town v Chelsea: Ipswich Town to score",
+            "Manchester United v Sunderland: Sunderland to score",
+            "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Ipswich Town v Chelsea: Ipswich Town to score": -226,
+            "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals": -230,
+            "Manchester United v Sunderland: Sunderland to score": -200
+          },
+          "bkey": "totals||Ipswich Town v Chelsea: Ipswich Town to score,Manchester United v Sunderland: Sunderland to score,Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals",
           "result": null,
           "pl": null
         }
