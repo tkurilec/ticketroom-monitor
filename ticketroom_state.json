@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T00:47:15.587681+00:00"
+    "checked_at": "2026-12-30T00:57:15.381147+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a1896ef3a989282221e62f66a30ed766bbb23d3cb29d0e084420a981ffc3ee10",
@@ -63,7 +63,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T00:47:16.053468+00:00"
+    "checked_at": "2026-12-30T00:57:16.099345+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -86,10 +86,10 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T00:47:16.203215+00:00"
+    "checked_at": "2026-12-30T00:57:16.270275+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "b9c6b7f90098cac3dd71beb6fecbda3bd9c942250653479ffe47a165602ae7d1",
+    "hash": "dd6a309948f3a2c5042b396c1894999c96e2817d7f0fa9e99a0bac1e744e0b4b",
     "confirmed": [
       {
         "name": "First Look",
@@ -120,6 +120,21 @@
         },
         "units": 0.3,
         "group": "6"
+      },
+      {
+        "name": "Steel Beam",
+        "legs": [
+          "Nate Ament"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Nate Ament": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Nate Ament": 215
+        }
       }
     ],
     "announced": {
@@ -128,9 +143,13 @@
       ],
       "Set Play": [
         "AJ Green"
+      ],
+      "Steel Beam": [
+        "Nate Ament"
       ]
     },
     "abets": [
+      "downtown|over 1.5 threes|Nate Ament",
       "|first basket|AJ Green",
       "|first basket|Nate Ament"
     ],
@@ -138,6 +157,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T00:47:17.969803+00:00"
+    "checked_at": "2026-12-30T00:57:18.278254+00:00"
   }
 }
