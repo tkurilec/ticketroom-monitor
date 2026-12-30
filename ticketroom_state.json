@@ -8,11 +8,24 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:18:20.289255+00:00"
+    "checked_at": "2026-12-30T18:46:18.073462+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "2bd07c81275e3936ff67776c2af3c5717b4e8a411b786a2c3118ad35114b9283",
+    "hash": "b6ba0c9a1a06c30ea28355b313f85f0cbbce24aa314362bfa41515cdb54c9568",
     "confirmed": [
+      {
+        "name": "The Poacher",
+        "legs": [
+          "Igor Thiago Nascimento Rodrigues"
+        ],
+        "rr": false,
+        "info": {
+          "Igor Thiago Nascimento Rodrigues": "Brentford vs Coventry City \u00b7 Wed Dec 30 \u00b7 2:30 PM ET"
+        },
+        "odds": {
+          "Igor Thiago Nascimento Rodrigues": 110
+        }
+      },
       {
         "name": "The Totals Board",
         "legs": [
@@ -40,16 +53,20 @@
         "Ipswich Town v Chelsea: Ipswich Town to score",
         "Manchester United v Sunderland: Sunderland to score",
         "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals"
+      ],
+      "The Poacher": [
+        "Igor Thiago Nascimento Rodrigues"
       ]
     },
     "abets": [
-      "totals||Ipswich Town v Chelsea: Ipswich Town to score,Manchester United v Sunderland: Sunderland to score,Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals"
+      "totals||Ipswich Town v Chelsea: Ipswich Town to score,Manchester United v Sunderland: Sunderland to score,Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals",
+      "|anytime goalscorer|Igor Thiago Nascimento Rodrigues"
     ],
     "slate": "2026-12-30",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:18:20.973131+00:00"
+    "checked_at": "2026-12-30T18:46:20.063593+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -60,7 +77,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:18:21.400126+00:00"
+    "checked_at": "2026-12-30T18:46:20.208277+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -71,6 +88,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:18:21.536245+00:00"
+    "checked_at": "2026-12-30T18:46:20.561814+00:00"
   }
 }
