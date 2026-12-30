@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T19:24:15.215102+00:00"
+    "checked_at": "2026-12-30T00:47:15.587681+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "a1896ef3a989282221e62f66a30ed766bbb23d3cb29d0e084420a981ffc3ee10",
@@ -63,7 +63,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T19:24:17.686913+00:00"
+    "checked_at": "2026-12-30T00:47:16.053468+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -86,17 +86,58 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T19:24:17.898661+00:00"
+    "checked_at": "2026-12-30T00:47:16.203215+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "b9c6b7f90098cac3dd71beb6fecbda3bd9c942250653479ffe47a165602ae7d1",
+    "confirmed": [
+      {
+        "name": "First Look",
+        "legs": [
+          "Nate Ament"
+        ],
+        "rr": false,
+        "info": {
+          "Nate Ament": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Nate Ament": 1200
+        },
+        "units": 0.3,
+        "group": "6"
+      },
+      {
+        "name": "Set Play",
+        "legs": [
+          "AJ Green"
+        ],
+        "rr": false,
+        "info": {
+          "AJ Green": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "AJ Green": 1200
+        },
+        "units": 0.3,
+        "group": "6"
+      }
+    ],
+    "announced": {
+      "First Look": [
+        "Nate Ament"
+      ],
+      "Set Play": [
+        "AJ Green"
+      ]
+    },
+    "abets": [
+      "|first basket|AJ Green",
+      "|first basket|Nate Ament"
+    ],
     "slate": "2026-12-29",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-29T19:24:18.285378+00:00"
+    "checked_at": "2026-12-30T00:47:17.969803+00:00"
   }
 }
