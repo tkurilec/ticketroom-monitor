@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T02:29:16.210727+00:00"
+    "checked_at": "2026-12-30T05:00:26.436488+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2bd07c81275e3936ff67776c2af3c5717b4e8a411b786a2c3118ad35114b9283",
@@ -49,7 +49,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T02:29:16.660982+00:00"
+    "checked_at": "2026-12-30T05:00:27.187378+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -72,57 +72,11 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T02:29:16.861760+00:00"
+    "checked_at": "2026-12-30T05:00:27.343101+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "dd6a309948f3a2c5042b396c1894999c96e2817d7f0fa9e99a0bac1e744e0b4b",
-    "confirmed": [
-      {
-        "name": "First Look",
-        "legs": [
-          "Nate Ament"
-        ],
-        "rr": false,
-        "info": {
-          "Nate Ament": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Nate Ament": 1200
-        },
-        "units": 0.3,
-        "group": "6"
-      },
-      {
-        "name": "Set Play",
-        "legs": [
-          "AJ Green"
-        ],
-        "rr": false,
-        "info": {
-          "AJ Green": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "AJ Green": 1200
-        },
-        "units": 0.3,
-        "group": "6"
-      },
-      {
-        "name": "Steel Beam",
-        "legs": [
-          "Nate Ament"
-        ],
-        "rr": false,
-        "market": "over 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Nate Ament": "Bucks vs Thunder \u00b7 Tue Dec 29 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Nate Ament": 215
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "First Look": [
         "Nate Ament"
@@ -145,6 +99,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T02:29:18.393108+00:00"
+    "checked_at": "2026-12-30T05:00:28.724447+00:00"
   }
 }
