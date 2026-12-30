@@ -1512,23 +1512,6 @@
       }
     },
     "NBA Board": {
-      "2026-12-15": {
-        "Front Rim": {
-          "legs": [
-            "Nikola Jokic"
-          ],
-          "kind": "downtown",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Nikola Jokic": 104
-          },
-          "bkey": "downtown|under 1.5 threes|Nikola Jokic",
-          "result": "won",
-          "pl": 1.04,
-          "legs_hit": 1
-        }
-      },
       "2026-12-16": {
         "Center Circle": {
           "legs": [
@@ -2301,8 +2284,9 @@
             "Nate Ament": 1200
           },
           "bkey": "|first basket|Nate Ament",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Set Play": {
           "legs": [
@@ -2315,8 +2299,9 @@
             "AJ Green": 1200
           },
           "bkey": "|first basket|AJ Green",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "Steel Beam": {
           "legs": [
@@ -2329,10 +2314,12 @@
             "Nate Ament": 215
           },
           "bkey": "downtown|over 1.5 threes|Nate Ament",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 2.15,
+          "legs_hit": 1
         }
-      }
+      },
+      "2026-12-30": {}
     }
   },
   "recap_sent": "2026-12-29",
