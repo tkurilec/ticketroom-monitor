@@ -443,128 +443,6 @@
       }
     },
     "NFL Board": {
-      "2026-12-06": {
-        "Bell Cow": {
-          "legs": [
-            "Chase Brown"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Chase Brown": 154
-          },
-          "bkey": "|anytime touchdown|Chase Brown",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Kickoff Call": {
-          "legs": [
-            "Jahmyr Gibbs"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Jahmyr Gibbs": 250
-          },
-          "bkey": "ftd|first touchdown scorer|Jahmyr Gibbs",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "Red Zone Target": {
-          "legs": [
-            "Samaje Perine"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Samaje Perine": 225
-          },
-          "bkey": "|anytime touchdown|Samaje Perine",
-          "result": "won",
-          "pl": 2.25,
-          "legs_hit": 1
-        },
-        "Short Yardage": {
-          "legs": [
-            "Emeka Egbuka"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Emeka Egbuka": 220
-          },
-          "bkey": "|anytime touchdown|Emeka Egbuka",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "First Read": {
-          "legs": [
-            "Devaughn Vele"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Devaughn Vele": 390
-          },
-          "bkey": "|anytime touchdown|Devaughn Vele",
-          "result": "won",
-          "pl": 3.9000000000000004,
-          "legs_hit": 1
-        },
-        "Goal Line Back": {
-          "legs": [
-            "Khalil Shakir"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Khalil Shakir": 290
-          },
-          "bkey": "|anytime touchdown|Khalil Shakir",
-          "result": "won",
-          "pl": 2.9,
-          "legs_hit": 1
-        },
-        "The Workhorse": {
-          "legs": [
-            "James Cook"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "James Cook": -165
-          },
-          "bkey": "|anytime touchdown|James Cook",
-          "result": "won",
-          "pl": 0.606060606060606,
-          "legs_hit": 1
-        },
-        "The Checkdown": {
-          "legs": [
-            "Woody Marks"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Woody Marks": 325
-          },
-          "bkey": "|anytime touchdown|Woody Marks",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-12-07": {
         "First Blood": {
           "legs": [
@@ -1509,7 +1387,8 @@
           "pl": 2.42,
           "legs_hit": 1
         }
-      }
+      },
+      "2026-12-31": {}
     },
     "NBA Board": {
       "2026-12-16": {

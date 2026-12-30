@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:07:36.952937+00:00"
+    "checked_at": "2026-12-30T11:18:20.289255+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "2bd07c81275e3936ff67776c2af3c5717b4e8a411b786a2c3118ad35114b9283",
@@ -49,30 +49,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:07:38.680980+00:00"
+    "checked_at": "2026-12-30T11:18:20.973131+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Tyrone Tracy Jr."
-      ],
-      "Break the Seal": [
-        "Jahmyr Gibbs"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Jahmyr Gibbs",
-      "|anytime touchdown|Tyrone Tracy Jr."
-    ],
-    "slate": "2026-12-28",
-    "hits": [
-      "ftd:Jahmyr Gibbs"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-31",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:07:38.810987+00:00"
+    "checked_at": "2026-12-30T11:18:21.400126+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -83,6 +71,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T11:07:39.247068+00:00"
+    "checked_at": "2026-12-30T11:18:21.536245+00:00"
   }
 }
