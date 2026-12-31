@@ -8,60 +8,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T02:40:21.466062+00:00"
+    "checked_at": "2026-12-31T05:00:27.656005+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "df371cb7a4a1d5661cc6779d44c500ba486c53b45ae34c19ef334dff3cb40985",
-    "confirmed": [
-      {
-        "name": "Go-To Man",
-        "legs": [
-          "Daniel Jebbison"
-        ],
-        "rr": false,
-        "info": {
-          "Daniel Jebbison": "AFC Bournemouth vs Crystal Palace \u00b7 Wed Dec 30 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Daniel Jebbison": 175
-        },
-        "units": 2
-      },
-      {
-        "name": "The Poacher",
-        "legs": [
-          "Igor Thiago Nascimento Rodrigues"
-        ],
-        "rr": false,
-        "info": {
-          "Igor Thiago Nascimento Rodrigues": "Brentford vs Coventry City \u00b7 Wed Dec 30 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Igor Thiago Nascimento Rodrigues": 110
-        }
-      },
-      {
-        "name": "The Totals Board",
-        "legs": [
-          "Ipswich Town v Chelsea: Ipswich Town to score",
-          "Manchester United v Sunderland: Sunderland to score",
-          "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals"
-        ],
-        "rr": false,
-        "market": "",
-        "kind": "totals",
-        "info": {
-          "Ipswich Town v Chelsea: Ipswich Town to score": "Wed Dec 30 \u00b7 3:15 PM ET",
-          "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals": "Wed Dec 30 \u00b7 2:30 PM ET",
-          "Manchester United v Sunderland: Sunderland to score": "Wed Dec 30 \u00b7 2:30 PM ET"
-        },
-        "odds": {
-          "Ipswich Town v Chelsea: Ipswich Town to score": -226,
-          "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals": -230,
-          "Manchester United v Sunderland: Sunderland to score": -200
-        }
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "The Totals Board": [
         "Ipswich Town v Chelsea: Ipswich Town to score",
@@ -86,7 +37,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T02:40:22.295260+00:00"
+    "checked_at": "2026-12-31T05:00:27.816403+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -97,57 +48,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T02:40:22.493991+00:00"
+    "checked_at": "2026-12-31T05:00:27.985851+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "84d945851a892fc7621661bcb361d4edf73768f2957855d88fcd7bf3d4b8aa0d",
-    "confirmed": [
-      {
-        "name": "Out of the Huddle",
-        "legs": [
-          "Nic Claxton"
-        ],
-        "rr": false,
-        "info": {
-          "Nic Claxton": "Bulls vs Celtics \u00b7 Wed Dec 30 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Nic Claxton": 850
-        },
-        "units": 0.6,
-        "group": "3"
-      },
-      {
-        "name": "Set Play",
-        "legs": [
-          "Jakob Poeltl"
-        ],
-        "rr": false,
-        "info": {
-          "Jakob Poeltl": "Raptors vs Wizards \u00b7 Wed Dec 30 \u00b7 7:30 PM ET"
-        },
-        "odds": {
-          "Jakob Poeltl": 700
-        },
-        "units": 0.6,
-        "group": "2"
-      },
-      {
-        "name": "Top of the Key",
-        "legs": [
-          "Charles Bassey"
-        ],
-        "rr": false,
-        "info": {
-          "Charles Bassey": "Warriors vs Rockets \u00b7 Wed Dec 30 \u00b7 10:00 PM ET"
-        },
-        "odds": {
-          "Charles Bassey": 700
-        },
-        "units": 0.6,
-        "group": "6"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Set Play": [
         "Jakob Poeltl"
@@ -168,6 +73,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T02:40:24.187573+00:00"
+    "checked_at": "2026-12-31T05:00:28.113404+00:00"
   }
 }
