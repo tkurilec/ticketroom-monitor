@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T11:07:37.245065+00:00"
+    "checked_at": "2026-12-31T17:45:22.012425+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -37,7 +37,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T11:07:37.409198+00:00"
+    "checked_at": "2026-12-31T17:45:22.254389+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -48,17 +48,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T11:07:37.564167+00:00"
+    "checked_at": "2026-12-31T17:45:22.436195+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "5e2a29c960b1b62aace784562022b228271202d08aee97690863af27ce4b5c28",
+    "confirmed": [
+      {
+        "name": "Floor Plan",
+        "legs": [
+          "Carter Bryant"
+        ],
+        "rr": false,
+        "market": "over 1.5 threes",
+        "kind": "downtown",
+        "info": {
+          "Carter Bryant": "Spurs vs Hornets \u00b7 Thu Dec 31 \u00b7 1:00 PM ET"
+        },
+        "odds": {
+          "Carter Bryant": 200
+        }
+      }
+    ],
+    "announced": {
+      "Floor Plan": [
+        "Carter Bryant"
+      ]
+    },
+    "abets": [
+      "downtown|over 1.5 threes|Carter Bryant"
+    ],
     "slate": "2026-12-31",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T11:07:37.986242+00:00"
+    "checked_at": "2026-12-31T17:45:24.653097+00:00"
   }
 }

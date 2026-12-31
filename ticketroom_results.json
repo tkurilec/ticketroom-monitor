@@ -2214,7 +2214,22 @@
           "legs_hit": 0
         }
       },
-      "2026-12-31": {}
+      "2026-12-31": {
+        "Floor Plan": {
+          "legs": [
+            "Carter Bryant"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Carter Bryant": 200
+          },
+          "bkey": "downtown|over 1.5 threes|Carter Bryant",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-31",
