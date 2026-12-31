@@ -1419,68 +1419,6 @@
       "2026-12-31": {}
     },
     "NBA Board": {
-      "2026-12-16": {
-        "Center Circle": {
-          "legs": [
-            "Anthony Davis"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Anthony Davis": 600
-          },
-          "bkey": "|first basket|Anthony Davis",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Jump Ball": {
-          "legs": [
-            "Jalen Duren"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Jalen Duren": 700
-          },
-          "bkey": "|first basket|Jalen Duren",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "First Bucket": {
-          "legs": [
-            "Jakob Poeltl"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Jakob Poeltl": 1100
-          },
-          "bkey": "|first basket|Jakob Poeltl",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Win the Tip": {
-          "legs": [
-            "Aday Mara"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Aday Mara": 750
-          },
-          "bkey": "|first basket|Aday Mara",
-          "result": "won",
-          "pl": 4.5,
-          "legs_hit": 1
-        }
-      },
       "2026-12-17": {
         "Center Circle": {
           "legs": [
@@ -2238,8 +2176,9 @@
             "Jakob Poeltl": 700
           },
           "bkey": "|first basket|Jakob Poeltl",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Out of the Huddle": {
           "legs": [
@@ -2252,8 +2191,9 @@
             "Nic Claxton": 850
           },
           "bkey": "|first basket|Nic Claxton",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         },
         "Top of the Key": {
           "legs": [
@@ -2266,10 +2206,12 @@
             "Charles Bassey": 700
           },
           "bkey": "|first basket|Charles Bassey",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2026-12-31": {}
     }
   },
   "recap_sent": "2026-12-30",

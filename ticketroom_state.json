@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T05:00:27.656005+00:00"
+    "checked_at": "2026-12-31T11:07:37.245065+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -37,7 +37,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T05:00:27.816403+00:00"
+    "checked_at": "2026-12-31T11:07:37.409198+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -48,31 +48,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T05:00:27.985851+00:00"
+    "checked_at": "2026-12-31T11:07:37.564167+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Set Play": [
-        "Jakob Poeltl"
-      ],
-      "Out of the Huddle": [
-        "Nic Claxton"
-      ],
-      "Top of the Key": [
-        "Charles Bassey"
-      ]
-    },
-    "abets": [
-      "|first basket|Charles Bassey",
-      "|first basket|Jakob Poeltl",
-      "|first basket|Nic Claxton"
-    ],
-    "slate": "2026-12-30",
+    "announced": {},
+    "abets": [],
+    "slate": "2026-12-31",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T05:00:28.113404+00:00"
+    "checked_at": "2026-12-31T11:07:37.986242+00:00"
   }
 }
