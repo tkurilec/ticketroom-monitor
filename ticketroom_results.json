@@ -2226,7 +2226,22 @@
           "legs_hit": 1
         }
       },
-      "2026-12-30": {}
+      "2026-12-30": {
+        "Set Play": {
+          "legs": [
+            "Jakob Poeltl"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jakob Poeltl": 700
+          },
+          "bkey": "|first basket|Jakob Poeltl",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2026-12-30",

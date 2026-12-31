@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T20:25:18.034757+00:00"
+    "checked_at": "2026-12-31T00:10:20.668987+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "df371cb7a4a1d5661cc6779d44c500ba486c53b45ae34c19ef334dff3cb40985",
@@ -86,7 +86,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T20:25:18.883915+00:00"
+    "checked_at": "2026-12-31T00:10:21.500897+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -97,17 +97,39 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T20:25:19.117738+00:00"
+    "checked_at": "2026-12-31T00:10:21.658575+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "af9a3c5522c5ba82e68bd666743aa6dafea9b0170a9302636cf4b812c6264deb",
+    "confirmed": [
+      {
+        "name": "Set Play",
+        "legs": [
+          "Jakob Poeltl"
+        ],
+        "rr": false,
+        "info": {
+          "Jakob Poeltl": "Raptors vs Wizards \u00b7 Wed Dec 30 \u00b7 7:30 PM ET"
+        },
+        "odds": {
+          "Jakob Poeltl": 700
+        },
+        "units": 0.6,
+        "group": "2"
+      }
+    ],
+    "announced": {
+      "Set Play": [
+        "Jakob Poeltl"
+      ]
+    },
+    "abets": [
+      "|first basket|Jakob Poeltl"
+    ],
     "slate": "2026-12-30",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-30T20:25:19.526420+00:00"
+    "checked_at": "2026-12-31T00:10:23.026375+00:00"
   }
 }
