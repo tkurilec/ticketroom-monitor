@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T17:45:22.012425+00:00"
+    "checked_at": "2026-12-31T23:56:13.204327+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -37,18 +37,91 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T17:45:22.254389+00:00"
+    "checked_at": "2026-12-31T23:56:13.378832+00:00"
   },
   "https://theticketroom.live/nfl/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "a3d98ff4bacddff0d0a1fbdb1ae3f1a6fc668536483c2a11487c4d7f972a50d0",
+    "confirmed": [
+      {
+        "name": "Bell Cow",
+        "legs": [
+          "Samaje Perine"
+        ],
+        "rr": false,
+        "info": {
+          "Samaje Perine": "Bengals vs Ravens \u00b7 Thu Dec 31 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Samaje Perine": 120
+        }
+      },
+      {
+        "name": "First on the Board",
+        "legs": [
+          "Derrick Henry"
+        ],
+        "rr": false,
+        "info": {
+          "Derrick Henry": "Ravens vs Bengals \u00b7 Thu Dec 31 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Derrick Henry": 837
+        },
+        "market": "first touchdown scorer",
+        "kind": "ftd"
+      },
+      {
+        "name": "Goal Line Back",
+        "legs": [
+          "Derrick Henry"
+        ],
+        "rr": false,
+        "info": {
+          "Derrick Henry": "Ravens vs Bengals \u00b7 Thu Dec 31 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Derrick Henry": 113
+        }
+      },
+      {
+        "name": "The Workhorse",
+        "legs": [
+          "Chase Brown"
+        ],
+        "rr": false,
+        "info": {
+          "Chase Brown": "Bengals vs Ravens \u00b7 Thu Dec 31 \u00b7 8:15 PM ET"
+        },
+        "odds": {
+          "Chase Brown": -120
+        }
+      }
+    ],
+    "announced": {
+      "Bell Cow": [
+        "Samaje Perine"
+      ],
+      "First on the Board": [
+        "Derrick Henry"
+      ],
+      "Goal Line Back": [
+        "Derrick Henry"
+      ],
+      "The Workhorse": [
+        "Chase Brown"
+      ]
+    },
+    "abets": [
+      "ftd|first touchdown scorer|Derrick Henry",
+      "|anytime touchdown|Chase Brown",
+      "|anytime touchdown|Derrick Henry",
+      "|anytime touchdown|Samaje Perine"
+    ],
     "slate": "2026-12-31",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T17:45:22.436195+00:00"
+    "checked_at": "2026-12-31T23:56:15.007202+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "5e2a29c960b1b62aace784562022b228271202d08aee97690863af27ce4b5c28",
@@ -81,6 +154,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T17:45:24.653097+00:00"
+    "checked_at": "2026-12-31T23:56:15.749060+00:00"
   }
 }

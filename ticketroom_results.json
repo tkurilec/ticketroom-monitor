@@ -1419,7 +1419,64 @@
           "legs_hit": 1
         }
       },
-      "2026-12-31": {}
+      "2026-12-31": {
+        "Bell Cow": {
+          "legs": [
+            "Samaje Perine"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Samaje Perine": 120
+          },
+          "bkey": "|anytime touchdown|Samaje Perine",
+          "result": null,
+          "pl": null
+        },
+        "First on the Board": {
+          "legs": [
+            "Derrick Henry"
+          ],
+          "kind": "ftd",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Derrick Henry": 837
+          },
+          "bkey": "ftd|first touchdown scorer|Derrick Henry",
+          "result": null,
+          "pl": null
+        },
+        "Goal Line Back": {
+          "legs": [
+            "Derrick Henry"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Derrick Henry": 113
+          },
+          "bkey": "|anytime touchdown|Derrick Henry",
+          "result": null,
+          "pl": null
+        },
+        "The Workhorse": {
+          "legs": [
+            "Chase Brown"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Chase Brown": -120
+          },
+          "bkey": "|anytime touchdown|Chase Brown",
+          "result": null,
+          "pl": null
+        }
+      }
     },
     "NBA Board": {
       "2026-12-17": {
