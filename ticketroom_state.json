@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T00:37:17.518223+00:00"
+    "checked_at": "2026-12-31T02:40:21.466062+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "df371cb7a4a1d5661cc6779d44c500ba486c53b45ae34c19ef334dff3cb40985",
@@ -86,7 +86,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T00:37:18.228266+00:00"
+    "checked_at": "2026-12-31T02:40:22.295260+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -97,10 +97,10 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T00:37:18.405074+00:00"
+    "checked_at": "2026-12-31T02:40:22.493991+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "b90bbdc70989b288a509101d4ca91ede9aa43e8d11687392cbd34003be97a1f5",
+    "hash": "84d945851a892fc7621661bcb361d4edf73768f2957855d88fcd7bf3d4b8aa0d",
     "confirmed": [
       {
         "name": "Out of the Huddle",
@@ -131,6 +131,21 @@
         },
         "units": 0.6,
         "group": "2"
+      },
+      {
+        "name": "Top of the Key",
+        "legs": [
+          "Charles Bassey"
+        ],
+        "rr": false,
+        "info": {
+          "Charles Bassey": "Warriors vs Rockets \u00b7 Wed Dec 30 \u00b7 10:00 PM ET"
+        },
+        "odds": {
+          "Charles Bassey": 700
+        },
+        "units": 0.6,
+        "group": "6"
       }
     ],
     "announced": {
@@ -139,9 +154,13 @@
       ],
       "Out of the Huddle": [
         "Nic Claxton"
+      ],
+      "Top of the Key": [
+        "Charles Bassey"
       ]
     },
     "abets": [
+      "|first basket|Charles Bassey",
       "|first basket|Jakob Poeltl",
       "|first basket|Nic Claxton"
     ],
@@ -149,6 +168,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2026-12-31T00:37:20.193412+00:00"
+    "checked_at": "2026-12-31T02:40:24.187573+00:00"
   }
 }
