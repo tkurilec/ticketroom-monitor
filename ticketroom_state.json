@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T01:24:14.722080+00:00"
+    "checked_at": "2027-01-01T01:54:11.894660+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6e41cd9f8eb83e3b2a6258e1c52b2ed039de22680a5899625490e276a9c8b71a",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T01:24:16.445086+00:00"
+    "checked_at": "2027-01-01T01:54:12.161481+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a3d98ff4bacddff0d0a1fbdb1ae3f1a6fc668536483c2a11487c4d7f972a50d0",
@@ -122,10 +122,12 @@
       "|anytime touchdown|Samaje Perine"
     ],
     "slate": "2026-12-31",
-    "hits": [],
+    "hits": [
+      "a:Derrick Henry"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T01:24:16.875523+00:00"
+    "checked_at": "2027-01-01T01:54:12.609483+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "fd9ef3ed22ff2ecd3c18dd950599b1bf1ecc2ff60d0afeb8ea551fb268bcfd93",
@@ -177,6 +179,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T01:24:19.504450+00:00"
+    "checked_at": "2027-01-01T01:54:13.557154+00:00"
   }
 }
