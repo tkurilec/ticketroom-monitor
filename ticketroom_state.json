@@ -8,11 +8,25 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:19:10.533268+00:00"
+    "checked_at": "2027-01-01T19:14:11.749084+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "6e41cd9f8eb83e3b2a6258e1c52b2ed039de22680a5899625490e276a9c8b71a",
+    "hash": "c8708063748c0194073f6ad3d94d74c4b915259bc5ef95fd9fb698e861c338e1",
     "confirmed": [
+      {
+        "name": "Big Game Player",
+        "legs": [
+          "Dominic Calvert-Lewin"
+        ],
+        "rr": false,
+        "info": {
+          "Dominic Calvert-Lewin": "Leeds United vs Everton \u00b7 Fri Jan 1 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Dominic Calvert-Lewin": 105
+        },
+        "units": 2
+      },
       {
         "name": "Ninety Minutes",
         "legs": [
@@ -32,16 +46,20 @@
     "announced": {
       "Ninety Minutes": [
         "Leeds United v Everton: Everton to score"
+      ],
+      "Big Game Player": [
+        "Dominic Calvert-Lewin"
       ]
     },
     "abets": [
-      "totals||Leeds United v Everton: Everton to score"
+      "totals||Leeds United v Everton: Everton to score",
+      "|anytime goalscorer|Dominic Calvert-Lewin"
     ],
     "slate": "2027-01-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:19:10.996933+00:00"
+    "checked_at": "2027-01-01T19:14:13.470255+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -52,7 +70,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:19:11.352497+00:00"
+    "checked_at": "2027-01-01T19:14:13.599839+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -63,6 +81,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:19:11.547205+00:00"
+    "checked_at": "2027-01-01T19:14:13.724149+00:00"
   }
 }
