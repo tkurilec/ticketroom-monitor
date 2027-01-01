@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T05:00:21.413276+00:00"
+    "checked_at": "2027-01-01T11:07:10.273881+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6e41cd9f8eb83e3b2a6258e1c52b2ed039de22680a5899625490e276a9c8b71a",
@@ -41,7 +41,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T05:00:23.393053+00:00"
+    "checked_at": "2027-01-01T11:07:10.571241+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -72,27 +72,17 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T05:00:24.321144+00:00"
+    "checked_at": "2027-01-01T11:07:10.706204+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Floor Plan": [
-        "Carter Bryant"
-      ],
-      "Out of the Huddle": [
-        "Aday Mara"
-      ]
-    },
-    "abets": [
-      "downtown|over 1.5 threes|Carter Bryant",
-      "|first basket|Aday Mara"
-    ],
-    "slate": "2026-12-31",
+    "announced": {},
+    "abets": [],
+    "slate": "2027-01-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T05:00:26.339540+00:00"
+    "checked_at": "2027-01-01T11:07:11.110646+00:00"
   }
 }
