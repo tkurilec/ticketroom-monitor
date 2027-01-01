@@ -8,36 +8,40 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T00:49:10.793026+00:00"
+    "checked_at": "2027-01-01T01:24:14.722080+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
+    "hash": "6e41cd9f8eb83e3b2a6258e1c52b2ed039de22680a5899625490e276a9c8b71a",
+    "confirmed": [
+      {
+        "name": "Ninety Minutes",
+        "legs": [
+          "Leeds United v Everton: Everton to score"
+        ],
+        "rr": false,
+        "market": "",
+        "kind": "totals",
+        "info": {
+          "Leeds United v Everton: Everton to score": "Fri Jan 1 \u00b7 3:00 PM ET"
+        },
+        "odds": {
+          "Leeds United v Everton: Everton to score": -165
+        }
+      }
+    ],
     "announced": {
-      "The Totals Board": [
-        "Ipswich Town v Chelsea: Ipswich Town to score",
-        "Manchester United v Sunderland: Sunderland to score",
-        "Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals"
-      ],
-      "The Poacher": [
-        "Igor Thiago Nascimento Rodrigues"
-      ],
-      "Go-To Man": [
-        "Daniel Jebbison"
+      "Ninety Minutes": [
+        "Leeds United v Everton: Everton to score"
       ]
     },
     "abets": [
-      "totals||Ipswich Town v Chelsea: Ipswich Town to score,Manchester United v Sunderland: Sunderland to score,Newcastle United v Nottingham Forest: Nottingham Forest under 1.5 goals",
-      "|anytime goalscorer|Daniel Jebbison",
-      "|anytime goalscorer|Igor Thiago Nascimento Rodrigues"
+      "totals||Leeds United v Everton: Everton to score"
     ],
-    "slate": "2026-12-30",
-    "hits": [
-      "a:Igor Thiago Nascimento Rodrigues"
-    ],
+    "slate": "2027-01-01",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T00:49:10.987595+00:00"
+    "checked_at": "2027-01-01T01:24:16.445086+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "a3d98ff4bacddff0d0a1fbdb1ae3f1a6fc668536483c2a11487c4d7f972a50d0",
@@ -121,7 +125,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T00:49:11.233628+00:00"
+    "checked_at": "2027-01-01T01:24:16.875523+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "fd9ef3ed22ff2ecd3c18dd950599b1bf1ecc2ff60d0afeb8ea551fb268bcfd93",
@@ -173,6 +177,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T00:49:13.931349+00:00"
+    "checked_at": "2027-01-01T01:24:19.504450+00:00"
   }
 }

@@ -1,25 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-11": {
-        "Final Tally": {
-          "legs": [
-            "Elche v Sevilla: Elche to score",
-            "Udinese v Frosinone: Both teams to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Udinese v Frosinone: Both teams to score": -211,
-            "Elche v Sevilla: Elche to score": -250
-          },
-          "bkey": "totals||Elche v Sevilla: Elche to score,Udinese v Frosinone: Both teams to score",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 1
-        }
-      },
       "2026-12-12": {
         "Scoreline Special": {
           "legs": [
@@ -470,6 +451,22 @@
           "result": "lost",
           "pl": -2,
           "legs_hit": 0
+        }
+      },
+      "2027-01-01": {
+        "Ninety Minutes": {
+          "legs": [
+            "Leeds United v Everton: Everton to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Leeds United v Everton: Everton to score": -165
+          },
+          "bkey": "totals||Leeds United v Everton: Everton to score",
+          "result": null,
+          "pl": null
         }
       }
     },
