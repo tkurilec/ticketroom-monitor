@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:07:10.273881+00:00"
+    "checked_at": "2027-01-01T11:19:10.533268+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "6e41cd9f8eb83e3b2a6258e1c52b2ed039de22680a5899625490e276a9c8b71a",
@@ -41,38 +41,18 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:07:10.571241+00:00"
+    "checked_at": "2027-01-01T11:19:10.996933+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Bell Cow": [
-        "Samaje Perine"
-      ],
-      "First on the Board": [
-        "Derrick Henry"
-      ],
-      "Goal Line Back": [
-        "Derrick Henry"
-      ],
-      "The Workhorse": [
-        "Chase Brown"
-      ]
-    },
-    "abets": [
-      "ftd|first touchdown scorer|Derrick Henry",
-      "|anytime touchdown|Chase Brown",
-      "|anytime touchdown|Derrick Henry",
-      "|anytime touchdown|Samaje Perine"
-    ],
-    "slate": "2026-12-31",
-    "hits": [
-      "a:Derrick Henry"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2027-01-02",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:07:10.706204+00:00"
+    "checked_at": "2027-01-01T11:19:11.352497+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -83,6 +63,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T11:07:11.110646+00:00"
+    "checked_at": "2027-01-01T11:19:11.547205+00:00"
   }
 }

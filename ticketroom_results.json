@@ -471,38 +471,6 @@
       }
     },
     "NFL Board": {
-      "2026-12-07": {
-        "First Blood": {
-          "legs": [
-            "Javonte Williams"
-          ],
-          "kind": "ftd",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Javonte Williams": 525
-          },
-          "bkey": "ftd|first touchdown scorer|Javonte Williams",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Workhorse": {
-          "legs": [
-            "Emanuel Wilson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Emanuel Wilson": 305
-          },
-          "bkey": "|anytime touchdown|Emanuel Wilson",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        }
-      },
       "2026-12-10": {
         "Tone Setter": {
           "legs": [
@@ -1428,8 +1396,9 @@
             "Samaje Perine": 120
           },
           "bkey": "|anytime touchdown|Samaje Perine",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "First on the Board": {
           "legs": [
@@ -1442,8 +1411,9 @@
             "Derrick Henry": 837
           },
           "bkey": "ftd|first touchdown scorer|Derrick Henry",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Goal Line Back": {
           "legs": [
@@ -1456,8 +1426,9 @@
             "Derrick Henry": 113
           },
           "bkey": "|anytime touchdown|Derrick Henry",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 1.13,
+          "legs_hit": 1
         },
         "The Workhorse": {
           "legs": [
@@ -1470,10 +1441,12 @@
             "Chase Brown": -120
           },
           "bkey": "|anytime touchdown|Chase Brown",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         }
-      }
+      },
+      "2027-01-02": {}
     },
     "NBA Board": {
       "2026-12-18": {
