@@ -1,89 +1,6 @@
 {
   "boards": {
     "Soccer Board": {
-      "2026-12-12": {
-        "Scoreline Special": {
-          "legs": [
-            "Borussia Dortmund v FC Augsburg: Both teams to score",
-            "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals",
-            "Manchester City v Chelsea: Chelsea under 1.5 goals",
-            "SC Paderborn 07 v SV Elversberg: Both teams to score"
-          ],
-          "kind": "totals",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "SC Paderborn 07 v SV Elversberg: Both teams to score": -225,
-            "Manchester City v Chelsea: Chelsea under 1.5 goals": -235,
-            "Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals": -230,
-            "Borussia Dortmund v FC Augsburg: Both teams to score": -211
-          },
-          "bkey": "totals||Borussia Dortmund v FC Augsburg: Both teams to score,Ipswich Town v Newcastle United: Ipswich Town under 1.5 goals,Manchester City v Chelsea: Chelsea under 1.5 goals,SC Paderborn 07 v SV Elversberg: Both teams to score",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 3
-        },
-        "Near Post": {
-          "legs": [
-            "Dzenan Pejcinovic"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Dzenan Pejcinovic": 120
-          },
-          "bkey": "|anytime goalscorer|Dzenan Pejcinovic",
-          "result": "lost",
-          "pl": -1.0,
-          "legs_hit": 0
-        },
-        "The Poacher": {
-          "legs": [
-            "Sehrou Guirassy"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Sehrou Guirassy": -118
-          },
-          "bkey": "|anytime goalscorer|Sehrou Guirassy",
-          "result": "won",
-          "pl": 0.847457627118644,
-          "legs_hit": 1
-        },
-        "The Nine": {
-          "legs": [
-            "Yassir Zabiri"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": null,
-          "odds": {
-            "Yassir Zabiri": 125
-          },
-          "bkey": "|anytime goalscorer|Yassir Zabiri",
-          "result": "won",
-          "pl": 1.25,
-          "legs_hit": 1
-        },
-        "Back Post": {
-          "legs": [
-            "Brian White"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 2,
-          "odds": {
-            "Brian White": 110
-          },
-          "bkey": "|anytime goalscorer|Brian White",
-          "result": "won",
-          "pl": 2.2,
-          "legs_hit": 1
-        }
-      },
       "2026-12-13": {
         "The Ninety": {
           "legs": [
@@ -465,8 +382,9 @@
             "Leeds United v Everton: Everton to score": -165
           },
           "bkey": "totals||Leeds United v Everton: Everton to score",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 0.606060606060606,
+          "legs_hit": 1
         },
         "Big Game Player": {
           "legs": [
@@ -479,6 +397,29 @@
             "Dominic Calvert-Lewin": 105
           },
           "bkey": "|anytime goalscorer|Dominic Calvert-Lewin",
+          "result": "won",
+          "pl": 2.0999999999999996,
+          "legs_hit": 1
+        }
+      },
+      "2027-01-02": {
+        "The Goal Rush": {
+          "legs": [
+            "Brentford v Crystal Palace: Brentford under 2.5 goals",
+            "Brighton & Hove Albion v Manchester United: Both teams to score",
+            "Cagliari v Genoa: Genoa to score",
+            "Real Sociedad v Osasuna: Osasuna to score"
+          ],
+          "kind": "totals",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Real Sociedad v Osasuna: Osasuna to score": -217,
+            "Cagliari v Genoa: Genoa to score": -235,
+            "Brighton & Hove Albion v Manchester United: Both teams to score": -178,
+            "Brentford v Crystal Palace: Brentford under 2.5 goals": -209
+          },
+          "bkey": "totals||Brentford v Crystal Palace: Brentford under 2.5 goals,Brighton & Hove Albion v Manchester United: Both teams to score,Cagliari v Genoa: Genoa to score,Real Sociedad v Osasuna: Osasuna to score",
           "result": null,
           "pl": null
         }

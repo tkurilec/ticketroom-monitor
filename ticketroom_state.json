@@ -8,61 +8,52 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T01:21:13.428365+00:00"
+    "checked_at": "2027-01-02T01:30:20.602857+00:00"
   },
   "https://theticketroom.live/soccer/": {
-    "hash": "c8708063748c0194073f6ad3d94d74c4b915259bc5ef95fd9fb698e861c338e1",
+    "hash": "07fbf1fae7f5771d86e014768d2e70c578b18e248766c80b8d2e3d55c67bd7a4",
     "confirmed": [
       {
-        "name": "Big Game Player",
+        "name": "The Goal Rush",
         "legs": [
-          "Dominic Calvert-Lewin"
-        ],
-        "rr": false,
-        "info": {
-          "Dominic Calvert-Lewin": "Leeds United vs Everton \u00b7 Fri Jan 1 \u00b7 3:00 PM ET"
-        },
-        "odds": {
-          "Dominic Calvert-Lewin": 105
-        },
-        "units": 2
-      },
-      {
-        "name": "Ninety Minutes",
-        "legs": [
-          "Leeds United v Everton: Everton to score"
+          "Brentford v Crystal Palace: Brentford under 2.5 goals",
+          "Brighton & Hove Albion v Manchester United: Both teams to score",
+          "Cagliari v Genoa: Genoa to score",
+          "Real Sociedad v Osasuna: Osasuna to score"
         ],
         "rr": false,
         "market": "",
         "kind": "totals",
         "info": {
-          "Leeds United v Everton: Everton to score": "Fri Jan 1 \u00b7 3:00 PM ET"
+          "Real Sociedad v Osasuna: Osasuna to score": "Sat Jan 2 \u00b7 12:30 PM ET",
+          "Cagliari v Genoa: Genoa to score": "Sat Jan 2 \u00b7 6:30 AM ET",
+          "Brighton & Hove Albion v Manchester United: Both teams to score": "Sat Jan 2 \u00b7 7:30 AM ET",
+          "Brentford v Crystal Palace: Brentford under 2.5 goals": "Sat Jan 2 \u00b7 10:00 AM ET"
         },
         "odds": {
-          "Leeds United v Everton: Everton to score": -165
+          "Real Sociedad v Osasuna: Osasuna to score": -217,
+          "Cagliari v Genoa: Genoa to score": -235,
+          "Brighton & Hove Albion v Manchester United: Both teams to score": -178,
+          "Brentford v Crystal Palace: Brentford under 2.5 goals": -209
         }
       }
     ],
     "announced": {
-      "Ninety Minutes": [
-        "Leeds United v Everton: Everton to score"
-      ],
-      "Big Game Player": [
-        "Dominic Calvert-Lewin"
+      "The Goal Rush": [
+        "Brentford v Crystal Palace: Brentford under 2.5 goals",
+        "Brighton & Hove Albion v Manchester United: Both teams to score",
+        "Cagliari v Genoa: Genoa to score",
+        "Real Sociedad v Osasuna: Osasuna to score"
       ]
     },
     "abets": [
-      "totals||Leeds United v Everton: Everton to score",
-      "|anytime goalscorer|Dominic Calvert-Lewin"
+      "totals||Brentford v Crystal Palace: Brentford under 2.5 goals,Brighton & Hove Albion v Manchester United: Both teams to score,Cagliari v Genoa: Genoa to score,Real Sociedad v Osasuna: Osasuna to score"
     ],
-    "slate": "2027-01-01",
-    "hits": [
-      "a:Dominic Calvert-Lewin",
-      "t:Leeds United v Everton: Everton to score"
-    ],
+    "slate": "2027-01-02",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T01:21:13.743591+00:00"
+    "checked_at": "2027-01-02T01:30:22.755565+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -73,7 +64,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T01:21:13.936397+00:00"
+    "checked_at": "2027-01-02T01:30:22.897333+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "dad33b20f1bef79be30bbcff2aa0f36a2017b586e6155af4eff5120a36d9b28a",
@@ -146,6 +137,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T01:21:16.012713+00:00"
+    "checked_at": "2027-01-02T01:30:23.670855+00:00"
   }
 }
