@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T14:45:17.191904+00:00"
+    "checked_at": "2027-01-02T17:43:35.142162+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "1f99060b8d5e40ebed5438ce20e9d8336ee9253cc0bafbc9a14c1fe577f4c19b",
@@ -69,11 +69,12 @@
     "slate": "2027-01-02",
     "hits": [
       "t:Brighton & Hove Albion v Manchester United: Both teams to score",
-      "t:Cagliari v Genoa: Genoa to score"
+      "t:Cagliari v Genoa: Genoa to score",
+      "t:Real Sociedad v Osasuna: Osasuna to score"
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T14:45:20.222439+00:00"
+    "checked_at": "2027-01-02T17:43:41.133052+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -84,7 +85,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T14:45:20.483086+00:00"
+    "checked_at": "2027-01-02T17:43:41.328275+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -95,6 +96,6 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T14:45:20.837485+00:00"
+    "checked_at": "2027-01-02T17:43:41.552351+00:00"
   }
 }
