@@ -422,6 +422,20 @@
           "bkey": "totals||Brentford v Crystal Palace: Brentford under 2.5 goals,Brighton & Hove Albion v Manchester United: Both teams to score,Cagliari v Genoa: Genoa to score,Real Sociedad v Osasuna: Osasuna to score",
           "result": null,
           "pl": null
+        },
+        "Back Post": {
+          "legs": [
+            "Will Wright"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Will Wright": -117
+          },
+          "bkey": "|anytime goalscorer|Will Wright",
+          "result": null,
+          "pl": null
         }
       }
     },
