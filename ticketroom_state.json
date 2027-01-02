@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T02:10:14.460302+00:00"
+    "checked_at": "2027-01-02T05:00:23.276654+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "07fbf1fae7f5771d86e014768d2e70c578b18e248766c80b8d2e3d55c67bd7a4",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T02:10:15.109100+00:00"
+    "checked_at": "2027-01-02T05:00:24.360287+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,72 +64,11 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T02:10:15.257754+00:00"
+    "checked_at": "2027-01-02T05:00:24.508989+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "88d9c5327471de34c0f7b15016a568fc028778a260bdcc8cbcbb2c2b6cbaae2c",
-    "confirmed": [
-      {
-        "name": "Center Circle",
-        "legs": [
-          "AJ Green"
-        ],
-        "rr": false,
-        "info": {
-          "AJ Green": "Bucks vs 76ers \u00b7 Fri Jan 1 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "AJ Green": 1400
-        },
-        "units": 0.3,
-        "group": "4"
-      },
-      {
-        "name": "First Bucket",
-        "legs": [
-          "Nate Ament"
-        ],
-        "rr": false,
-        "info": {
-          "Nate Ament": "Bucks vs 76ers \u00b7 Fri Jan 1 \u00b7 8:00 PM ET"
-        },
-        "odds": {
-          "Nate Ament": 1400
-        },
-        "units": 0.3,
-        "group": "4"
-      },
-      {
-        "name": "Load-Bearing Wall",
-        "legs": [
-          "Santi Aldama"
-        ],
-        "rr": false,
-        "market": "under 1.5 threes",
-        "kind": "downtown",
-        "info": {
-          "Santi Aldama": "Mavericks vs Rockets \u00b7 Fri Jan 1 \u00b7 8:30 PM ET"
-        },
-        "odds": {
-          "Santi Aldama": 100
-        }
-      },
-      {
-        "name": "Win the Tip",
-        "legs": [
-          "Jaren Jackson Jr."
-        ],
-        "rr": false,
-        "info": {
-          "Jaren Jackson Jr.": "Jazz vs Celtics \u00b7 Fri Jan 1 \u00b7 9:30 PM ET"
-        },
-        "odds": {
-          "Jaren Jackson Jr.": 650
-        },
-        "units": 0.6,
-        "group": "6"
-      }
-    ],
+    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
+    "confirmed": [],
     "announced": {
       "Center Circle": [
         "AJ Green"
@@ -156,6 +95,6 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T02:10:17.170073+00:00"
+    "checked_at": "2027-01-02T05:00:25.684140+00:00"
   }
 }
