@@ -2255,7 +2255,36 @@
           "legs_hit": 0
         }
       },
-      "2027-01-01": {}
+      "2027-01-01": {
+        "Center Circle": {
+          "legs": [
+            "AJ Green"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "AJ Green": 1400
+          },
+          "bkey": "|first basket|AJ Green",
+          "result": null,
+          "pl": null
+        },
+        "First Bucket": {
+          "legs": [
+            "Nate Ament"
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.3,
+          "odds": {
+            "Nate Ament": 1400
+          },
+          "bkey": "|first basket|Nate Ament",
+          "result": null,
+          "pl": null
+        }
+      }
     }
   },
   "recap_sent": "2027-01-01",

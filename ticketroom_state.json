@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T21:42:13.457303+00:00"
+    "checked_at": "2027-01-02T00:51:11.298758+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c8708063748c0194073f6ad3d94d74c4b915259bc5ef95fd9fb698e861c338e1",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T21:42:14.450858+00:00"
+    "checked_at": "2027-01-02T00:51:11.745606+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -73,17 +73,58 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T21:42:14.582527+00:00"
+    "checked_at": "2027-01-02T00:51:11.943402+00:00"
   },
   "https://theticketroom.live/nba/": {
-    "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
-    "confirmed": [],
-    "announced": {},
-    "abets": [],
+    "hash": "7bb39a85c8e7b36ad24fcdae84e4668c90aa4a09f2a872e84ee19f4ca309ca52",
+    "confirmed": [
+      {
+        "name": "Center Circle",
+        "legs": [
+          "AJ Green"
+        ],
+        "rr": false,
+        "info": {
+          "AJ Green": "Bucks vs 76ers \u00b7 Fri Jan 1 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "AJ Green": 1400
+        },
+        "units": 0.3,
+        "group": "4"
+      },
+      {
+        "name": "First Bucket",
+        "legs": [
+          "Nate Ament"
+        ],
+        "rr": false,
+        "info": {
+          "Nate Ament": "Bucks vs 76ers \u00b7 Fri Jan 1 \u00b7 8:00 PM ET"
+        },
+        "odds": {
+          "Nate Ament": 1400
+        },
+        "units": 0.3,
+        "group": "4"
+      }
+    ],
+    "announced": {
+      "Center Circle": [
+        "AJ Green"
+      ],
+      "First Bucket": [
+        "Nate Ament"
+      ]
+    },
+    "abets": [
+      "|first basket|AJ Green",
+      "|first basket|Nate Ament"
+    ],
     "slate": "2027-01-01",
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-01T21:42:14.787681+00:00"
+    "checked_at": "2027-01-02T00:51:14.072713+00:00"
   }
 }
