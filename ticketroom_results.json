@@ -2283,6 +2283,20 @@
           "bkey": "|first basket|Nate Ament",
           "result": null,
           "pl": null
+        },
+        "Load-Bearing Wall": {
+          "legs": [
+            "Santi Aldama"
+          ],
+          "kind": "downtown",
+          "rr": false,
+          "units": null,
+          "odds": {
+            "Santi Aldama": 100
+          },
+          "bkey": "downtown|under 1.5 threes|Santi Aldama",
+          "result": null,
+          "pl": null
         }
       }
     }
