@@ -1404,68 +1404,6 @@
       "2027-01-02": {}
     },
     "NBA Board": {
-      "2026-12-18": {
-        "First Bucket": {
-          "legs": [
-            "Jalen Duren"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Jalen Duren": 800
-          },
-          "bkey": "|first basket|Jalen Duren",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Win the Tip": {
-          "legs": [
-            "Jordan Walsh"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Jordan Walsh": 1500
-          },
-          "bkey": "|first basket|Jordan Walsh",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Bucket One": {
-          "legs": [
-            "Ousmane Dieng"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Ousmane Dieng": 1300
-          },
-          "bkey": "|first basket|Ousmane Dieng",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        },
-        "Opening Tip": {
-          "legs": [
-            "Klay Thompson"
-          ],
-          "kind": "",
-          "rr": false,
-          "units": 0.6,
-          "odds": {
-            "Klay Thompson": 950
-          },
-          "bkey": "|first basket|Klay Thompson",
-          "result": "lost",
-          "pl": -0.6,
-          "legs_hit": 0
-        }
-      },
       "2026-12-19": {
         "Win the Tip": {
           "legs": [
@@ -2208,8 +2146,9 @@
             "AJ Green": 1400
           },
           "bkey": "|first basket|AJ Green",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.3,
+          "legs_hit": 0
         },
         "First Bucket": {
           "legs": [
@@ -2222,8 +2161,9 @@
             "Nate Ament": 1400
           },
           "bkey": "|first basket|Nate Ament",
-          "result": null,
-          "pl": null
+          "result": "won",
+          "pl": 4.2,
+          "legs_hit": 1
         },
         "Load-Bearing Wall": {
           "legs": [
@@ -2236,8 +2176,9 @@
             "Santi Aldama": 100
           },
           "bkey": "downtown|under 1.5 threes|Santi Aldama",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -1.0,
+          "legs_hit": 0
         },
         "Win the Tip": {
           "legs": [
@@ -2250,10 +2191,12 @@
             "Jaren Jackson Jr.": 650
           },
           "bkey": "|first basket|Jaren Jackson Jr.",
-          "result": null,
-          "pl": null
+          "result": "lost",
+          "pl": -0.6,
+          "legs_hit": 0
         }
-      }
+      },
+      "2027-01-02": {}
     }
   },
   "recap_sent": "2027-01-01",

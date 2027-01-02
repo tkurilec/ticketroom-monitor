@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T05:00:23.276654+00:00"
+    "checked_at": "2027-01-02T11:09:30.004419+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "07fbf1fae7f5771d86e014768d2e70c578b18e248766c80b8d2e3d55c67bd7a4",
@@ -53,7 +53,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T05:00:24.360287+00:00"
+    "checked_at": "2027-01-02T11:09:30.450537+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -64,37 +64,17 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T05:00:24.508989+00:00"
+    "checked_at": "2027-01-02T11:09:30.560427+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
     "confirmed": [],
-    "announced": {
-      "Center Circle": [
-        "AJ Green"
-      ],
-      "First Bucket": [
-        "Nate Ament"
-      ],
-      "Load-Bearing Wall": [
-        "Santi Aldama"
-      ],
-      "Win the Tip": [
-        "Jaren Jackson Jr."
-      ]
-    },
-    "abets": [
-      "downtown|under 1.5 threes|Santi Aldama",
-      "|first basket|AJ Green",
-      "|first basket|Jaren Jackson Jr.",
-      "|first basket|Nate Ament"
-    ],
-    "slate": "2027-01-01",
-    "hits": [
-      "a:Nate Ament"
-    ],
+    "announced": {},
+    "abets": [],
+    "slate": "2027-01-02",
+    "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T05:00:25.684140+00:00"
+    "checked_at": "2027-01-02T11:09:30.841989+00:00"
   }
 }
