@@ -8,7 +8,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T00:51:11.298758+00:00"
+    "checked_at": "2027-01-02T01:13:10.889536+00:00"
   },
   "https://theticketroom.live/soccer/": {
     "hash": "c8708063748c0194073f6ad3d94d74c4b915259bc5ef95fd9fb698e861c338e1",
@@ -62,7 +62,7 @@
     ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T00:51:11.745606+00:00"
+    "checked_at": "2027-01-02T01:13:11.252777+00:00"
   },
   "https://theticketroom.live/nfl/": {
     "hash": "e877e920951994f6c538755b8adad47603b8294030b748861fc09dba237e9df0",
@@ -73,7 +73,7 @@
     "hits": [],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T00:51:11.943402+00:00"
+    "checked_at": "2027-01-02T01:13:11.439182+00:00"
   },
   "https://theticketroom.live/nba/": {
     "hash": "7bb39a85c8e7b36ad24fcdae84e4668c90aa4a09f2a872e84ee19f4ca309ca52",
@@ -122,9 +122,11 @@
       "|first basket|Nate Ament"
     ],
     "slate": "2027-01-01",
-    "hits": [],
+    "hits": [
+      "a:Nate Ament"
+    ],
     "ltd": null,
     "last_modified": null,
-    "checked_at": "2027-01-02T00:51:14.072713+00:00"
+    "checked_at": "2027-01-02T01:13:12.165566+00:00"
   }
 }
