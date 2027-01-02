@@ -2238,6 +2238,20 @@
           "bkey": "downtown|under 1.5 threes|Santi Aldama",
           "result": null,
           "pl": null
+        },
+        "Win the Tip": {
+          "legs": [
+            "Jaren Jackson Jr."
+          ],
+          "kind": "",
+          "rr": false,
+          "units": 0.6,
+          "odds": {
+            "Jaren Jackson Jr.": 650
+          },
+          "bkey": "|first basket|Jaren Jackson Jr.",
+          "result": null,
+          "pl": null
         }
       }
     }
